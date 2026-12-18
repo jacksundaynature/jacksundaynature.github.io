@@ -83,7 +83,7 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True):
         return
     tmp = out_file + ".before"
     open(tmp, "w", encoding="utf-8").write(before)
-    cmd = ["pandoc", "-f", "gfm+tex_math_dollars", "-t", "html5", "--mathjax", "--standalone",
+    cmd = ["pandoc", "-f", "gfm+tex_math_dollars", "-t", "html5", "--mathjax=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js", "--standalone",
            "--template", os.path.join(HERE, "template.html"), "-M", "pagetitle=" + title,
            "-V", "root=" + ("../" * depth or "./"), "--include-before-body", tmp, "-o", out_file]
     if toc:
