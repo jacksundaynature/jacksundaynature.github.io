@@ -225,7 +225,9 @@ def main():
             txt = subprocess.run(["pdftotext", pdf, "-"], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
             pages = txt.count("\f")
             print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages")
-            if number not in txt or "Human verification" not in txt:
+            flat = " ".join(txt.split())
+            if number not in flat or "Human verification" not in flat or "Not peer reviewed" not in flat:
+                print("first text of the pdf:", repr(flat[:400]))
                 problems.append("cover missing in " + os.path.basename(pdf))
             if "\\lbrace" in txt or "\\(" in txt or pages < 3:
                 problems.append("mathematics not rendered in " + os.path.basename(pdf))
