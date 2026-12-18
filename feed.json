@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v18",
+    "updated": "2026-12-18T18:01:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 18",
+    "summary": "Added: partial results on Conjecture 9.39 (Propositions 9.40, 9.43, Theorems 9.41, 9.42, Remark 9.44): a lift of an interval isomorphism to the diagram is unique and local lifts glue; reconstruction for flag sources; in rank at most four exactly six classes have an automorphism that does not lift. Status: Conjecture 9.39 stays open; hand proofs, partly computer-assisted; AI-refereed; not human verified; not in Lean."
+  },
+  {
     "id": "AMR-2026-006-v17",
     "updated": "2026-12-18T17:23:00Z",
     "path": "a369713/papers/general-intervals/",
