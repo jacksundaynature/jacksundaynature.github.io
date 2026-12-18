@@ -148,7 +148,7 @@ def main():
             cover = ['<section class="cover">', '<p class="cv-series">AI Mathematics Research Reports</p>',
                      '<p class="cv-num">%s</p>' % paper["number"], '<p class="cv-title">%s</p>' % html.escape(title),
                      "<table>",
-                     "<tr><th>Version</th><td>%s%s</td></tr>" % ("version %d" % ver if ver else "not numbered", ", dated %s" % date if date else ""),
+                     "<tr><th>Version</th><td>%s%s</td></tr>" % ("%d" % ver if ver else "not numbered", ", dated %s" % date if date else ""),
                      "<tr><th>Source</th><td>commit %s of github.com/%s, file %s/paper.md</td></tr>" % (commit, repo, d),
                      "<tr><th>Produced by</th><td>AI systems (Anthropic Claude, OpenAI Codex); see the provenance section of the report</td></tr>",
                      "<tr><th>Peer review</th><td>None. Not peer reviewed.</td></tr>",
@@ -225,7 +225,8 @@ def main():
             txt = subprocess.run(["pdftotext", pdf, "-"], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
             pages = txt.count("\f")
             print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages")
-            flat = " ".join(txt.split())
+            import unicodedata
+            flat = " ".join(unicodedata.normalize("NFKC", txt).split())   # pdftotext keeps the fi ligature
             if number not in flat or "Human verification" not in flat or "Not peer reviewed" not in flat:
                 print("first text of the pdf:", repr(flat[:400]))
                 problems.append("cover missing in " + os.path.basename(pdf))
