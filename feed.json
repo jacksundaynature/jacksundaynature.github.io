@@ -1,7 +1,7 @@
 [
   {
     "id": "AMR-2026-006-v12",
-    "updated": "2026-12-18T08:00:00Z",
+    "updated": "2026-12-18T07:27:00Z",
     "path": "a369713/papers/general-intervals/",
     "title": "AMR-2026-006 version 12: Conjecture 7.1 is false as stated",
     "summary": "Correction: the \"only if\" direction of Conjecture 7.1 is false as stated. Example 9.20 gives two isomorphic sum-free intervals that are final for the procedure of the conjecture and are not related by a local gluing; the procedure depends on the order of its steps. Added: Remark 9.21 (Definition 5.1 needs k in {3,4}), Conjecture 9.22 (corrected statement, open), Proposition 9.23. Status: finite computation by three independent programs with certificates by hand; AI-refereed; not human verified."
