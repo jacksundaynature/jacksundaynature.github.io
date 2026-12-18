@@ -3,7 +3,7 @@
   "projects": {
     "a369713": {
       "repo": "jacksundaynature/a369713-factorization-moebius",
-      "commit": "7adb26cda75fe06d8aaa2ad890aa190a5c1ecec3",
+      "commit": "c94369199e851a076c3836072cfb62ce92421a30",
       "papers": [
         {"dir": "cm-classification", "number": "AMR-2026-001", "label": "P1"},
         {"dir": "moebius-order", "number": "AMR-2026-002", "label": "P2"},
