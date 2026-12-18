@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v14",
+    "updated": "2026-12-18T12:21:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 14",
+    "summary": "Added: Theorem 9.27 (reduced sum-free intervals of rank at most three: exactly 1, 3 and 15 isomorphism types, and Conjecture 9.22 holds there), Example 9.28 (a search for counterexamples in the range where (C3) fails: none found), Remark 9.29 (where a general proof stops). Status: hand proofs and finite computations; AI-refereed; not human verified; Conjecture 9.22 is open in rank four and above."
+  },
+  {
     "id": "AMR-2026-006-v13",
     "updated": "2026-12-18T09:05:00Z",
     "path": "a369713/papers/general-intervals/",
