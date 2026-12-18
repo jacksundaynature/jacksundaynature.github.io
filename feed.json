@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v10",
+    "updated": "2026-12-18T04:00:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 10",
+    "summary": "Added: Example 9.16, showing that after a replacement at one separated group another separated group need not remain separated; two sentences that called this open were changed, no theorem changed. Status: finite computation by two independent programs; not human verified. Whether the final factors of the procedure can depend on the order of replacements is open; Conjecture 7.1 remains open."
+  },
+  {
     "id": "AMR-2026-006-v9",
     "updated": "2026-12-18T02:55:00Z",
     "path": "a369713/papers/general-intervals/",
