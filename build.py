@@ -227,8 +227,11 @@ def main():
             print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages")
             import unicodedata
             flat = " ".join(unicodedata.normalize("NFKC", txt).split())   # pdftotext keeps the fi ligature
-            if number not in flat or "Human verification" not in flat or "Not peer reviewed" not in flat:
-                print("first text of the pdf:", repr(flat[:400]))
+            need = [number, "Not peer reviewed", "No human has verified any proof", "commit " + CFG["projects"]["a369713"]["commit"][:12]]
+            miss = [x for x in need if x not in flat]      # cells of the cover; a wrapped header cell is interleaved by pdftotext
+            if miss:
+                print("missing:", miss)
+                print("first text of the pdf:", repr(flat[:1200]))
                 problems.append("cover missing in " + os.path.basename(pdf))
             if "\\lbrace" in txt or "\\(" in txt or pages < 3:
                 problems.append("mathematics not rendered in " + os.path.basename(pdf))
