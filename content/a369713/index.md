@@ -21,7 +21,7 @@ These one-line summaries are not statements of theorems. The exact statements, h
 
 ## Open
 
-- **Conjecture 7.1 of AMR-2026-006**: the proposed criterion for two sum-free intervals to be isomorphic. The "if" direction is proved. **The "only if" direction is false as stated** (Example 9.20, version 12, 2026-12-18). What is open now is the corrected statement, Conjecture 9.22 of that report; it is proved for intervals of rank at most three (Theorem 9.27, version 14) and, with computer assistance, of rank four (Theorem 9.30, version 15).
+- **Conjecture 7.1 of AMR-2026-006**: the proposed criterion for two sum-free intervals to be isomorphic. The "if" direction is proved. **The "only if" direction is false as stated** (Example 9.20, version 12, 2026-12-18). The corrected statement, Conjecture 9.22 of that report, is proved for intervals of rank at most three (Theorem 9.27, version 14) and, with computer assistance, of rank four (Theorem 9.30, version 15), but **is false in rank five** (Theorem 9.33, version 16, 2026-12-19). What is open now is which statement replaces it (Question 9.35).
 - The Möbius numbers themselves (the sign and size questions behind OEIS A369713) are open in general; partial results, data and negative results are in the [repository README]({{repo:a369713}}#readme).
 
 ## Where things are

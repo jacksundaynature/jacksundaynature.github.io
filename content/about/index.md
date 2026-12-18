@@ -31,7 +31,7 @@ A printable version of a report is obtained with the browser's print function.
 
 Cite a report by its number, title, version and the commit shown on its page, for example:
 
-> AMR-2026-006, *General intervals of the factorization posets: a sufficient condition, one block against several, and a conjecture*, version 15, AI research report (not peer reviewed), jacksundaynature.github.io, source commit `14503f4` of `jacksundaynature/a369713-factorization-moebius`.
+> AMR-2026-006, *General intervals of the factorization posets: a sufficient condition, one block against several, and a conjecture*, version 16, AI research report (not peer reviewed), jacksundaynature.github.io, source commit `5e4c83f` of `jacksundaynature/a369713-factorization-moebius`.
 
 A report number stays with a report through its versions.
 

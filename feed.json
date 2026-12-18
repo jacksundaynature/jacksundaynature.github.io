@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v16",
+    "updated": "2026-12-18T15:35:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 16",
+    "summary": "Correction: Conjecture 9.22 is false in rank five (Theorem 9.33: seven explicit pairs with values at most 13, in three isomorphism classes, pairwise not equivalent under the moves of the conjecture). It remains true in rank at most four (Theorems 9.27, 9.30). Added: Proposition 9.34, Question 9.35. Status: hand proofs; examples recomputed by two independent programs; AI-refereed; not human verified; not in Lean."
+  },
+  {
     "id": "AMR-2026-006-v15",
     "updated": "2026-12-18T13:17:00Z",
     "path": "a369713/papers/general-intervals/",
