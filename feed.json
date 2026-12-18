@@ -1,5 +1,16 @@
 [
-  {"id": "AMR-2026-006-v6", "updated": "2026-12-18T00:29:00Z", "path": "a369713/papers/general-intervals/",
-   "title": "AMR-2026-006 version 6",
-   "summary": "Added: partial results on Conjecture 7.1 (when condition (C3) follows from (C1) and (C2); canonical product decomposition; termination; an infinite family; rank three with classes of two elements). Status: hand proofs; AI-reviewed; not human verified; the conjecture remains open."}
+  {
+    "id": "AMR-2026-006-v7",
+    "updated": "2026-12-18T01:23:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 7",
+    "summary": "Added: Example 9.8, a counterexample showing that condition (C3) of Definition 5.1 does not follow from (C1), (C2) and sum-freeness, and that Theorem 5.2 fails without (C3). Two sentences that called this open were changed; no theorem changed. Status: finite computation by two independent programs; not human verified; Conjecture 7.1 remains open."
+  },
+  {
+    "id": "AMR-2026-006-v6",
+    "updated": "2026-12-18T00:29:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 6",
+    "summary": "Added: partial results on Conjecture 7.1 (when condition (C3) follows from (C1) and (C2); canonical product decomposition; termination; an infinite family; rank three with classes of two elements). Status: hand proofs; AI-reviewed; not human verified; the conjecture remains open."
+  }
 ]
