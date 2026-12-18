@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v15",
+    "updated": "2026-12-18T13:17:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 15",
+    "summary": "Added: Theorem 9.30 (reduced sum-free intervals of rank four: 163 isomorphism types, and Conjecture 9.22 holds there, by a computer-assisted proof), Proposition 9.31, Proposition 9.32. Status: hand proof of completeness plus a finite computation repeated by a second program; AI-refereed; not human verified; not in Lean; Conjecture 9.22 is open in rank five and above."
+  },
+  {
     "id": "AMR-2026-006-v14",
     "updated": "2026-12-18T12:21:00Z",
     "path": "a369713/papers/general-intervals/",
