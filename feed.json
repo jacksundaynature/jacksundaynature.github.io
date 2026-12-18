@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v11",
+    "updated": "2026-12-18T05:08:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 11",
+    "summary": "Added: Theorem 9.17 (an isomorphism of sum-free intervals is induced by a local gluing if and only if it preserves simple elements in both directions and maps realizations onto realizations), Theorem 9.18 (rank at most four), Remark 9.19 (what remains of Conjecture 7.1). Status: hand proofs; AI-reviewed; not human verified; the conjecture remains open."
+  },
+  {
     "id": "AMR-2026-006-v10",
     "updated": "2026-12-18T04:00:00Z",
     "path": "a369713/papers/general-intervals/",
