@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v9",
+    "updated": "2026-12-18T02:55:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 9",
+    "summary": "Added: Theorem 9.13 (Conjecture 7.1 holds in rank three when all realization classes have two or three elements; five types), Example 9.14 (a 29-element interval with 72 automorphisms, 8 of them from local gluings), Remark 9.15. Status: hand proofs and finite computations; AI-reviewed; not human verified; the conjecture remains open in general."
+  },
+  {
     "id": "AMR-2026-006-v8",
     "updated": "2026-12-18T02:05:00Z",
     "path": "a369713/papers/general-intervals/",
