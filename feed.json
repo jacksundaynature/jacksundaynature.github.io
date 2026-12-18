@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v17",
+    "updated": "2026-12-18T17:23:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 17",
+    "summary": "Added: Proposition 9.36 and Theorem 9.37 (a branch move that connects the counterexamples of Theorem 9.33), Example 9.38, Conjecture 9.39 (isomorphic sum-free intervals have isomorphic diagrams D -> [W,y]; proposed replacement of Conjecture 9.22). Correction: the first candidate named in Question 9.35 in version 16 is false as stated. Status: hand proofs; conjecture true in rank at most four and without counterexample in bounded searches of ranks five and six; AI-refereed; not human verified; not in Lean."
+  },
+  {
     "id": "AMR-2026-006-v16",
     "updated": "2026-12-18T15:35:00Z",
     "path": "a369713/papers/general-intervals/",
