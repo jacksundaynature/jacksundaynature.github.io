@@ -42,3 +42,5 @@ Errors are corrected in a new version, and the version history at the top of eac
 ## Licence
 
 The source repositories carry their own licence files (Apache-2.0 for the factorization-poset repository).
+
+<!-- description: Who did what, the levels of evidence, how the pages are generated, how to cite a report, and how corrections are handled. -->

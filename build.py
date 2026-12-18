@@ -76,8 +76,15 @@ def versions(text):
     return (max(v) if v else None), (max(d) if d else None)
 
 
-def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True):
+PAGES = []          # (path on the site, title, description) of every page written
+
+
+def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=""):
     os.makedirs(os.path.dirname(out_file), exist_ok=True)
+    path = os.path.relpath(os.path.dirname(out_file), OUT).replace(os.sep, "/")
+    path = "" if path == "." else path + "/"
+    desc = desc or title
+    PAGES.append((path, title, desc))
     if not enabled:
         open(out_file, "w", encoding="utf-8").write(md)
         return
@@ -85,7 +92,8 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True):
     open(tmp, "w", encoding="utf-8").write(before)
     cmd = ["pandoc", "-f", "gfm+tex_math_dollars", "-t", "html5", "--mathjax=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js", "--standalone",
            "--template", os.path.join(HERE, "template.html"), "-M", "pagetitle=" + title,
-           "-V", "root=" + ("../" * depth or "./"), "--include-before-body", tmp, "-o", out_file]
+           "-V", "root=" + ("../" * depth or "./"), "-V", "canonical=" + CFG["site"] + path,
+           "-V", "description=" + desc, "--include-before-body", tmp, "-o", out_file]
     if toc:
         cmd += ["--toc", "--toc-depth=2"]
     subprocess.run(cmd, input=md.encode("utf-8"), check=True)
@@ -94,7 +102,8 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True):
 
 def main():
     args = sys.argv[1:]
-    out = os.path.abspath(args[0])
+    global OUT
+    out = OUT = os.path.abspath(args[0])
     src = os.path.abspath(args[args.index("--src") + 1]) if "--src" in args else None
     use_pandoc = "--no-pandoc" not in args
     if os.path.exists(out):
@@ -133,7 +142,9 @@ def main():
                 box.append('<dt>Evidence</dt><dd><a href="status/">status, reproduction and (where present) the ledger of statements</a></dd>')
             box.append("</dl></aside>")
             pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
-                   before="\n".join(box), toc=True, enabled=use_pandoc)
+                   before="\n".join(box), toc=True, enabled=use_pandoc,
+                   desc="%s%s. %s. AI research report; not peer reviewed; no human verification."
+                        % (paper["number"], ", version %d" % ver if ver else "", title))
             if has_status:
                 st = open(os.path.join(repo_dir, d, "README.md"), encoding="utf-8").read()
                 st = rewrite_links(math_fences(st), repo, commit, repo_dir, d, proj, 4, missing)
@@ -141,7 +152,8 @@ def main():
                 pandoc(st, os.path.join(out, proj, d, "status", "index.html"),
                        paper["number"] + " status", 4,
                        before='<p class="crumb"><a href="../">&larr; %s: the paper</a></p>' % paper["number"],
-                       enabled=use_pandoc)
+                       enabled=use_pandoc,
+                       desc="%s: status, evidence for each statement, and how to reproduce." % paper["number"])
             for t in missing:
                 problems.append("%s/%s: link target not found: %s" % (proj, d, t))
             # ledger check: every Lean name listed for this paper must be declared in its Lean files
@@ -178,10 +190,36 @@ def main():
             if "{{" in md:
                 problems.append("unfilled placeholder in " + rel)
             title = re.search(r"^# (.+)$", md, re.M).group(1).strip()
-            pandoc(md, os.path.join(out, *parts, "index.html"), title, len(parts), enabled=use_pandoc)
+            dm = re.search(r"<!-- description: (.+?) -->", md)
+            if not dm:
+                problems.append("no description in " + rel)
+            pandoc(md, os.path.join(out, *parts, "index.html"), title, len(parts), enabled=use_pandoc,
+                   desc=dm.group(1) if dm else "")
 
     shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "style.css"))
     open(os.path.join(out, ".nojekyll"), "w").close()
+    site = CFG["site"]
+    esc = lambda x: html.escape(x, quote=True)
+    # sitemap and robots
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += ["<url><loc>%s</loc></url>" % esc(site + p) for p, _, _ in sorted(PAGES)]
+    open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm + ["</urlset>", ""]))
+    open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % site)
+    # Atom feed: new versions and changes of status only (feed.json, newest first)
+    feed = json.load(open(os.path.join(HERE, "feed.json"), encoding="utf-8"))
+    known = set(p for p, _, _ in PAGES)
+    at = ['<?xml version="1.0" encoding="UTF-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
+          "<title>AI Mathematics Research Reports: versions and changes of status</title>",
+          '<link href="%s"/>' % site, '<link rel="self" href="%sfeed.xml"/>' % site,
+          "<id>%s</id>" % site, "<updated>%s</updated>" % feed[0]["updated"],
+          "<author><name>jacksundaynature (AI-produced reports; not peer reviewed)</name></author>"]
+    for e in feed:
+        if e["path"] not in known:
+            problems.append("feed entry points to a page that does not exist: " + e["path"])
+        at += ["<entry>", "<title>%s</title>" % esc(e["title"]), '<link href="%s"/>' % esc(site + e["path"]),
+               "<id>%s#%s</id>" % (esc(site + e["path"]), esc(e["id"])), "<updated>%s</updated>" % e["updated"],
+               "<summary>%s</summary>" % esc(e["summary"]), "</entry>"]
+    open(os.path.join(out, "feed.xml"), "w", encoding="utf-8").write("\n".join(at + ["</feed>", ""]))
     if os.path.isdir(work):
         shutil.rmtree(work)
     n = sum(len(fs) for _, _, fs in os.walk(out))

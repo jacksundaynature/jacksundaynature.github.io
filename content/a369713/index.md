@@ -30,3 +30,5 @@ These one-line summaries are not statements of theorems. The exact statements, h
 - Programs: [`scripts/`]({{repo:a369713}}/tree/{{commit:a369713}}/scripts)
 - Reports of the AI referees: [`reviews/`]({{repo:a369713}}/tree/{{commit:a369713}}/reviews)
 - Negative results and counterexamples: [`negative_results.md`]({{repo:a369713}}/blob/{{commit:a369713}}/negative_results.md), [`counterexamples.md`]({{repo:a369713}}/blob/{{commit:a369713}}/counterexamples.md)
+
+<!-- description: Six AI-produced reports on the poset of factorizations of an integer (multiset partitions under refinement): Cohen-Macaulayness, Moebius signs, rank numbers, automorphisms, classification of intervals. Not peer reviewed. -->

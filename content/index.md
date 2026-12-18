@@ -30,3 +30,5 @@ A whole report is a lot to take on. Smaller questions that would help:
 - Is there a counterexample to a stated conjecture?
 
 Issues on the source repositories are the place for such remarks.
+
+<!-- description: An archive of AI-produced mathematics research reports with Lean 4 formalizations: not peer reviewed, no human verification, evidence stated for each result. -->

@@ -14,3 +14,5 @@ theorem MMN.Final.kneser_hamiltonian :
 - To trust the result, read the statement above and the definition of `KneserFactor.kneser`.
 
 Source repository: [{{repo:kneser}}]({{repo:kneser}}) (this page describes commit `{{commit:kneser}}`). Its README gives the files, the build instructions and the details.
+
+<!-- description: A Lean 4 / Mathlib formalization, written by AI systems, of the theorem of Merino, Muetze and Namrata that Kneser graphs K(n,k) with n >= 2k+3 are Hamiltonian. -->
