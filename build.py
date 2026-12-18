@@ -76,6 +76,7 @@ def versions(text):
     return (max(v) if v else None), (max(d) if d else None)
 
 
+PDFS = []           # (html file, pdf file, report number)
 PAGES = []          # (path on the site, title, description) of every page written
 
 
@@ -140,7 +141,24 @@ def main():
                    % (gh, commit[:7], repo)]
             if has_status:
                 box.append('<dt>Evidence</dt><dd><a href="status/">status, reproduction and (where present) the ledger of statements</a></dd>')
+            tag = "v%d" % ver if ver else (date or "undated")
+            pdf_name = "%s-%s.pdf" % (paper["number"], tag)
+            box.append('<dt>PDF</dt><dd><a href="%s">%s</a> (this version, generated from the same commit)</dd>' % (pdf_name, pdf_name))
             box.append("</dl></aside>")
+            cover = ['<section class="cover">', '<p class="cv-series">AI Mathematics Research Reports</p>',
+                     '<p class="cv-num">%s</p>' % paper["number"], '<p class="cv-title">%s</p>' % html.escape(title),
+                     "<table>",
+                     "<tr><th>Version</th><td>%s%s</td></tr>" % ("version %d" % ver if ver else "not numbered", ", dated %s" % date if date else ""),
+                     "<tr><th>Source</th><td>commit %s of github.com/%s, file %s/paper.md</td></tr>" % (commit, repo, d),
+                     "<tr><th>Produced by</th><td>AI systems (Anthropic Claude, OpenAI Codex); see the provenance section of the report</td></tr>",
+                     "<tr><th>Peer review</th><td>None. Not peer reviewed.</td></tr>",
+                     "<tr><th>Human verification</th><td>None. No human has verified any proof, computation or formalization.</td></tr>",
+                     "<tr><th>Formalization</th><td>%s</td></tr>" % html.escape(paper.get("formal", "See the status paragraph at the start of the report.")),
+                     "<tr><th>Novelty</th><td>Not established beyond the searches described in the report.</td></tr>",
+                     "<tr><th>Online</th><td>%s%s/%s/</td></tr>" % (CFG["site"], proj, d),
+                     "</table>", "</section>"]
+            box = cover + box
+            PDFS.append((os.path.join(out, proj, d, "index.html"), os.path.join(out, proj, d, pdf_name), paper["number"]))
             pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
                    before="\n".join(box), toc=True, enabled=use_pandoc,
                    desc="%s%s. %s. AI research report; not peer reviewed; no human verification."
@@ -198,6 +216,19 @@ def main():
 
     shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "style.css"))
     open(os.path.join(out, ".nojekyll"), "w").close()
+    if "--pdf" in args:
+        for src_html, pdf, number in PDFS:
+            subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",
+                            "--virtual-time-budget=180000", "--no-pdf-header-footer",
+                            "--print-to-pdf=" + pdf, "file://" + src_html], check=True,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            txt = subprocess.run(["pdftotext", pdf, "-"], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
+            pages = txt.count("\f")
+            print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages")
+            if number not in txt or "Human verification" not in txt:
+                problems.append("cover missing in " + os.path.basename(pdf))
+            if "\\lbrace" in txt or "\\(" in txt or pages < 3:
+                problems.append("mathematics not rendered in " + os.path.basename(pdf))
     site = CFG["site"]
     esc = lambda x: html.escape(x, quote=True)
     # sitemap and robots

@@ -5,15 +5,54 @@
       "repo": "jacksundaynature/a369713-factorization-moebius",
       "commit": "c94369199e851a076c3836072cfb62ce92421a30",
       "papers": [
-        {"dir": "cm-classification", "number": "AMR-2026-001", "label": "P1"},
-        {"dir": "moebius-order", "number": "AMR-2026-002", "label": "P2"},
-        {"dir": "rank-numbers", "number": "AMR-2026-003", "label": "P3"},
-        {"dir": "automorphisms", "number": "AMR-2026-004", "label": "P4"},
-        {"dir": "intervals", "number": "AMR-2026-005", "label": "P5"},
-        {"dir": "general-intervals", "number": "AMR-2026-006", "label": "P6",
-         "lean_dir": "lean/general-intervals",
-         "lean_names": ["br_mem", "br_surj", "br_le", "local_gluing", "prod_iso_card", "prod_iso",
-                        "lc_ne", "lc_ne_nat", "same_lc", "same_lc_nat", "separated"]}
+        {
+          "dir": "cm-classification",
+          "number": "AMR-2026-001",
+          "label": "P1",
+          "formal": "Only the order-theoretic facts listed in Section 9 are in Lean 4; no topological theorem is formalized."
+        },
+        {
+          "dir": "moebius-order",
+          "number": "AMR-2026-002",
+          "label": "P2"
+        },
+        {
+          "dir": "rank-numbers",
+          "number": "AMR-2026-003",
+          "label": "P3"
+        },
+        {
+          "dir": "automorphisms",
+          "number": "AMR-2026-004",
+          "label": "P4",
+          "formal": "The main theorems are proved in Lean 4 with Mathlib (standard axioms only)."
+        },
+        {
+          "dir": "intervals",
+          "number": "AMR-2026-005",
+          "label": "P5",
+          "formal": "The main theorems are proved in Lean 4 with Mathlib; the table in Section 1.3 lists every statement."
+        },
+        {
+          "dir": "general-intervals",
+          "number": "AMR-2026-006",
+          "label": "P6",
+          "lean_dir": "lean/general-intervals",
+          "lean_names": [
+            "br_mem",
+            "br_surj",
+            "br_le",
+            "local_gluing",
+            "prod_iso_card",
+            "prod_iso",
+            "lc_ne",
+            "lc_ne_nat",
+            "same_lc",
+            "same_lc_nat",
+            "separated"
+          ],
+          "formal": "All theorems except Theorem 4.1 and the results of Section 9 are proved in Lean 4 with Mathlib. Conjecture 7.1 is open."
+        }
       ]
     },
     "kneser": {
