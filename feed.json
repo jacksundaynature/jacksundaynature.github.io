@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v8",
+    "updated": "2026-12-18T02:05:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 8",
+    "summary": "Added: Theorem 9.9 (if all realization classes are pairs, every isomorphism comes from a local gluing, in any rank) and Propositions 9.10-9.12 on the independence of the procedure from choices. Status: hand proofs; AI-reviewed; not human verified; Conjecture 7.1 remains open in general."
+  },
+  {
     "id": "AMR-2026-006-v7",
     "updated": "2026-12-18T01:23:00Z",
     "path": "a369713/papers/general-intervals/",
