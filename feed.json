@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v13",
+    "updated": "2026-12-18T09:05:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 13",
+    "summary": "Added: Theorem 9.24 (under (C1) and (C2), condition (C3) holds if and only if the replacement gives an isomorphic interval), Theorem 9.25 (an invariant of the moves of Conjecture 9.22; in particular the number of realizations), Theorem 9.26 (the equivalence of Conjecture 9.22 is decidable), a 26-block example in Example 9.20. Status: hand proofs and finite computations; AI-refereed; not human verified; Conjecture 9.22 is open."
+  },
+  {
     "id": "AMR-2026-006-v12",
     "updated": "2026-12-18T07:27:00Z",
     "path": "a369713/papers/general-intervals/",
