@@ -1,0 +1,194 @@
+#!/usr/bin/env python3
+"""Build the site: fetch each source repository at the commit pinned in sources.json,
+turn the Markdown papers into HTML pages with pandoc, and render the hand-written pages
+in content/.  Standard library only.  Usage: python3 build.py OUT [--src DIR] [--no-pandoc]
+
+--src DIR     use DIR/<project> as an existing checkout instead of fetching
+--no-pandoc   run every step except pandoc (checks links and the ledger names)
+"""
+import json, os, re, shutil, subprocess, sys, html
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
+
+
+def fetch(repo, commit, dest):
+    os.makedirs(dest)
+    run = lambda *a: subprocess.run(["git", "-C", dest] + list(a), check=True)
+    run("init", "-q")
+    run("fetch", "-q", "--depth", "1", "https://github.com/%s.git" % repo, commit)
+    run("checkout", "-q", "FETCH_HEAD")
+
+
+def math_fences(text):
+    """```math fences -> $$ displays (pandoc reads these with tex_math_dollars)."""
+    out, inside = [], False
+    for line in text.split("\n"):
+        s = line.strip()
+        if not inside and s == "```math":
+            inside = True
+            out += ["", "$$"]
+        elif inside and s == "```":
+            inside = False
+            out += ["$$", ""]
+        else:
+            out.append(line)
+    assert not inside, "unclosed math fence"
+    return "\n".join(out)
+
+
+LINK = re.compile(r"\]\(([^)\s]+)\)")
+
+
+def rewrite_links(text, repo, commit, repo_dir, file_dir, proj, depth, missing):
+    """Relative links: to another paper -> its page on this site; anything else -> the
+    file on GitHub at the pinned commit."""
+    root = "../" * depth
+
+    def sub(m):
+        t = m.group(1)
+        if re.match(r"[a-z]+:", t) or t.startswith("#"):
+            return m.group(0)
+        path, _, frag = t.partition("#")
+        full = os.path.normpath(os.path.join(file_dir, path))
+        if full.startswith(".."):
+            missing.append(t)
+            return m.group(0)
+        if not os.path.exists(os.path.join(repo_dir, full)):
+            if "/" in t or "." in t:      # looks like a path; otherwise it is mathematics such as f](1-x)
+                missing.append(t)
+            return m.group(0)
+        frag = "#" + frag if frag else ""
+        mm = re.fullmatch(r"papers/([^/]+)/paper\.md", full)
+        if mm:
+            return "](%s%s/papers/%s/%s)" % (root, proj, mm.group(1), frag)
+        mm = re.fullmatch(r"papers/([^/]+)/README\.md", full)
+        if mm:
+            return "](%s%s/papers/%s/status/%s)" % (root, proj, mm.group(1), frag)
+        return "](https://github.com/%s/blob/%s/%s%s)" % (repo, commit, full, frag)
+
+    return LINK.sub(sub, text)
+
+
+def versions(text):
+    v = [int(x) for x in re.findall(r"^(?:20\d\d-\d\d-\d\d) \(version (\d+)", text, re.M)]
+    d = re.findall(r"^(20\d\d-\d\d-\d\d)\b", text, re.M)
+    return (max(v) if v else None), (max(d) if d else None)
+
+
+def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True):
+    os.makedirs(os.path.dirname(out_file), exist_ok=True)
+    if not enabled:
+        open(out_file, "w", encoding="utf-8").write(md)
+        return
+    tmp = out_file + ".before"
+    open(tmp, "w", encoding="utf-8").write(before)
+    cmd = ["pandoc", "-f", "gfm+tex_math_dollars", "-t", "html5", "--mathjax", "--standalone",
+           "--template", os.path.join(HERE, "template.html"), "-M", "pagetitle=" + title,
+           "-V", "root=" + ("../" * depth or "./"), "--include-before-body", tmp, "-o", out_file]
+    if toc:
+        cmd += ["--toc", "--toc-depth=2"]
+    subprocess.run(cmd, input=md.encode("utf-8"), check=True)
+    os.remove(tmp)
+
+
+def main():
+    args = sys.argv[1:]
+    out = os.path.abspath(args[0])
+    src = os.path.abspath(args[args.index("--src") + 1]) if "--src" in args else None
+    use_pandoc = "--no-pandoc" not in args
+    if os.path.exists(out):
+        sys.exit("output directory exists: " + out)
+    os.makedirs(out)
+    work = out + ".src"
+    problems, index_rows = [], {}
+
+    for proj, p in CFG["projects"].items():
+        repo, commit = p["repo"], p["commit"]
+        if src:
+            repo_dir = os.path.join(src, proj)
+        else:
+            repo_dir = os.path.join(work, proj)
+            fetch(repo, commit, repo_dir)
+        rows = []
+        for paper in p["papers"]:
+            d = "papers/" + paper["dir"]
+            text = open(os.path.join(repo_dir, d, "paper.md"), encoding="utf-8").read()
+            text = "\n".join(l for l in text.split("\n") if not l.startswith("Rendering note:"))
+            title = re.search(r"^# (.+)$", text, re.M).group(1).strip()
+            ver, date = versions(text)
+            missing = []
+            depth = 3
+            body = rewrite_links(math_fences(text), repo, commit, repo_dir, d, proj, depth, missing)
+            has_status = os.path.exists(os.path.join(repo_dir, d, "README.md"))
+            gh = "https://github.com/%s/blob/%s/%s" % (repo, commit, d)
+            box = ['<aside class="meta"><dl>',
+                   "<dt>Report</dt><dd>%s</dd>" % paper["number"],
+                   "<dt>Status</dt><dd>AI research report; not peer reviewed; no human has verified it</dd>",
+                   "<dt>Version</dt><dd>%s%s</dd>" % ("version %d" % ver if ver else "see the dates below the title",
+                                                     ", last dated %s" % date if date else ""),
+                   '<dt>Source</dt><dd><a href="%s/paper.md">paper.md</a> at commit <code>%s</code> of <code>%s</code></dd>'
+                   % (gh, commit[:7], repo)]
+            if has_status:
+                box.append('<dt>Evidence</dt><dd><a href="status/">status, reproduction and (where present) the ledger of statements</a></dd>')
+            box.append("</dl></aside>")
+            pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
+                   before="\n".join(box), toc=True, enabled=use_pandoc)
+            if has_status:
+                st = open(os.path.join(repo_dir, d, "README.md"), encoding="utf-8").read()
+                st = rewrite_links(math_fences(st), repo, commit, repo_dir, d, proj, 4, missing)
+                st = st.replace("](../../%s/papers/%s/)" % (proj, paper["dir"]), "](../)")
+                pandoc(st, os.path.join(out, proj, d, "status", "index.html"),
+                       paper["number"] + " status", 4,
+                       before='<p class="crumb"><a href="../">&larr; %s: the paper</a></p>' % paper["number"],
+                       enabled=use_pandoc)
+            for t in missing:
+                problems.append("%s/%s: link target not found: %s" % (proj, d, t))
+            # ledger check: every Lean name listed for this paper must be declared in its Lean files
+            if "lean_names" in paper:
+                ld = os.path.join(repo_dir, paper["lean_dir"])
+                lean = "\n".join(open(os.path.join(ld, f), encoding="utf-8").read()
+                                 for f in sorted(os.listdir(ld)) if f.endswith(".lean"))
+                for name in paper["lean_names"]:
+                    if not re.search(r"^(?:theorem|lemma) %s\b" % re.escape(name), lean, re.M):
+                        problems.append("%s: Lean declaration not found: %s" % (paper["number"], name))
+                for bad in ("sorry", "native_decide", "admit"):
+                    if re.search(r"\b%s\b" % bad, lean):
+                        problems.append("%s: '%s' occurs in %s" % (paper["number"], bad, paper["lean_dir"]))
+                if re.search(r"^axiom\b", lean, re.M):
+                    problems.append("%s: an axiom is declared in %s" % (paper["number"], paper["lean_dir"]))
+            rows.append("| %s | [%s](papers/%s/) | %s | %s |" % (
+                paper["number"], title, paper["dir"],
+                "version %d" % ver if ver else "", "[status](papers/%s/status/)" % paper["dir"] if has_status else ""))
+        index_rows[proj] = "\n".join(["| Report | Title | Version | Evidence |", "|---|---|---|---|"] + rows)
+
+    # hand-written pages
+    croot = os.path.join(HERE, "content")
+    for dp, _, files in os.walk(croot):
+        for f in files:
+            if not f.endswith(".md"):
+                continue
+            rel = os.path.relpath(os.path.join(dp, f), croot)
+            parts = rel.split(os.sep)[:-1]
+            md = open(os.path.join(dp, f), encoding="utf-8").read()
+            for proj, p in CFG["projects"].items():
+                md = md.replace("{{papers:%s}}" % proj, index_rows.get(proj, ""))
+                md = md.replace("{{commit:%s}}" % proj, p["commit"][:7])
+                md = md.replace("{{repo:%s}}" % proj, "https://github.com/" + p["repo"])
+            if "{{" in md:
+                problems.append("unfilled placeholder in " + rel)
+            title = re.search(r"^# (.+)$", md, re.M).group(1).strip()
+            pandoc(md, os.path.join(out, *parts, "index.html"), title, len(parts), enabled=use_pandoc)
+
+    shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "style.css"))
+    open(os.path.join(out, ".nojekyll"), "w").close()
+    if os.path.isdir(work):
+        shutil.rmtree(work)
+    n = sum(len(fs) for _, _, fs in os.walk(out))
+    print("files written:", n)
+    for x in problems:
+        print("PROBLEM:", x)
+    sys.exit(1 if problems else 0)
+
+
+main()

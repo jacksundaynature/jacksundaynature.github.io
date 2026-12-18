@@ -1,0 +1,25 @@
+{
+  "site": "https://jacksundaynature.github.io/",
+  "projects": {
+    "a369713": {
+      "repo": "jacksundaynature/a369713-factorization-moebius",
+      "commit": "7adb26cda75fe06d8aaa2ad890aa190a5c1ecec3",
+      "papers": [
+        {"dir": "cm-classification", "number": "AMR-2026-001", "label": "P1"},
+        {"dir": "moebius-order", "number": "AMR-2026-002", "label": "P2"},
+        {"dir": "rank-numbers", "number": "AMR-2026-003", "label": "P3"},
+        {"dir": "automorphisms", "number": "AMR-2026-004", "label": "P4"},
+        {"dir": "intervals", "number": "AMR-2026-005", "label": "P5"},
+        {"dir": "general-intervals", "number": "AMR-2026-006", "label": "P6",
+         "lean_dir": "lean/general-intervals",
+         "lean_names": ["br_mem", "br_surj", "br_le", "local_gluing", "prod_iso_card", "prod_iso",
+                        "lc_ne", "lc_ne_nat", "same_lc", "same_lc_nat", "separated"]}
+      ]
+    },
+    "kneser": {
+      "repo": "jacksundaynature/kneser-hamiltonian-lean",
+      "commit": "10d49ab3b0f582480dc42802435d6593f3e67f71",
+      "papers": []
+    }
+  }
+}

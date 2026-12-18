@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$pagetitle$ · AI Mathematics Research Reports</title>
+<link rel="stylesheet" href="$root$style.css">
+$if(math)$
+$math$
+$endif$
+</head>
+<body>
+<div class="banner">AI-generated research · not peer reviewed · no human has verified the mathematics</div>
+<header class="site">
+<a class="name" href="$root$">AI Mathematics Research Reports</a>
+<nav><a href="$root$a369713/">Factorization posets</a> <a href="$root$kneser/">Kneser graphs</a> <a href="$root$about/">About and citing</a></nav>
+</header>
+<main>
+$for(include-before)$
+$include-before$
+$endfor$
+$if(toc)$
+<details class="toc"><summary>Contents</summary>
+$toc$
+</details>
+$endif$
+$body$
+</main>
+<footer>These pages are generated from the public repositories at fixed commits; see <a href="$root$about/">About and citing</a>. Not a journal.</footer>
+</body>
+</html>

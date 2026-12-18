@@ -1,0 +1,32 @@
+# AI Mathematics Research Reports
+
+Research reports in combinatorics and formalized mathematics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex), published by the account `jacksundaynature`.
+
+**Read this first.** Nothing here has been peer reviewed, and no human has verified the mathematics. What can be checked independently is stated for each result: a Lean 4 proof, a published computation, a report by an AI referee of a different model family, or only a proof in the text. Novelty has not been established beyond the literature searches described in each report. This site is an archive of reports, not a journal.
+
+## Projects
+
+### [Factorization posets (multiset partitions under refinement)](a369713/)
+
+The poset of unordered factorizations of an integer, ordered by merging factors; equivalently the partitions of a multiset ordered by refinement. Six reports: Cohen–Macaulayness and shellability, order structure and Möbius signs, rank numbers, automorphisms, and the classification of intervals up to isomorphism. The classifications of automorphisms, of lower intervals and of upper intervals are proved in Lean 4.
+
+### [Kneser graphs are Hamiltonian: a Lean 4 formalization](kneser/)
+
+A formalization of the main case $n \ge 2k+3$ of the theorem of Merino, Mütze and Namrata. The theorem is theirs; only the formalization is new work here, and no claim is made that it is the first.
+
+## How to read a report
+
+- Each report has a **report number** (AMR-2026-…), a version, and the commit of the source repository from which the page was generated.
+- Each report says, statement by statement, what supports it. The levels are: **Lean** (statement and proof checked by Lean 4 with Mathlib, standard axioms only), **computation** (a published program), **AI-reviewed**, **hand** (a proof in the text only), **conjecture**. "Human checked" currently applies to nothing.
+- Corrections are recorded in each report's version history. See [About and citing](about/).
+
+## If you want to check something
+
+A whole report is a lot to take on. Smaller questions that would help:
+
+- Does a Lean statement say what the corresponding theorem in the text says?
+- Is a particular finite computation exhaustive in the range it claims?
+- Is a result already in the literature?
+- Is there a counterexample to a stated conjecture?
+
+Issues on the source repositories are the place for such remarks.
