@@ -15,13 +15,13 @@ For a positive integer $N$, take the unordered factorizations of $N$ into factor
 - **AMR-2026-003.** Log-concavity of the rank numbers when at least one prime occurs once, reduced to a condition on a kernel that is certified for stated ranges; a description of the known failures.
 - **AMR-2026-004.** Every automorphism of $V_\lambda$ comes from a permutation of primes with equal exponents, except for $\lambda\in\{(2,1),(3,1),(4),(5)\}$; and $V_\lambda$ determines $\lambda$ except $V_{(2)}\cong V_{(1,1)}$. Evidence: Lean.
 - **AMR-2026-005.** When two lower intervals $[\hat0,x]$, $[\hat0,y]$ are isomorphic (a normal form and a gluing criterion), and when two upper intervals $[x,\hat1]$, $[y,\hat1]$ are isomorphic. Evidence: Lean for the main theorems; the table in Section 1.3 of the report lists every statement.
-- **AMR-2026-006.** General intervals $[x,y]$: a sufficient condition for isomorphism, rigidity results for "sum-free" intervals, one merged group against several, and a conjectured criterion. Evidence: Lean for all theorems except Theorem 4.1 (proof in the text and a finite computation); the conjecture is open.
+- **AMR-2026-006.** General intervals $[x,y]$: a sufficient condition for isomorphism, rigidity results for "sum-free" intervals, one merged group against several, and a conjectured criterion. Evidence: Lean for all theorems except Theorem 4.1 (proof in the text and a finite computation); the conjecture is false as stated (Example 9.20 of version 12); a corrected statement is open.
 
 These one-line summaries are not statements of theorems. The exact statements, hypotheses and evidence are in the reports.
 
 ## Open
 
-- **Conjecture 7.1 of AMR-2026-006**: the proposed criterion for two sum-free intervals to be isomorphic. The "if" direction is proved; no counterexample to "only if" was found in the ranges of Section 7 of that report.
+- **Conjecture 7.1 of AMR-2026-006**: the proposed criterion for two sum-free intervals to be isomorphic. The "if" direction is proved. **The "only if" direction is false as stated** (Example 9.20, version 12, 2026-12-18). What is open now is the corrected statement, Conjecture 9.22 of that report.
 - The Möbius numbers themselves (the sign and size questions behind OEIS A369713) are open in general; partial results, data and negative results are in the [repository README]({{repo:a369713}}#readme).
 
 ## Where things are
