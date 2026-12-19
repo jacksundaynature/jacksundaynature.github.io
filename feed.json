@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v19",
+    "updated": "2026-12-19T00:46:00Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 19",
+    "summary": "Verification: the list of 8,144 enriched types of rank four behind Theorem 9.30 was enumerated again by a second program written independently; same list, same 163 isomorphism classes. No statement changed. Status: computer-assisted; AI-refereed; not human verified; not in Lean."
+  },
+  {
     "id": "AMR-2026-006-v18",
     "updated": "2026-12-18T18:01:00Z",
     "path": "a369713/papers/general-intervals/",
