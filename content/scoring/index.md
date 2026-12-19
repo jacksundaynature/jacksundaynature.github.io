@@ -4,7 +4,7 @@ A judge sees $n$ performances one at a time, in random order, and must give each
 
 **Status.** AI-produced; refereed by a second AI system; not peer reviewed; no human has verified any proof or computation. The models are mathematical models and make no claim about how any real judge behaves. Source repository: [{{repo:scoring}}]({{repo:scoring}}), pages generated from commit `{{commit:scoring}}`.
 
-## Report
+## Reports
 
 {{papers:scoring}}
 
@@ -18,6 +18,7 @@ A judge sees $n$ performances one at a time, in random order, and must give each
 - **A judge who knows the quality distribution.** Expected ties depend only on $\sum p_i^2$ for the label frequencies $p$; comparison with the rank-only judge; the quantizer that best separates the top three. Evidence: proofs and exact computation, refereed once.
 - **Data.** Descriptive statistics of the first-round scores of a televised contest, 2001–2025: how the score distribution narrowed, ties against several benchmarks, running position and advancement. They describe the inputs of the model and do not test it. The report names no judge and no contestant.
 - **Running order, disclosure, revision.** In a simulation model calibrated to the scores: how an act's chance to advance depends on its position, how three disclosure regimes for the other judges' scores compare, and what a revision after the last act changes. Evidence: simulation, a few proved statements, refereed once and revised; the comparisons use the same data as the calibration and are not an independent validation.
+- **AMR-2026-009 (published before the event).** A probabilistic forecast of the 2026 final of the contest from past records and the running order, averaged exactly over all $10!$ running orders, with its validation and a scoring rule fixed in advance. In validation the winner is not predicted better than by the uniform forecast; reaching the final three is, modestly. Evidence: computation reproduced by the AI referee; the outcome will be scored in a later version.
 
 These one-line summaries are not statements of theorems. The exact statements, hypotheses and evidence are in the report.
 

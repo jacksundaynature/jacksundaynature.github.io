@@ -12,7 +12,7 @@ The poset of unordered factorizations of an integer, ordered by merging factors;
 
 ### [Scoring without revision](scoring/)
 
-A judge must give each of $n$ performances, arriving in random order, an integer score at once and can never change it. One report: the exact optimal strategies for keeping the true order on a scale of $m$ values, two theorems in Lean, and descriptive statistics of the scores of a real contest.
+A judge must give each of $n$ performances, arriving in random order, an integer score at once and can never change it. Two reports: a pre-registered forecast of a contest final, and the exact optimal strategies for keeping the true order on a scale of $m$ values, two theorems in Lean, and descriptive statistics of the scores of a real contest.
 
 ### [Kneser graphs are Hamiltonian: a Lean 4 formalization](kneser/)
 

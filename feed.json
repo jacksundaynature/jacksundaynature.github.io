@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-009-v1",
+    "updated": "2026-12-19T04:42:38Z",
+    "path": "scoring/papers/forecast-2026/",
+    "title": "AMR-2026-009 version 1: How predictable is a comedy contest? A pre-registered forecast",
+    "summary": "New report, published before the event: a probabilistic forecast of the 2026 final of a televised contest from 21 past editions, averaged exactly over all 10! running orders, with validation and a scoring rule fixed in advance. In validation the winner is not predicted better than by the uniform forecast; reaching the final three is, modestly. Status: computation reproduced by a second AI system; not human verified."
+  },
+  {
     "id": "AMR-2026-007-v2",
     "updated": "2026-12-19T04:07:40Z",
     "path": "scoring/papers/sequential-scoring/",

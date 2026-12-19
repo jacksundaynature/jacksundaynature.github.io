@@ -63,7 +63,7 @@
     },
     "scoring": {
       "repo": "jacksundaynature/scoring-without-revision",
-      "commit": "1ebf0ddcdc71c94ac0d4546b9b393d6e46b884f7",
+      "commit": "1d0e484a2ae6ab53be47840bc5f5bb6dbc71d71b",
       "papers": [
         {
           "dir": "sequential-scoring",
@@ -76,6 +76,12 @@
             "worst_case"
           ],
           "formal": "Theorems 1 and 2 (the latter for the relaxation L) are proved in Lean 4 with Mathlib; the other results are not."
+        },
+        {
+          "dir": "forecast-2026",
+          "number": "AMR-2026-009",
+          "label": "S2",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     },
