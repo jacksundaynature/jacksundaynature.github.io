@@ -158,7 +158,7 @@ def main():
                      "<tr><th>Online</th><td>%s%s/%s/</td></tr>" % (CFG["site"], proj, d),
                      "</table>", "</section>"]
             box = cover + box
-            PDFS.append((os.path.join(out, proj, d, "index.html"), os.path.join(out, proj, d, pdf_name), paper["number"]))
+            PDFS.append((os.path.join(out, proj, d, "index.html"), os.path.join(out, proj, d, pdf_name), paper["number"], commit))
             pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
                    before="\n".join(box), toc=True, enabled=use_pandoc,
                    desc="%s%s. %s. AI research report; not peer reviewed; no human verification."
@@ -217,7 +217,7 @@ def main():
     shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "style.css"))
     open(os.path.join(out, ".nojekyll"), "w").close()
     if "--pdf" in args:
-        for src_html, pdf, number in PDFS:
+        for src_html, pdf, number, pcommit in PDFS:
             subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",
                             "--virtual-time-budget=180000", "--no-pdf-header-footer",
                             "--print-to-pdf=" + pdf, "file://" + src_html], check=True,
@@ -227,7 +227,7 @@ def main():
             print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages")
             import unicodedata
             flat = " ".join(unicodedata.normalize("NFKC", txt).split())   # pdftotext keeps the fi ligature
-            need = [number, "Not peer reviewed", "No human has verified any proof", "commit " + CFG["projects"]["a369713"]["commit"][:12]]
+            need = [number, "Not peer reviewed", "No human has verified any proof", "commit " + pcommit[:12]]
             miss = [x for x in need if x not in flat]      # cells of the cover; a wrapped header cell is interleaved by pdftotext
             if miss:
                 print("missing:", miss)

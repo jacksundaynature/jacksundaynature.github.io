@@ -55,6 +55,24 @@
         }
       ]
     },
+    "scoring": {
+      "repo": "jacksundaynature/scoring-without-revision",
+      "commit": "ac0aced32a7cb319f8e8b28d63610f730128b67f",
+      "papers": [
+        {
+          "dir": "sequential-scoring",
+          "number": "AMR-2026-007",
+          "label": "S1",
+          "lean_dir": "lean",
+          "lean_names": [
+            "L_upper",
+            "win_iff",
+            "worst_case"
+          ],
+          "formal": "Theorems 1 and 2 (the latter for the relaxation L) are proved in Lean 4 with Mathlib; the other results are not."
+        }
+      ]
+    },
     "kneser": {
       "repo": "jacksundaynature/kneser-hamiltonian-lean",
       "commit": "10d49ab3b0f582480dc42802435d6593f3e67f71",

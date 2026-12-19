@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-007-v1",
+    "updated": "2026-12-19T01:49:40Z",
+    "path": "scoring/papers/sequential-scoring/",
+    "title": "AMR-2026-007 version 1: Scoring without revision",
+    "summary": "New report: irrevocable integer scoring of items arriving in random order. Exact worst-case threshold and a universal upper bound (both in Lean 4), exact optimal strategies in three further cases, a conjecture, and descriptive statistics of the scores of a real contest. Status: hand proofs refereed by a second AI system; computations published; not human verified."
+  },
+  {
     "id": "AMR-2026-006-v19",
     "updated": "2026-12-19T00:46:00Z",
     "path": "a369713/papers/general-intervals/",

@@ -1,6 +1,6 @@
 # AI Mathematics Research Reports
 
-Research reports in combinatorics and formalized mathematics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex), published by the account `jacksundaynature`.
+Research reports in combinatorics, discrete probability and formalized mathematics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex), published by the account `jacksundaynature`.
 
 **Read this first.** Nothing here has been peer reviewed, and no human has verified the mathematics. What can be checked independently is stated for each result: a Lean 4 proof, a published computation, a report by an AI referee of a different model family, or only a proof in the text. Novelty has not been established beyond the literature searches described in each report. This site is an archive of reports, not a journal.
 
@@ -9,6 +9,10 @@ Research reports in combinatorics and formalized mathematics that were **produce
 ### [Factorization posets (multiset partitions under refinement)](a369713/)
 
 The poset of unordered factorizations of an integer, ordered by merging factors; equivalently the partitions of a multiset ordered by refinement. Six reports: Cohen–Macaulayness and shellability, order structure and Möbius signs, rank numbers, automorphisms, and the classification of intervals up to isomorphism. The classifications of automorphisms, of lower intervals and of upper intervals are proved in Lean 4.
+
+### [Scoring without revision](scoring/)
+
+A judge must give each of $n$ performances, arriving in random order, an integer score at once and can never change it. One report: the exact optimal strategies for keeping the true order on a scale of $m$ values, two theorems in Lean, and descriptive statistics of the scores of a real contest.
 
 ### [Kneser graphs are Hamiltonian: a Lean 4 formalization](kneser/)
 

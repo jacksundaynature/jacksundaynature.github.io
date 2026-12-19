@@ -1,0 +1,36 @@
+# Scoring without revision
+
+A judge sees $n$ performances one at a time, in random order, and must give each an integer score from a scale of $m$ values at once; a score can never be changed. How should the judge score so that the final scores reproduce the true order, with no ties and no inversions? The report treats this as a problem about binary trees: a strategy is a tree with $m$ nodes, and it succeeds when the random binary search tree of the $n$ items embeds in it.
+
+**Status.** AI-produced; refereed by a second AI system; not peer reviewed; no human has verified any proof or computation. The models are mathematical models and make no claim about how any real judge behaves. Source repository: [{{repo:scoring}}]({{repo:scoring}}), pages generated from commit `{{commit:scoring}}`.
+
+## Report
+
+{{papers:scoring}}
+
+## What the report claims
+
+- **Worst case.** Against any arrival order, strict order can be kept for $n$ items exactly when $m\ge 2^n-1$: six items on a 0–100 scale, four on a band of 21 values. Evidence: Lean. Essentially known.
+- **Upper bound.** No strategy succeeds with probability more than $1-(2^n-1-m)/n!$. Evidence: the inequality for the relaxation is in Lean; the step from strategies to the relaxation is a proof in the text.
+- **Exact optima.** Closed formulas for the optimal success probability, and all optimal first scores, when $n$ exceeds the worst-case threshold by one, two or three. Evidence: proofs in the text, reviewed by an AI referee of a different model family (which proved the third case), recomputed by three programs.
+- **Computation.** For ten items the optimal probability of a fully correct order is $14951/75600\approx0.198$ on 21 values and $332299/362880\approx0.916$ on 101 values. A heap-shaped strategy is optimal for all $n\le m\le150$. Evidence: exact computation.
+- **Data.** Descriptive statistics of the first-round scores of the finals of the M-1 Grand Prix, 2001–2025 (the ranges of scores the judges used, ties, running position). They describe the inputs of the model and do not test it. The report names no judge and no contestant.
+
+These one-line summaries are not statements of theorems. The exact statements, hypotheses and evidence are in the report.
+
+## Open
+
+- **Conjecture A**: the heap-shaped strategy is optimal for all $n$ and $m$. Proved when $n$ exceeds the worst-case threshold by at most three, and when $m=n$ (the latter by a theorem of Dobrow and Fill).
+
+## Prior work
+
+The closest prior work is Assadi, Balkanski and Paes Leme, *Secretary Ranking with Minimal Inversions* (arXiv:1811.06444), which introduced the binary-tree construction and proves asymptotic bounds. Section 9 of the report says what is theirs and what was not found in the literature that was searched.
+
+## Where things are
+
+- Lean files: [`lean/`]({{repo:scoring}}/tree/{{commit:scoring}}/lean)
+- Programs and outputs: [`scripts/`]({{repo:scoring}}/tree/{{commit:scoring}}/scripts), [`outputs/`]({{repo:scoring}}/tree/{{commit:scoring}}/outputs)
+- Data and sources: [`data/`]({{repo:scoring}}/tree/{{commit:scoring}}/data)
+- Referee report: [`reviews/`]({{repo:scoring}}/tree/{{commit:scoring}}/reviews)
+
+<!-- description: An AI-produced research report on irrevocable integer scoring of items arriving in random order: exact optimal strategies, two theorems in Lean, and descriptive statistics of a real contest. Not peer reviewed. -->
