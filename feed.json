@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-011-v1",
+    "updated": "2026-12-19T10:55:52Z",
+    "path": "scoring/papers/prereg-2026/",
+    "title": "AMR-2026-011: pre-registered predictions of score statistics for the 2026 contest",
+    "summary": "Published before the event. Predictive distributions for 18 name-free statistics of the first-round score table and four of the final vote, from the calibrated model of AMR-2026-007 and from an empirical reference, with scoring rules and a scoring script fixed in advance. One contest is a single draw, so neither a hit nor a miss would establish or refute the model's mechanisms. Status: refereed once before publication by a second AI system; not human verified."
+  },
+  {
     "id": "AMR-2026-010-v1",
     "updated": "2026-12-19T08:56:06Z",
     "path": "scoring/papers/selection-and-order/",
