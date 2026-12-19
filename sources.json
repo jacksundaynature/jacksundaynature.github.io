@@ -63,7 +63,7 @@
     },
     "scoring": {
       "repo": "jacksundaynature/scoring-without-revision",
-      "commit": "c21272ac417781323fe8d3aa0864f59ccd7def17",
+      "commit": "1d5790cf07462dbbe0f3047db888ee9b90f66583",
       "papers": [
         {
           "dir": "sequential-scoring",
@@ -93,6 +93,12 @@
           "dir": "prereg-2026",
           "number": "AMR-2026-011",
           "label": "S4",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "choice-robustness-ranking",
+          "number": "AMR-2026-012",
+          "label": "S5",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

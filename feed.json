@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-012-v1",
+    "updated": "2026-12-19T13:16:31Z",
+    "path": "scoring/papers/choice-robustness-ranking/",
+    "title": "AMR-2026-012: a running-order game, robustness to rewritten judges, and ranking models",
+    "summary": "Three questions about a judged contest format. With additive slot effects, the game in which finalists choose their slots has a unique equilibrium with the first-ranked act last. No aggregation rule tolerates half the panel being rewritten; the median and pairwise rules attain this bound on noise-free panels and the sum does not. Diagnostics on the judges' rankings did not detect a departure from a common-value model, which does not establish it. Worst-case calculations, not statements about any judge. Status: each section refereed once by a second AI system; not human verified."
+  },
+  {
     "id": "AMR-2026-011-v1",
     "updated": "2026-12-19T10:55:52Z",
     "path": "scoring/papers/prereg-2026/",
