@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-013-v1",
+    "updated": "2026-12-19T15:02:17Z",
+    "path": "scoring/papers/order-incentive-limits/",
+    "title": "AMR-2026-013: limits on fair, incentive-compatible selection when review order changes the evaluation",
+    "summary": "What do fairness across running orders and approximate incentive compatibility cost together, beyond their separate costs? Lower bounds for every mechanism and a construction are proved; they do not match in general. In a finite model of four acts the optimal errors are exact and three theorems are checked in Lean: the joint cost beyond the separate costs is negative without re-review and positive with one honest re-review. An extended finite model and a simulation found no amplification through the context of re-reviews in the cases examined, without excluding it. Status: refereed twice by a second AI system; finite model machine-checked; not human verified."
+  },
+  {
     "id": "AMR-2026-012-v1",
     "updated": "2026-12-19T13:16:31Z",
     "path": "scoring/papers/choice-robustness-ranking/",
