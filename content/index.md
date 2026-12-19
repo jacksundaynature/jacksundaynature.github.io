@@ -8,7 +8,7 @@ Research reports in combinatorics, discrete probability and formalized mathemati
 
 ### [Factorization posets (multiset partitions under refinement)](a369713/)
 
-The poset of unordered factorizations of an integer, ordered by merging factors; equivalently the partitions of a multiset ordered by refinement. Six reports: Cohen–Macaulayness and shellability, order structure and Möbius signs, rank numbers, automorphisms, and the classification of intervals up to isomorphism. The classifications of automorphisms, of lower intervals and of upper intervals are proved in Lean 4.
+The poset of unordered factorizations of an integer, ordered by merging factors; equivalently the partitions of a multiset ordered by refinement. Seven reports: Cohen–Macaulayness and shellability, order structure and Möbius signs, rank numbers, automorphisms, and the classification of intervals up to isomorphism. The classifications of automorphisms, of lower intervals and of upper intervals are proved in Lean 4.
 
 ### [Scoring without revision](scoring/)
 

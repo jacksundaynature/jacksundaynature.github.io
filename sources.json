@@ -3,7 +3,7 @@
   "projects": {
     "a369713": {
       "repo": "jacksundaynature/a369713-factorization-moebius",
-      "commit": "a39b71f0bc3469950cc43a07538c12d0af292f32",
+      "commit": "2f28672019440214b7ff825452330989a0eb2a18",
       "papers": [
         {
           "dir": "cm-classification",
@@ -52,6 +52,12 @@
             "separated"
           ],
           "formal": "All theorems except Theorem 4.1 and the results of Section 9 are proved in Lean 4 with Mathlib. Conjecture 7.1 is open."
+        },
+        {
+          "dir": "kumiko",
+          "number": "AMR-2026-008",
+          "label": "P7",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     },

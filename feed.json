@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-008-v1",
+    "updated": "2026-12-19T02:17:37Z",
+    "path": "a369713/papers/kumiko/",
+    "title": "AMR-2026-008 version 1: Incense games and partitions of multisets",
+    "summary": "New report: the Japanese incense games (kumiko) modelled as words on a multiset. Answer counts with and without trial burnings, the probabilities of the 52 Genji-ko diagrams, the most probable diagram, hit distributions. Most tools are standard and credited. Status: hand proofs refereed by a second AI system; computations published; not human verified."
+  },
+  {
     "id": "AMR-2026-007-v1",
     "updated": "2026-12-19T01:49:40Z",
     "path": "scoring/papers/sequential-scoring/",

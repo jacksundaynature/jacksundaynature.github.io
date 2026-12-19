@@ -16,6 +16,7 @@ For a positive integer $N$, take the unordered factorizations of $N$ into factor
 - **AMR-2026-004.** Every automorphism of $V_\lambda$ comes from a permutation of primes with equal exponents, except for $\lambda\in\{(2,1),(3,1),(4),(5)\}$; and $V_\lambda$ determines $\lambda$ except $V_{(2)}\cong V_{(1,1)}$. Evidence: Lean.
 - **AMR-2026-005.** When two lower intervals $[\hat0,x]$, $[\hat0,y]$ are isomorphic (a normal form and a gluing criterion), and when two upper intervals $[x,\hat1]$, $[y,\hat1]$ are isomorphic. Evidence: Lean for the main theorems; the table in Section 1.3 of the report lists every statement.
 - **AMR-2026-006.** General intervals $[x,y]$: a sufficient condition for isomorphism, rigidity results for "sum-free" intervals, one merged group against several, and a conjectured criterion. Evidence: Lean for all theorems except Theorem 4.1 (proof in the text and a finite computation); the conjecture is false as stated (Example 9.20 of version 12); a corrected statement is open.
+- **AMR-2026-008.** An application: the Japanese incense games (kumikō) as words on a multiset. Answer counts, the reading of an answer as a factorization, the probabilities of the 52 Genji-kō diagrams, and the most probable diagram. Most of the tools are standard and credited. Evidence: proofs in the text, one AI referee, computations; nothing in Lean.
 
 These one-line summaries are not statements of theorems. The exact statements, hypotheses and evidence are in the reports.
 
