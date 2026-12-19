@@ -63,7 +63,7 @@
     },
     "scoring": {
       "repo": "jacksundaynature/scoring-without-revision",
-      "commit": "b3c8d69fa3c77d7dc3bf82927202cd7c5e448cf2",
+      "commit": "cabb4d082022a0b55ff16e44bb12a7c23555e13d",
       "papers": [
         {
           "dir": "sequential-scoring",
@@ -81,6 +81,12 @@
           "dir": "forecast-2026",
           "number": "AMR-2026-009",
           "label": "S2",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "selection-and-order",
+          "number": "AMR-2026-010",
+          "label": "S3",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

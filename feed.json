@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-010-v1",
+    "updated": "2026-12-19T08:56:06Z",
+    "path": "scoring/papers/selection-and-order/",
+    "title": "AMR-2026-010: who advances, and how robustly?",
+    "summary": "A third report on sequential scoring. Part I describes published scores: the final vote against the first round, pairwise majority cycles, and which sets of three acts can reach the final round under some weighting of the judges. Part II studies the model: a vote on the last finalist place, allocating a fixed number of scorings among judges, running orders on the permutohedron, majority cycles as the panel grows, and a Fourier decomposition of the running-order effect over the symmetric group. Status: each section refereed once by a second AI system and revised; not human verified. No judge or act is named and no rule is recommended."
+  },
+  {
     "id": "AMR-2026-007-v3",
     "updated": "2026-12-19T05:04:07Z",
     "path": "scoring/papers/sequential-scoring/",
