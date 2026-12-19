@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-007-v2",
+    "updated": "2026-12-19T04:07:40Z",
+    "path": "scoring/papers/sequential-scoring/",
+    "title": "AMR-2026-007 version 2: Scoring without revision",
+    "summary": "Version 2 adds: the fourth exact layer and the case n = m-1; selection of the top K (worst-case threshold C(n,K)+1); a judge who knows the quality distribution, compared with the observed score distribution; and a simulation study of running order, disclosure of other judges' scores, and revision. Status: hand proofs refereed by a second AI system; the simulation section was refereed once and revised; not human verified."
+  },
+  {
     "id": "AMR-2026-008-v1",
     "updated": "2026-12-19T02:17:37Z",
     "path": "a369713/papers/kumiko/",
