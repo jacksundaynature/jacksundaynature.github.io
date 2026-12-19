@@ -63,7 +63,7 @@
     },
     "scoring": {
       "repo": "jacksundaynature/scoring-without-revision",
-      "commit": "1d0e484a2ae6ab53be47840bc5f5bb6dbc71d71b",
+      "commit": "b3c8d69fa3c77d7dc3bf82927202cd7c5e448cf2",
       "papers": [
         {
           "dir": "sequential-scoring",
