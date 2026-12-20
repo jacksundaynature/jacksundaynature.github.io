@@ -122,7 +122,7 @@
     },
     "sumo": {
       "repo": "jacksundaynature/sumo-decisive-bouts",
-      "commit": "3933ac7bb0613e3c780c9f185a87f533990c0985",
+      "commit": "d37a0264886e6ca90ceb41381ed13a1ff3819328",
       "papers": [
         {
           "dir": "decisive-bouts",
@@ -134,6 +134,12 @@
           "dir": "promotion-criteria",
           "number": "AMR-2026-016",
           "label": "D2",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "hometown",
+          "number": "AMR-2026-017",
+          "label": "D3",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

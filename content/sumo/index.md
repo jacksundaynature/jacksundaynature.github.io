@@ -1,4 +1,4 @@
-# Sumo: decisive bouts and promotion criteria (1960–2026)
+# Sumo: decisive bouts, promotion criteria and hometown tournaments (1960–2026)
 
 In a sumo tournament a wrestler in the top two divisions fights fifteen bouts; eight wins usually protect the rank and seven do not. The report compares the actual win rate in bouts with something at stake with the win rate expected from an Elo rating, for the 400 tournaments from January 1960 to November 2026, and repeats earlier counts from the literature on the same data.
 
@@ -32,6 +32,15 @@ The second report describes promotion to the two highest ranks. It does not eval
 - **Later results by promotion record (version 2).** Among promoted yokozuna and new ozeki grouped by promotion record, no difference in later results remains after adjustment for a selected family of 51 tests. This is non-detection with small groups, not evidence that the groups are equivalent.
 - **Age (version 2).** Mean age at promotion was 26.1 years for yokozuna and 25.2 for ozeki. Promoted and non-promoted candidates with similar records had similar mean ages, and the age coefficients of the promotion regressions are close to zero. Among the promoted, age at promotion was related to later results (rank correlation −0.69 with tenure among retired yokozuna; −0.42 with later promotion to yokozuna among new ozeki), part of which follows from the smaller spread of age at the end of tenure. None of this shows whether age was taken into account in any decision.
 - **Earlier work.** One academic study and several analyses by fans count some of the same quantities; the report re-tabulates them under its own definitions.
+
+## What the third report states (AMR-2026-017)
+
+The third report asks whether wrestlers win more often than an Elo rating expects at the tournament held in or near their registered birthplace.
+
+- **Primary contrast.** For the same wrestler, the mean Elo residual at the home regional tournament minus that at the other regional tournaments is +0.07 percentage points when home is defined by region (176 wrestlers; SE 0.54) and +0.54 when defined by prefecture (54 wrestlers; SE 1.07). Neither rejects zero at the nominal two-sided 5% level. Evidence: computation, reproduced by a second implementation and by the AI reviewer.
+- **Dependence on the comparison.** A calendar-matched version, added after the first review, gives +0.96 (region; SE 0.57; p = 0.094) and +1.50 (prefecture; SE 1.11). The values depend on how the comparison is matched in time and on which wrestlers are retained.
+- **What is not claimed.** The intervals describe residual contrasts of the selected wrestlers. They are not bounds on a causal home advantage, and non-detection is not evidence of no effect.
+- **Earlier work.** In the sources searched, no earlier multi-wrestler comparison of home and away tournaments against an opponent-adjusted expectation was located.
 
 These one-line summaries are not the full statements. The definitions, qualifications and evidence are in the report.
 

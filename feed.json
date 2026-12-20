@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-017-v1",
+    "updated": "2026-12-20T08:20:00Z",
+    "path": "sumo/papers/hometown/",
+    "title": "AMR-2026-017 version 1",
+    "summary": "New report: whether sumo wrestlers win more often than an Elo rating expects at the tournament held in or near their registered birthplace, 1960-2026. The primary within-wrestler contrasts do not reject zero; a calendar-matched version gives larger positive values that also do not reject zero; no bound on a causal home advantage is claimed. Status: computation repeated by a second implementation; reviewed twice by an AI reviewer that recomputed the main estimates; text revised after the second review not reviewed again; not peer reviewed; not human verified. The report claims no irregularity and names no wrestler."
+  },
+  {
     "id": "AMR-2026-016-v2",
     "updated": "2026-12-20T06:22:00Z",
     "path": "sumo/papers/promotion-criteria/",
