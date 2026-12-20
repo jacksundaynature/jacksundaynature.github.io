@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-016-v2",
+    "updated": "2026-12-20T06:22:00Z",
+    "path": "sumo/papers/promotion-criteria/",
+    "title": "AMR-2026-016 version 2",
+    "summary": "Version 2 adds three descriptive analyses: candidates with the same record and different decisions, later results by group of the promotion record, and age at promotion. No numerical result of version 1 changed; several inherited statements were corrected or narrowed and are listed in the version history. Status: additions recomputed by a second implementation and reviewed once by an AI reviewer that recomputed the main tables; revised text not reviewed again; not peer reviewed; not human verified. Outputs print group summaries only. The report evaluates no promotion decision, recommends nothing and names no wrestler."
+  },
+  {
     "id": "AMR-2026-016-v1",
     "updated": "2026-12-20T04:37:00Z",
     "path": "sumo/papers/promotion-criteria/",

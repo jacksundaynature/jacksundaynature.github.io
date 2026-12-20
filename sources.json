@@ -122,7 +122,7 @@
     },
     "sumo": {
       "repo": "jacksundaynature/sumo-decisive-bouts",
-      "commit": "d183cc6a7a4fc094a9124cd4ca828464780c9ec3",
+      "commit": "3933ac7bb0613e3c780c9f185a87f533990c0985",
       "papers": [
         {
           "dir": "decisive-bouts",
