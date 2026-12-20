@@ -143,6 +143,18 @@
           "formal": "None. Nothing in this report is formalized."
         }
       ]
+    },
+    "soccer": {
+      "repo": "jacksundaynature/youth-pathway-jleague",
+      "commit": "7ad642c83430bce1499b8c3ae338c06781452a0a",
+      "papers": [
+        {
+          "dir": "youth-pathway",
+          "number": "AMR-2026-018",
+          "label": "F1",
+          "formal": "None. Nothing in this report is formalized."
+        }
+      ]
     }
   }
 }

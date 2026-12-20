@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-018-v2",
+    "updated": "2026-12-20T20:11:00Z",
+    "path": "soccer/papers/youth-pathway/",
+    "title": "AMR-2026-018 version 2",
+    "summary": "New report: J1 league minutes in the first five seasons of Japanese players who joined J1-J3 clubs in 2015-2021 from a club academy or a high-school team, directly or via university. In the two contrasts fixed in advance, no difference between academy and high-school entrants was detected (stratified differences in the share with at least one J1 minute: -5.0 and -4.0 percentage points, with intervals that include differences of ten points in either direction); this is not evidence of equivalence and not an effect of a pathway. Status: computation repeated by a second implementation; reviewed seven times by an AI referee that recomputed the estimates (last two verdicts: accept); files attacked six times for disclosure of small groups (last verdict: safe to publish); last small edits not seen by the attacker; not peer reviewed; not human verified. Version 1 was not published. The report names no player, club or school; only aggregates and scripts are published."
+  },
+  {
     "id": "AMR-2026-017-v1",
     "updated": "2026-12-20T08:20:00Z",
     "path": "sumo/papers/hometown/",

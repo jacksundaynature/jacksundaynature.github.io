@@ -22,6 +22,10 @@ A formalization of the main case $n \ge 2k+3$ of the theorem of Merino, Mütze a
 
 Statistical descriptions of published sumo results. Three reports: win rates in bouts with something at stake compared with an Elo expectation; the records that preceded promotion to yokozuna and ozeki together with results after promotion; and results at the tournament held in or near a wrestler's registered birthplace. They claim no irregularity, evaluate no promotion decision, recommend nothing and name no wrestler.
 
+### [Football in Japan: club academy or high-school team, and J1 playing time](soccer/)
+
+A statistical description of J1 league minutes in the first five seasons of Japanese players who joined J1–J3 clubs in 2015–2021 from a club academy or a high-school team, directly or via university. One report. No difference between the pathways was detected in either pre-specified contrast; the intervals are wide and this is not evidence of equivalence. It is not an effect of a pathway, evaluates no club or school, recommends nothing and names no player, club or school.
+
 ## How to read a report
 
 - Each report has a **report number** (AMR-2026-…), a version, and the commit of the source repository from which the page was generated.
