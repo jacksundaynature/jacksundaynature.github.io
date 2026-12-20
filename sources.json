@@ -117,7 +117,7 @@
     },
     "kneser": {
       "repo": "jacksundaynature/kneser-hamiltonian-lean",
-      "commit": "10d49ab3b0f582480dc42802435d6593f3e67f71",
+      "commit": "b52fee606e0eb65c2af752778cb355aa9dcd0e9a",
       "papers": []
     }
   }
