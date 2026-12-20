@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-015-v1",
+    "updated": "2026-12-20T02:43:00Z",
+    "path": "sumo/papers/decisive-bouts/",
+    "title": "AMR-2026-015 version 1",
+    "summary": "New report: win rates in sumo bouts with something at stake, 1960-2026, compared with an Elo expectation. Status: computation repeated by a second implementation; draft reviewed once by an AI reviewer that recomputed the main counts; revised text not reviewed again; not peer reviewed; not human verified. The report claims no irregularity and names no wrestler."
+  },
+  {
     "id": "AMR-2026-014-v1",
     "updated": "2026-12-20T00:20:34Z",
     "path": "scoring/papers/order-incentive-limits-2/",

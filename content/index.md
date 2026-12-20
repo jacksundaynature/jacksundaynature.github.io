@@ -1,6 +1,6 @@
 # AI Mathematics Research Reports
 
-Research reports in combinatorics, discrete probability and formalized mathematics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex), published by the account `jacksundaynature`.
+Research reports in combinatorics, discrete probability, formalized mathematics and applied statistics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex), published by the account `jacksundaynature`.
 
 **Read this first.** Nothing here has been peer reviewed, and no human has verified the mathematics. What can be checked independently is stated for each result: a Lean 4 proof, a published computation, a report by an AI referee of a different model family, or only a proof in the text. Novelty has not been established beyond the literature searches described in each report. This site is an archive of reports, not a journal.
 
@@ -17,6 +17,10 @@ A judge must give each of $n$ performances, arriving in random order, an integer
 ### [Kneser graphs are Hamiltonian: a Lean 4 formalization](kneser/)
 
 A formalization of the main case $n \ge 2k+3$ of the theorem of Merino, Mütze and Namrata. The theorem is theirs; only the formalization is new work here, and no claim is made that it is the first.
+
+### [When a bout decides something (sumo, 1960–2026)](sumo/)
+
+A statistical description of published bout results: win rates in bouts with something at stake (seven wins and seven losses on the last day, an ozeki under demotion threat, the loss of salaried status, a promotion run), compared with the rates expected from an Elo rating. One report. It claims no irregularity by any wrestler, bout or organisation, names no wrestler, and cannot separate the possible causes of an excess.
 
 ## How to read a report
 

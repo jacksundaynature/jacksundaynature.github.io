@@ -119,6 +119,18 @@
       "repo": "jacksundaynature/kneser-hamiltonian-lean",
       "commit": "b52fee606e0eb65c2af752778cb355aa9dcd0e9a",
       "papers": []
+    },
+    "sumo": {
+      "repo": "jacksundaynature/sumo-decisive-bouts",
+      "commit": "5d6ff04107238ac50115ddfb60f09d2b7efe927c",
+      "papers": [
+        {
+          "dir": "decisive-bouts",
+          "number": "AMR-2026-015",
+          "label": "D1",
+          "formal": "None. Nothing in this report is formalized."
+        }
+      ]
     }
   }
 }
