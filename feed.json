@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-014-v1",
+    "updated": "2026-12-20T00:20:34Z",
+    "path": "scoring/papers/order-incentive-limits-2/",
+    "title": "AMR-2026-014: order effects and strategic reviewers, continued",
+    "summary": "Continues AMR-2026-013 and lists which of its statements are limited or corrected. Under a stated reading of dominant-strategy incentives the minimal error for two acts is exact and attained by a sealed vote; with binary signals interim incentives cost far less than dominant-strategy ones as the panel grows. In the finite model the sign of the joint cost depends on the order-effect family and on re-review, and a strategic re-reviewer can lower or raise it. Published scores show no detected pooled departure from a fixed model in serial association. Confirmation runs of the simulation show an increase of one manipulation component under a normalised contrast. Status: each part refereed once by a second AI system; parts of the finite models machine-checked; not human-verified."
+  },
+  {
     "id": "AMR-2026-013-v1",
     "updated": "2026-12-19T15:02:17Z",
     "path": "scoring/papers/order-incentive-limits/",

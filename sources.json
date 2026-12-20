@@ -63,7 +63,7 @@
     },
     "scoring": {
       "repo": "jacksundaynature/scoring-without-revision",
-      "commit": "46f1a7184f83bab195be2d6346048de82f44bf39",
+      "commit": "5adbaebf9c9636b6bdc7d928fa09cc9eeaa1113e",
       "papers": [
         {
           "dir": "sequential-scoring",
@@ -106,6 +106,12 @@
           "number": "AMR-2026-013",
           "label": "S6",
           "formal": "Partly. Three theorems on the finite model M4 (the four optimal error values in each of three mechanism classes, and the value and sign of the second difference) are checked in Lean 4 with Mathlib, with the standard axioms only. The general theorems, the extended finite model and the simulation are not formalized."
+        },
+        {
+          "dir": "order-incentive-limits-2",
+          "number": "AMR-2026-014",
+          "label": "S7",
+          "formal": "Partly. Added Lean 4 files check, for the finite models M4 and M4c only: the split of the second difference into belief, robustness and order terms in three mechanism classes, structural lemmas, the values over any linearly ordered field, and two settings of M4c class A (standard axioms only). The general bounds, the binary model, the phase tables, the strategic re-reviewer model, the data analysis and the simulation are not formalized."
         }
       ]
     },
