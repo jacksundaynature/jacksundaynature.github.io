@@ -1,14 +1,14 @@
-# When a bout decides something (sumo, 1960–2026)
+# Sumo: decisive bouts and promotion criteria (1960–2026)
 
 In a sumo tournament a wrestler in the top two divisions fights fifteen bouts; eight wins usually protect the rank and seven do not. The report compares the actual win rate in bouts with something at stake with the win rate expected from an Elo rating, for the 400 tournaments from January 1960 to November 2026, and repeats earlier counts from the literature on the same data.
 
-**Status.** AI-produced; the computations were repeated by a second implementation and the draft was reviewed once by an AI system of a different model family, which recomputed the main counts; the revised text was not reviewed again; not peer reviewed; no human has verified any computation. Novelty is not claimed beyond the literature search described in the report. The report is a statistical description of published results. It does not claim that any wrestler, bout or organisation was involved in any irregularity; the data cannot distinguish arranged outcomes from extra effort, reduced effort by the opponent, or scheduling; no wrestler is named and nothing is recommended. Source repository: [{{repo:sumo}}]({{repo:sumo}}), pages generated from commit `{{commit:sumo}}`.
+**Status.** AI-produced; the computations were repeated by a second implementation and the draft was reviewed once by an AI system of a different model family, which recomputed the main counts; the revised text was not reviewed again; not peer reviewed; no human has verified any computation. Novelty is not claimed beyond the literature search described in the report. The reports are statistical descriptions of published results. The first does not claim that any wrestler, bout or organisation was involved in any irregularity; the data cannot distinguish arranged outcomes from extra effort, reduced effort by the opponent, or scheduling; no wrestler is named and nothing is recommended. Source repository: [{{repo:sumo}}]({{repo:sumo}}), pages generated from commit `{{commit:sumo}}`.
 
 ## Reports
 
 {{papers:sumo}}
 
-## What the report states
+## What the first report states (AMR-2026-015)
 
 - **Seven wins and seven losses on the last day.** Against an opponent not at 7–7, such a wrestler won 68.6% of 2,983 bouts against 49.6% expected: +19.0 points (interval +17.2 to +20.8). Four baselines agree within 0.2 points. Evidence: computation, reproduced by a second implementation and by the AI reviewer.
 - **Over time.** About +30 points in 1975–79 and 1985–89, +8.7 in 2000–04, and between +9 and +16 in each five-year bin from 2005–09 to 2020–24. A model did not detect a difference between 2000–2011 and 2011–2026; this does not establish equality. Evidence: computation; the five-year series was computed once and its point estimates were reproduced by the reviewer.
@@ -18,6 +18,17 @@ In a sumo tournament a wrestler in the top two divisions fights fifteen bouts; e
 - **Losing salaried status.** The stake of falling out of the second division has a positive coefficient in every specification and period fitted. For two other rank boundaries the estimates do not separate from the bias of the method, and the report does not claim them.
 - **Earlier counts.** Counts of a 1979 and a 1988 Japanese study are reproduced to within a few bouts. The fractions published by a 2026 study for 7–7 against 8–6 are reproduced by selecting bouts by the pair of final records alone, which also admits bouts of another kind; which bouts that study included cannot be determined.
 - **Limits.** No correction for multiple comparisons; the source lacks three tournament-days; intervals are pointwise; several items of the review were addressed only in part, as listed in the responses in the repository.
+
+## What the second report states (AMR-2026-016)
+
+The second report describes promotion to the two highest ranks. It does not evaluate any promotion or non-promotion decision or any body that makes them; it is not anonymous, because rare cells of its tables can be matched to public records.
+
+- **Yokozuna: the records before promotion.** Among ozeki in two consecutive tournaments (1,235 candidate-tournaments, 29 promotions), all 12 with two consecutive championships were promoted; none of 55 with a championship after a tournament outside the top places was. Evidence: computation, reproduced by a second implementation and by the AI reviewer.
+- **Over time.** For strong records short of two consecutive championships, the observed promotion fraction was 10 of 20 for decisions up to January 1988 and 4 of 27 afterwards. The later fraction is lower under each period boundary and model examined; whether a test falls below 0.05 depends on the boundary, the unit of analysis and the penalty, and the change cannot be dated precisely.
+- **After promotion.** New yokozuna won 2.8 fewer bouts per tournament in the six tournaments after promotion than in the two before; candidates with similar records who were not promoted at that point showed a numerically similar decline. Only differences of about 2.2 wins per tournament could have been detected, and the non-promoted group is not a valid counterfactual (many were promoted soon after).
+- **Promotion record and later results.** Tenure and championships as yokozuna were only weakly related to the promotion record (rank correlations −0.03 to +0.22). This is non-detection with low power, not evidence of no relation.
+- **Ozeki.** 48 of 63 candidates with at least 33 wins over three tournaments were promoted, and 19 with fewer; promotion with 31 or fewer wins occurs in the sample only up to 1985. The three-tournament total had a rank correlation of +0.07 with results in the next six tournaments.
+- **Earlier work.** One academic study and several analyses by fans count some of the same quantities; the report re-tabulates them under its own definitions.
 
 These one-line summaries are not the full statements. The definitions, qualifications and evidence are in the report.
 

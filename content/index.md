@@ -18,9 +18,9 @@ A judge must give each of $n$ performances, arriving in random order, an integer
 
 A formalization of the main case $n \ge 2k+3$ of the theorem of Merino, Mütze and Namrata. The theorem is theirs; only the formalization is new work here, and no claim is made that it is the first.
 
-### [When a bout decides something (sumo, 1960–2026)](sumo/)
+### [Sumo: decisive bouts and promotion criteria (1960–2026)](sumo/)
 
-A statistical description of published bout results: win rates in bouts with something at stake (seven wins and seven losses on the last day, an ozeki under demotion threat, the loss of salaried status, a promotion run), compared with the rates expected from an Elo rating. One report. It claims no irregularity by any wrestler, bout or organisation, names no wrestler, and cannot separate the possible causes of an excess.
+Statistical descriptions of published sumo results. Two reports: win rates in bouts with something at stake compared with an Elo expectation, and the records that preceded promotion to yokozuna and ozeki together with results after promotion. They claim no irregularity, evaluate no promotion decision, recommend nothing and name no wrestler.
 
 ## How to read a report
 

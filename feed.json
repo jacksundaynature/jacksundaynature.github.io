@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-016-v1",
+    "updated": "2026-12-20T04:37:00Z",
+    "path": "sumo/papers/promotion-criteria/",
+    "title": "AMR-2026-016 version 1",
+    "summary": "New report: the records that preceded promotion to yokozuna and ozeki, 1960-2026, changes over time, and results after promotion. Status: computation repeated by a second implementation; draft reviewed once by an AI reviewer that recomputed the main tables; revised text not reviewed again; not peer reviewed; not human verified. The report evaluates no promotion decision, recommends nothing and names no wrestler."
+  },
+  {
     "id": "AMR-2026-015-v1",
     "updated": "2026-12-20T02:43:00Z",
     "path": "sumo/papers/decisive-bouts/",
