@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-011-v2",
+    "updated": "2026-12-21T00:34:45Z",
+    "path": "scoring/papers/prereg-2026/",
+    "title": "AMR-2026-011 version 2: the registered scoring",
+    "summary": "Version 2 adds the scoring of the pre-registered predictions against the published scores of the 2026 contest. Of 18 first-round statistics, 17 fell inside the model's 90% sets (the miss is the mean score, above the interval) and 18 inside the empirical reference's; in the final vote the uniform reference scored better than the empirical one. One contest: the agreement does not validate the model. The forecasts are unchanged. The input was retrieved before the registered deadline for corrections and is to be rechecked after it; the running order rests on a secondary source. Status: results section not refereed; not human verified."
+  },
+  {
+    "id": "AMR-2026-009-v2",
+    "updated": "2026-12-21T00:34:45Z",
+    "path": "scoring/papers/forecast-2026/",
+    "title": "AMR-2026-009 version 2: the registered scoring of the forecast",
+    "summary": "Version 2 adds the scoring of the pre-registered forecast against the official results of the 2026 final. The primary criterion is met: the frozen pre-draw forecast has a final-three log loss of 0.5845 against 0.6109 for the uniform forecast. The forecast conditional on the drawn order scored worse than uniform on the final-three metrics and better on the winner metrics. One contest and ten dependent outcomes; a success does not show that the model's features carry information in general. The forecast is unchanged. Status: results section not refereed; not human verified."
+  },
+  {
     "id": "AMR-2026-018-v2",
     "updated": "2026-12-20T20:11:00Z",
     "path": "soccer/papers/youth-pathway/",
