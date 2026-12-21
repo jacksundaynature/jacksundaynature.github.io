@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-019",
+    "updated": "2026-12-21T07:27:06Z",
+    "path": "scoring/papers/year-2026/",
+    "title": "AMR-2026-019: the 2026 contest in a record of 22",
+    "summary": "A short descriptive report that places the 2026 result among the earlier contests. Among the 12 contests since 2015, 2026 has the highest mean score (93.47) and the smallest spread; the same nine judges as in 2025 moved by +0.12. The judges' first-round rankings of the three finalists had the lowest concordance of 21 contests (Kendall's W = 0.039), and the first-placed act received no vote for the fifth time. The repechage act reached the final three for the first time since its position has been drawn by lot; it drew the last position. Every quantity was chosen after the result; no cause is identified. Status: refereed by a second AI system (major revision, then confirmed); not human verified."
+  },
+  {
     "id": "AMR-2026-011-v2",
     "updated": "2026-12-21T00:34:45Z",
     "path": "scoring/papers/prereg-2026/",

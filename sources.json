@@ -63,7 +63,7 @@
     },
     "scoring": {
       "repo": "jacksundaynature/scoring-without-revision",
-      "commit": "e235ff95a1565443e1ba77153a6df52ac82b3d38",
+      "commit": "ed3ffedb36c2a7320f8238ea9d408057837419e4",
       "papers": [
         {
           "dir": "sequential-scoring",
@@ -112,6 +112,12 @@
           "number": "AMR-2026-014",
           "label": "S7",
           "formal": "Partly. Added Lean 4 files check, for the finite models M4 and M4c only: the split of the second difference into belief, robustness and order terms in three mechanism classes, structural lemmas, the values over any linearly ordered field, and two settings of M4c class A (standard axioms only). The general bounds, the binary model, the phase tables, the strategic re-reviewer model, the data analysis and the simulation are not formalized."
+        },
+        {
+          "dir": "year-2026",
+          "number": "AMR-2026-019",
+          "label": "S8",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     },
