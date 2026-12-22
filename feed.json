@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v22",
+    "updated": "2026-12-22T09:38:53Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 22: the interval determines the diagram in rank six",
+    "summary": "Conjecture 9.39, that a sum-free interval of the factorization posets determines its diagram of representatives, is now proved in rank six with computer assistance (14,892,232 types; Theorem 9.54). Version 22 also adds a move between presentations that preserves the diagram in every rank, and an interval of rank six with 117 elements whose two presentations are not connected by this and the earlier moves. AI-written; refereed by another AI system; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v21",
     "updated": "2026-12-22T04:52:26Z",
     "path": "a369713/papers/general-intervals/",
