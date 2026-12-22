@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v20",
+    "updated": "2026-12-22T01:13:25Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 20: the interval determines its diagram in rank five",
+    "summary": "Conjecture 9.39 says that a sum-free interval of the factorization posets determines its diagram of representatives. Version 20 proves it in rank five by a computer-assisted enumeration (15,926 types, 8,231 classes) and, in every rank, for pairs without groups of five special shapes, for example when all blocks are different. It is open in general. Status: refereed by a second AI system; no complete second enumeration for eight and nine blocks; not in Lean; not human verified."
+  },
+  {
     "id": "AMR-2026-019",
     "updated": "2026-12-21T07:27:06Z",
     "path": "scoring/papers/year-2026/",
