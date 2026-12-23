@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v31",
+    "updated": "2026-12-23T22:54:22Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 31: a pair of presentations that needs the move (R)",
+    "summary": "Section 36 of moves.md shows that a move (R) expanding groups on one side only, of shapes T2, T3a or T4a, is a single move (B′) with any units, and gives partial results for the shape T3b. Section 37 gives two presentations with 515,623 families each that one move (R) joins but no finite chain of the moves (i)–(iv), (B′), (N*), (R+) through reduced sum-free presentations joins, so (R) cannot be left out of the list. Whether the listed moves suffice in general (Question 9.35) stays open in this version. AI-written (Anthropic Claude, parts by OpenAI Codex); refereed by AI systems only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v30",
     "updated": "2026-12-23T21:16:34Z",
     "path": "a369713/papers/general-intervals/",
