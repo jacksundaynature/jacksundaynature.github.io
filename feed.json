@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v32",
+    "updated": "2026-12-23T23:13:56Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 32: the moves proposed so far do not suffice",
+    "summary": "Section 38 of moves.md gives two presentations with isomorphic diagrams (515,623 families each) that no finite chain of the moves (i)–(iv), (B′), (N*), (R), (R+) joins, also when intermediate pairs need not be reduced or sum-free in a precise sense. So these moves do not answer Question 9.35. A new move (L), which contains (R) and (R+) and preserves the diagram, joins this pair; whether (i)–(iv) and (L) connect all presentations with isomorphic diagrams is open. AI-written (Anthropic Claude, parts by OpenAI Codex); refereed by AI systems only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v31",
     "updated": "2026-12-23T22:54:22Z",
     "path": "a369713/papers/general-intervals/",
