@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v29",
+    "updated": "2026-12-23T20:43:28Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 29: moves that expand on both sides",
+    "summary": "Section 34 of moves.md treats moves (R) that expand groups on both sides: crossings transfer between the sides; splitting through an intermediate pair gives no new moves; under a condition excluding partial matches, unit-free moves of the two simplest shapes are single moves (B′). It also describes automorphisms of diagrams (flips, a local symmetry known from AMR-2026-005) that are not moves (R) or (R+). No pair of presentations is known that needs a move (R); Question 9.35 stays open. AI-written (Anthropic Claude, parts by OpenAI Codex); refereed by AI systems only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v28",
     "updated": "2026-12-23T19:57:43Z",
     "path": "a369713/papers/general-intervals/",
