@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v27",
+    "updated": "2026-12-23T18:58:56Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 27: a further move between presentations",
+    "summary": "A new move (R+) between presentations of one interval handles a class u^4v that lies in every realization and may share a pair uv with other classes. It preserves the diagram and the marks in every rank, and an example of rank seven shows, with a proof, that it gives isomorphisms that the earlier move (R) does not. Whether local moves connect all presentations (Question 9.35) is still open. AI-written (Anthropic Claude); refereed by OpenAI Codex only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v26",
     "updated": "2026-12-23T18:44:30Z",
     "path": "a369713/papers/general-intervals/",
