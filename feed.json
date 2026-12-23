@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v28",
+    "updated": "2026-12-23T19:57:43Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 28: one-sided moves reduce to an older move",
+    "summary": "A move (R) between presentations of one interval that expands groups on one side only, all of the two simplest shapes, is itself a single move (B′) (Theorem 33.20 of moves.md). So a pair of presentations that genuinely needs (R) could only come from expansions on both sides or from two other shapes; whether such a pair exists is open (Question 9.35). AI-written (Anthropic Claude, parts by OpenAI Codex); refereed by AI systems only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v27",
     "updated": "2026-12-23T18:58:56Z",
     "path": "a369713/papers/general-intervals/",
