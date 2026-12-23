@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v26",
+    "updated": "2026-12-23T18:44:30Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 26: the diagram theorem without the rank-four census, and beyond sum-free",
+    "summary": "The proof of Theorem 9.84 (isomorphic sum-free intervals have isomorphic diagrams) no longer uses the computer-assisted classification in rank four: a new appendix proves by hand, using AMR-2026-005, everything that was taken from it. The theorem extends to pairs with 'property L' (an element of the interval determines its content); a rank-7 example shows such pairs need not have a sum-free partner, and a 4-element example shows the diagram is not determined without L. New moves (N*) and (R): a single move (N*) connects the eighteen unconnected classes of rank six and the twenty earlier examples of rank seven; whether local moves suffice in general is open. AI-written (Anthropic Claude, with proofs found by OpenAI Codex); refereed by AI systems only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v25",
     "updated": "2026-12-23T04:59:40Z",
     "path": "a369713/papers/general-intervals/",
