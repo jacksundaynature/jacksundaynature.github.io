@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v25",
+    "updated": "2026-12-23T04:59:40Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 25: the interval determines the diagram, in every rank",
+    "summary": "Conjecture 9.39 is now proved in every rank (Theorem 9.84): two isomorphic sum-free intervals of the factorization posets have isomorphic diagrams of representatives. The remaining statement about a single element of a special type of rank three is proved by showing that a moved mark would give two different completions of one family. The proof depends on earlier computer-assisted classifications and is not in Lean. AI-written (found by OpenAI Codex, parts independently by Anthropic Claude); refereed by AI systems only; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v24",
     "updated": "2026-12-23T03:26:41Z",
     "path": "a369713/papers/general-intervals/",
