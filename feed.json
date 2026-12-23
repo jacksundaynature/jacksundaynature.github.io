@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-006-v30",
+    "updated": "2026-12-23T21:16:34Z",
+    "path": "a369713/papers/general-intervals/",
+    "title": "AMR-2026-006 version 30: deciding whether an isomorphism is a single move",
+    "summary": "Section 35 of moves.md gives a criterion that decides whether a given isomorphism of diagrams is itself a single move (B′), and whether it is a move (R) with given expanded sets; no search for units is needed. It adds a sufficient condition for moves (R) with units expanded on both sides, shows that the one-sided result of version 28 fails for a third shape (T3b) and holds for a fourth (T4a) without units. A computer search of the 482 compared pairs of rank seven finds no pair joined only by moves (R) that are neither (N*) nor single moves (B′). Question 9.35 stays open. AI-written (Anthropic Claude, parts by OpenAI Codex); refereed by AI systems only; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v29",
     "updated": "2026-12-23T20:43:28Z",
     "path": "a369713/papers/general-intervals/",
