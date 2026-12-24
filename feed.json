@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-044-v3",
+    "updated": "2026-12-24T16:49:15Z",
+    "path": "discrete/papers/cubic-lattice-bar-packings/",
+    "title": "AMR-2026-044 version 3: maximal packings of the cubic lattice by bars: bounds for the minimum density",
+    "summary": "New version, which extends the Lean proof. Bars of m cells are placed on the cubic lattice so that no further bar can be added; δ₃(m) is the least density of the covered cells. Now also proved in Lean 4, for every m ≥ 2: every such packing, periodic or not, has lower density at least 3m/(2m²+2m−1) (Proposition 1 in three dimensions), and there is a periodic one with density 2m/(m²+1). Multiplied by m, these bounds tend to 3/2 and 2. The bound c₃ > 1.5003 of Theorem 3 for the lower limit c₃ of m·δ₃(m) is not in Lean; neither are δ₃(m) and c₃ themselves as definitions, Proposition 1 in other dimensions, the general Proposition 2 and the searches. The Lean file was compiled twice by Claude and was not reviewed. The theorems, their proofs in the text, the programs and the data are those of version 1. The value of c₃ stays open. Novelty is not claimed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed in part by OpenAI Codex, without the additions of versions 2 and 3; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-060-v3",
     "updated": "2026-12-24T16:35:32Z",
     "path": "discrete/papers/common-subtrees-of-caterpillars-exact/",

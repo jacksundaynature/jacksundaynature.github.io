@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "c66966fb1440e5abab6bb510613ebb3cbd84f402",
+      "commit": "9ec586819b598c3360108ba3ad0cc79e9ff0f5f3",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -436,7 +436,7 @@
           "dir": "cubic-lattice-bar-packings",
           "number": "AMR-2026-044",
           "label": "N26",
-          "formal": "Partly. Proposition 6, the periodic maximal packings for m = 3, 4, 5, 6 with their densities, and the statement of Section 5 that the least density for bars of 2 cells is 2/3, in three dimensions only, are proved in Lean 4 with Mathlib (standard axioms only). Propositions 1 and 2, Theorem 3 with the bounds on c₃, and Sections 6 to 8 are not formalized."
+          "formal": "Partly. Proposition 6, the periodic maximal packings for m = 3, 4, 5, 6 with their densities, the statement of Section 5 that the least density for bars of 2 cells is 2/3, in three dimensions only, Proposition 1 in three dimensions, and the bound 2m/(m²+1) of Section 2 for every m ≥ 2 are proved in Lean 4 with Mathlib (standard axioms only). Proposition 1 in other dimensions, the general Proposition 2, Theorem 3 with the bound c₃ > 1.5003, and Sections 6 to 8 are not formalized."
         },
         {
           "dir": "universal-tanglegrams",
