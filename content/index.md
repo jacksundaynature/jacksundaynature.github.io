@@ -12,7 +12,7 @@ The poset of unordered factorizations of an integer, ordered by merging factors;
 
 ### [Discrete notes](discrete/)
 
-Reports on separate problems in discrete mathematics. Thirteen reports: the most frequent subsequence of a periodic word (three reports, with counterexamples to a conjecture of Fang), determinants of sparse 0-1 matrices, the least weighted Colless index of binary trees (four reports), the slowest graphs for a colonization process, the least number of matching coalescent histories, the least density of maximal packings of the square grid by bars (with a counterexample to a conjecture of Goddard), the periods of subtraction games with three moves, and the least size of a set of given dimension with more sums than differences. Parts of seven of them are proved in Lean 4.
+Reports on separate problems in discrete mathematics. Nineteen reports: the most frequent subsequence of a periodic word (three reports, with counterexamples to a conjecture of Fang), determinants of sparse 0-1 matrices, the least weighted Colless index of binary trees and variants of it (seven reports), the slowest graphs for a colonization process (two reports), the least number of matching coalescent histories, the least density of maximal packings of the square grid by bars (two reports: a conjecture of Goddard is false for bars of three cells and true for all longer bars), the periods of subtraction games with three moves (two reports), and the least size of a set of given dimension with more sums than differences. Parts of ten of them are proved in Lean 4.
 
 ### [Scoring without revision](scoring/)
 
