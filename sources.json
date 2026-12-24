@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "f0f6a36dc8cc7930aed65f42e4ca4ccfede63940",
+      "commit": "b50506e48e544bb7384fca683e60a109950587fe",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -562,7 +562,7 @@
           "dir": "signed-cyclic-words",
           "number": "AMR-2026-067",
           "label": "N47",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. Theorem 3.1, the bound for the time of the last conversion and its sharpness, is proved in Lean 4 with Mathlib (standard axioms only). Lemma 2.1 (b), that all entries are ±1 after it, and the other results, among them all statements on the numbers of start words, are not formalized."
         }
       ]
     }
