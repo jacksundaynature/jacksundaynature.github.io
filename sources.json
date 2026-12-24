@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "9ec586819b598c3360108ba3ad0cc79e9ff0f5f3",
+      "commit": "93ba286c907d58ebdf56aad764b361646fcac308",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -544,7 +544,7 @@
           "dir": "identifying-codes-regular-graphs",
           "number": "AMR-2026-064",
           "label": "N44",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. The lower bounds of Theorem 1, with the values that parity excludes, and the lower bounds of Corollary 2 are proved in Lean 4 with Mathlib (standard axioms only). The upper bounds, that is, the constructions of Sections 3 to 5, and the computation of Section 4.2 are not formalized."
         },
         {
           "dir": "subtraction-games-large-third-move-gcd",

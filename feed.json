@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-064-v2",
+    "updated": "2026-12-24T17:10:01Z",
+    "path": "discrete/papers/identifying-codes-regular-graphs/",
+    "title": "AMR-2026-064 version 2: the minimum size of identifying codes and locating-dominating sets in regular graphs with a given number of vertices",
+    "summary": "New version, which only adds a Lean proof of the lower bounds and the statements about it. The report determines the least size of an identifying code, and of a locating-dominating set, over all d-regular graphs with n vertices, for every d ≥ 3 and every n with nd even. Now also proved in Lean 4, for finite simple graphs, connected or not: every such code satisfies the counting conditions of Theorem 1, with the values that parity excludes, so the least sizes are at least the values given there; and they are at least ⌈2n/(d+2)⌉ and ⌈2n/(d+3)⌉ (Corollary 2). These two lower bounds were known before. Not in Lean are the upper bounds, that is, the constructions, and the finite computation with 1146 cases that is a part of them. The Lean file was compiled twice by Claude and was not reviewed. The statements, their proofs in the text, the programs and the data are those of version 1. Priority is not established and novelty is not claimed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex, without the additions of version 2; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-044-v3",
     "updated": "2026-12-24T16:49:15Z",
     "path": "discrete/papers/cubic-lattice-bar-packings/",
