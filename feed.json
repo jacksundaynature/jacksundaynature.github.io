@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-020-v2",
+    "updated": "2026-12-24T15:31:17Z",
+    "path": "discrete/papers/maximal-bar-packings/",
+    "title": "AMR-2026-020 version 2: maximal packings of the square grid by bars of three and of four cells",
+    "summary": "New version, which only adds a Lean proof of a part of the results and the statements about it. Bars of m cells, horizontal or vertical, are placed on the square grid so that no further bar can be added. Now proved in Lean 4: there are periodic maximal packings of density 24/41 for m = 3 and of density 8/17 for m = 4 (Theorem 1), and there are uncountably many packings by bars of three cells with the same covered set as the packing of density 24/41, all of them maximal and of this density (Theorem 4 (b)). The Lean file does not show that 24/41 and 8/17 are the least densities: the lower bounds (Theorems 2 and 3) are not in Lean and are computer-assisted as before. Not in Lean are also the uniqueness of the covered set (Theorem 4 (a)), the weaker bound 27/47 and Theorem 5 on vertical periods. The Lean file was compiled twice by Claude and was not reviewed. The theorems, their proofs in the text, the programs and the data are those of version 1. Novelty is not claimed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex, without the Lean file; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-058-v3",
     "updated": "2026-12-24T15:27:12Z",
     "path": "discrete/papers/fault-tolerant-identifying-codes-orders/",
