@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d5a6e1902c364604d12ac1eb97d3f4b8253593af",
+      "commit": "a43dddd2d77777f263e627e9449f89f3eedb0636",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -508,6 +508,12 @@
           "dir": "push-pull-minimum-degree",
           "number": "AMR-2026-057",
           "label": "N38",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "subtraction-games-near-odd-multiple-supplement",
+          "number": "AMR-2026-059",
+          "label": "N39",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

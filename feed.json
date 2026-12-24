@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-059-v1",
+    "updated": "2026-12-24T13:37:10Z",
+    "path": "discrete/papers/subtraction-games-near-odd-multiple-supplement/",
+    "title": "AMR-2026-059 version 1: subtraction games {a, b, c} with b near an odd multiple of a: a supplement to Part I",
+    "summary": "New report, a supplement to AMR-2026-046, on the subtraction game with the moves a, b = (2N−1)a + δ and c, where N ≥ 2, 1 ≤ δ < a, and c is large and smaller than a multiple of a + b by less than δ. These residues are the gap between two cases of AMR-2026-046. The least period of the Grundy values is a + c, and the least preperiod is given by the formula of AMR-2026-046, with one exceptional formula. For b = a + δ the game is purely periodic; this is known (Manabe). For b = (2N−1)a + δ the residues 2Ia + z with 0 < z < δ and 0 ≤ I < N remain open. The proofs are by hand, based on those of AMR-2026-046, and not in Lean; no program is used in them. One review is about an earlier note and found the results proved. A second one confirmed four points of the text, among them the two statements and the main new step, and asked for no change; it was not a complete review of the text. The reviews were not blind, and the reviewer did not run our programs but used separately written ones. The changes made after the last review, in the statements about the reviews, were not reviewed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-057-v1",
     "updated": "2026-12-24T13:31:56Z",
     "path": "discrete/papers/push-pull-minimum-degree/",
