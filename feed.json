@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-051-v1",
+    "updated": "2026-12-24T11:41:55Z",
+    "path": "discrete/papers/error-detecting-identifying-codes/",
+    "title": "AMR-2026-051 version 1: error-detecting identifying codes: the minimum density in cubic graphs and in four infinite grids",
+    "summary": "New report. An error-detecting identifying code is a set of detectors on the vertices of a graph that locates an intruder even if one detector wrongly stays silent. The report proves that in every finite cubic graph such a code has density at least 18/25, and that this is the best constant. Earlier work: Jean and Seo conjectured the bound 3/4 (arXiv:2208.06052v1); the project trureturing refuted this in October 2026 with graphs of density 18/25, and left open whether 18/25 is the smallest possible density. The report also shows that the smallest cubic graph with a code below 3/4 has 22 vertices, and finds the minimum density for four infinite grids: 3/4 for the hexagonal, 14/23 for the square, 8/15 for the triangular and 35/72 for the king grid. The proof for cubic graphs is by hand; the lower bounds for the grids are computer-assisted, with exact integer certificates. Nothing is in Lean. The mathematics was reviewed on a note in Japanese and found proved, and the reviewer checked the graphs, codes and certificates with its own programs; a second review confirmed the main parts of the English text. The other parts of the text, the searches for the codes and certificates and the random tests were not reviewed separately. The journal version of the paper with the conjecture could not be read. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-053-v1",
     "updated": "2026-12-24T11:38:44Z",
     "path": "discrete/papers/common-subtrees-number-of-trees/",

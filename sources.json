@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "8edf0f08f3abaf9aa2457f9da0fee2455df6f59f",
+      "commit": "25bf6049688abdbe331f7b8f3d343649145d819f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -460,6 +460,12 @@
           "dir": "common-subtrees-number-of-trees",
           "number": "AMR-2026-053",
           "label": "N30",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "error-detecting-identifying-codes",
+          "number": "AMR-2026-051",
+          "label": "N31",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
