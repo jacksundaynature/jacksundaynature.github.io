@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "33efc6cbfef649cdd980ee7a64bd39f3a336913f",
+      "commit": "f244bcd697566b67034dc0905e4df6f269facbf2",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -491,6 +491,12 @@
           "number": "AMR-2026-054",
           "label": "N35",
           "formal": "Partly. Theorem 1, the three lower bounds, is proved in Lean 4 with Mathlib (standard axioms only), for the definitions of Section 1; their equivalence with the original definitions of the codes is not formalized. Theorems 2 and 3, Corollary 4, Lemma 5 and Section 7.1 are not formalized."
+        },
+        {
+          "dir": "fault-tolerant-identifying-codes-orders",
+          "number": "AMR-2026-058",
+          "label": "N36",
+          "formal": "None. Nothing new in this report is formalized; the lower bound from AMR-2026-054 that it uses is proved in Lean 4 there."
         }
       ]
     }

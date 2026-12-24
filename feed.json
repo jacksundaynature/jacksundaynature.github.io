@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-058-v1",
+    "updated": "2026-12-24T12:55:33Z",
+    "path": "discrete/papers/fault-tolerant-identifying-codes-orders/",
+    "title": "AMR-2026-058 version 1: the minimum size of fault-tolerant identifying codes in regular graphs with a given number of vertices",
+    "summary": "New report, a sequel to AMR-2026-054, which gives lower bounds for the size of redundant, error-detecting and error-correcting identifying codes. For every d ≥ 3 and all large n with nd even, the smallest such code over all d-regular graphs with n vertices has the size of this bound, rounded up, except for a few residue classes of n, in which it is larger by one. For cubic graphs the answer is given for every n; for example, for error-detecting codes and even n ≥ 10 it is ⌈18n/25⌉, plus one if n ≡ 18 (mod 50). For d = 4 and 5 it is given for all but some small n. For redundant codes in cubic graphs with n ≤ 20 the values were known (Jean and Seo). The proofs for the lower bounds and for large n are by hand; the constructions for d = 3, 4, 5 use 289 graphs that were checked by computer. Nothing new is in Lean. One AI review, of a working note in Japanese, found a gap in the proof of one lemma, which the theorem for large n needs, and repaired it; the report uses the proof of the reviewer. There was no further review, and the English text was not reviewed. Novelty is not claimed. AI-written (Anthropic Claude, with the proof by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-050-v2",
     "updated": "2026-12-24T12:52:18Z",
     "path": "discrete/papers/two-length-bar-packings/",
