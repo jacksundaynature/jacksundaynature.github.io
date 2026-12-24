@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "c41fa1d2bccab31e739b4a134cab1976c034d758",
+      "commit": "76fdf696f092625a9b67dafaa8e4107a6ddc773e",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -484,6 +484,12 @@
           "dir": "common-subtrees-of-caterpillars",
           "number": "AMR-2026-055",
           "label": "N34",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "fault-tolerant-identifying-codes-degree",
+          "number": "AMR-2026-054",
+          "label": "N35",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

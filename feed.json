@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-054-v1",
+    "updated": "2026-12-24T12:10:01Z",
+    "path": "discrete/papers/fault-tolerant-identifying-codes-degree/",
+    "title": "AMR-2026-054 version 1: fault-tolerant identifying codes: sharp lower bounds in terms of the maximum degree",
+    "summary": "New report, a sequel to AMR-2026-051. An identifying code is a set of detectors on the vertices of a graph that locates an intruder. Three fault-tolerant kinds are treated: redundant codes (one detector may be lost), error-detecting codes (one false negative is noticed) and error-correcting codes (one wrong report is corrected). In every finite graph with n vertices and maximum degree at most Δ they have at least 4n/(2Δ+1), 18n/(6Δ+7) and 15n/(5Δ+3) vertices. For every d ≥ 3 each bound with Δ = d is attained by infinitely many connected d-regular graphs, and the codes with equality are described. Earlier work: the bounds for Δ = 3 were known (Jean and Seo; AMR-2026-051), and according to the reviewer a paper of Honkala, Karpovsky and Levitin (2006) has a bound of the same type for a related kind of code. We could not read that paper. The proofs are by hand and not in Lean; no computation is used in them. One AI review, of a working note in Japanese with the same theorems and proofs, found the theorems proved and the search of the literature incomplete. The English text and the mathematics added after the review in Section 7.1 were not reviewed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-055-v1",
     "updated": "2026-12-24T12:02:33Z",
     "path": "discrete/papers/common-subtrees-of-caterpillars/",
