@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "2c4c9cc316b91245f2d90afbf3fe79ea5c855de8",
+      "commit": "a49230bb005064b57c048c94c0161a5ca83c3fec",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -258,7 +258,7 @@
           "dir": "maximal-bar-packings",
           "number": "AMR-2026-020",
           "label": "N8",
-          "formal": "Partly. Theorem 1, the existence of periodic maximal packings of density 24/41 by bars of three cells and of density 8/17 by bars of four cells, Theorem 4 (b), and the lower bound 27/47 of Section 7 for the lower density of every maximal packing by bars of three cells, periodic or not, are proved in Lean 4 with Mathlib (standard axioms only). The lower bounds 24/41 and 8/17 (Theorems 2 and 3), and so the statement that these densities are the least, Theorem 4 (a) and Theorem 5 are not formalized."
+          "formal": "Partly. Theorem 1, the existence of periodic maximal packings of density 24/41 by bars of three cells and of density 8/17 by bars of four cells, Theorem 4 (b), and the lower bound 27/47 of Section 7 for the lower density of every maximal packing by bars of three cells, periodic or not, are proved in Lean 4 with Mathlib (standard axioms only). The lower bounds 24/41 and 8/17 (Theorems 2 and 3), and so the statement that these densities are the least, Theorem 4 (a) and Theorem 5 are not formalized in this report; the lower bound 8/17 is formalized in AMR-2026-037."
         },
         {
           "dir": "subtraction-games-three-moves",
@@ -357,7 +357,7 @@
             "lower_bound",
             "lowerDensity_ge"
           ],
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; and Corollary 4, the lower bound 2/(m + 1), by another proof. The main result, the lower bound 2m/(m² + 1) of Theorem A (b), is not formalized, and neither are Theorem B and the rest of Sections 4 to 8."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; Corollary 4, the lower bound 2/(m + 1), by another proof; and for m = 4 Proposition 8 and Theorem B, and so the lower bound 8/17 of Theorem A (b). So for m = 4 both bounds of the least density are formalized, in separate files. For m ≥ 5 the lower bound 2m/(m² + 1) of Theorem A (b), the main result, is not formalized, and neither are Theorem B for m = 5 and the rest of Sections 4 to 8."
         },
         {
           "dir": "colonization-complete-graphs-leaves",

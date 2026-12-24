@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-037-v3",
+    "updated": "2026-12-24T18:15:00Z",
+    "path": "discrete/papers/goddard-bar-packings/",
+    "title": "AMR-2026-037 version 3: Goddard's conjecture on maximal packings by bars is false only for bars of three cells",
+    "summary": "New version, which only adds a Lean proof for bars of four cells and the statements about it. Bars of m cells, horizontal or vertical, are placed on the square grid so that no further bar can be added; for every m ≥ 4 the least density of covered cells is 2m/(m² + 1), as Goddard conjectured in 1995 for m ≥ 3. Now also proved in Lean 4 for m = 4: every square of N × N cells contains at least (8/17)N² − 235N covered cells, so the lower density along the squares with any fixed corner is at least 8/17. The certificate, with 154,039 windows, is checked in the kernel of Lean, without native_decide. A periodic packing of density 8/17 was already in Lean, so for m = 4 both bounds of the least density are in Lean, in separate files that are not combined into one theorem. For m ≥ 5 the lower bound is not in Lean; it is computer-assisted as before. The new Lean file was compiled by Claude and was not reviewed. The theorems, their proofs in the text, the programs and the data are those of version 1. Novelty is not claimed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex, without the additions of version 3; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-050-v4",
     "updated": "2026-12-24T18:12:42Z",
     "path": "discrete/papers/two-length-bar-packings/",
