@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "6e5fb58ba0df2f88c171cefe70ffdc4f33fd258c",
+      "commit": "ec38fbad0e906de91eabf06372102f116bcb753d",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -323,7 +323,11 @@
           "dir": "subtraction-games-a-ka-c",
           "number": "AMR-2026-035",
           "label": "N15",
-          "formal": "None. Nothing in this report is formalized."
+          "lean_dir": "papers/subtraction-games-a-ka-c/lean/Subtr035",
+          "lean_names": [
+            "theorem1"
+          ],
+          "formal": "Partly. Theorem 1 is proved in Lean 4 with Mathlib (standard axioms only), with an argument of AMR-2026-041 in place of Lemma 8. Corollary 2 and Theorems 3 and 4 are not formalized."
         },
         {
           "dir": "colless-imbalance-powers",
@@ -375,7 +379,14 @@
           "dir": "subtraction-games-a-ka-c-preperiod",
           "number": "AMR-2026-041",
           "label": "N21",
-          "formal": "None. Nothing in this report is formalized."
+          "lean_dir": "papers/subtraction-games-a-ka-c/lean/Subtr035",
+          "lean_names": [
+            "theorem2_first",
+            "hit_le",
+            "lemma4",
+            "surv_iff"
+          ],
+          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): the first part of Theorem 2 under condition (1), where E is not defined and E ≤ k − 1 follows from two statements that are proved; a reformulation of Lemma 4; and the table for the class that survives. Theorem 1 (the explicit preperiod), Lemmas 5 and 6, Corollary 3, the bound for odd j and the example with E = k − 1 are not formalized."
         }
       ]
     }
