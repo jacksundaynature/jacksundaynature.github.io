@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-053-v1",
+    "updated": "2026-12-24T11:38:44Z",
+    "path": "discrete/papers/common-subtrees-number-of-trees/",
+    "title": "AMR-2026-053 version 1: common subtrees of many trees: the dependence on the number of trees",
+    "summary": "New report, a sequel to AMR-2026-052. Let M_k(m) be the least n such that any k unrooted binary trees on the same n labelled leaves have a common induced subtree with m leaves. For m ≥ 5 the report shows that M_k(m) is larger than (m−3)^(2^(k−1)), already for caterpillars, so it grows doubly exponentially in the number k of trees. With a new upper bound this gives log log M_k(m) = k + O(log k) for every fixed m ≥ 5, and the order k log(2 + m/k) for log log M_k(m), uniformly for all k ≥ 2 and m ≥ 5. For m = 4 the growth in k is known to be only singly exponential. The proofs are by hand and not in Lean; no program is used in them. They were reviewed once and found proved. The reviewer did not repeat the computations for small cases. Novelty is not claimed: for two caterpillars a stronger lower bound was already known (Humphries, 2008); Chapter 7 of that thesis was read by the reviewer only, and the review does not settle priority. The changes made after the review, in the comparison with earlier work and the status, were not reviewed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-052-v2",
+    "updated": "2026-12-24T11:38:44Z",
+    "path": "discrete/papers/common-subtrees-of-several-trees/",
+    "title": "AMR-2026-052 version 2: common subtrees of several leaf-labelled binary trees",
+    "summary": "New version. Version 1 said that Chapter 7 of the thesis of Humphries (2008), which treats the same numbers, could not be read. The reviewer of AMR-2026-053 has read it, and version 2 compares with it on the basis of that report: the bounds quoted there are for caterpillars; the bounds of the thesis for general trees are not compared. The authoring system has not read the chapter. The question in Section 8 whether the factor 2^(k−1) in Theorem 3 is necessary is answered in AMR-2026-053: it is, for m ≥ 5. The theorems, proofs, programs and data are those of version 1. The changes of version 2 were not reviewed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-050-v1",
     "updated": "2026-12-24T10:47:27Z",
     "path": "discrete/papers/two-length-bar-packings/",
