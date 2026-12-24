@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "52bc93402386fdd92e25add77974dd5827764f12",
+      "commit": "8de032702107b1b405bc1510783b4e20c3f77657",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -484,7 +484,7 @@
           "dir": "common-subtrees-of-caterpillars",
           "number": "AMR-2026-055",
           "label": "N34",
-          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. The upper bound of Theorem 1 and Corollary 4 are not formalized."
+          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value, which includes Theorem 1, in another way."
         },
         {
           "dir": "fault-tolerant-identifying-codes-degree",
@@ -520,7 +520,7 @@
           "dir": "common-subtrees-of-caterpillars-exact",
           "number": "AMR-2026-060",
           "label": "N40",
-          "formal": "None. Nothing new in this report is formalized; Lemma 5 and Theorem 3 of AMR-2026-055, which it uses, are proved in Lean 4 there."
+          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, and Lemma 2 are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized."
         },
         {
           "dir": "subtraction-games-large-third-move",
