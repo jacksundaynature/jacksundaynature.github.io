@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-050-v4",
+    "updated": "2026-12-24T18:12:42Z",
+    "path": "discrete/papers/two-length-bar-packings/",
+    "title": "AMR-2026-050 version 4: maximal packings of the square grid by horizontal bars of one length and vertical bars of another",
+    "summary": "New version with two more theorems, both proved by hand. Horizontal bars of a cells and vertical bars of b cells are placed on the square grid so that no further bar can be added; d(a,b) is the least density of the covered cells, and the conjecture is that d(a,b) = (a+b)/(ab+1) for all a, b ≥ 3 except (3,3). The earlier versions prove this, with a computer, for a, b ≥ 5 with a ratio between 1/5 and 5 and for some other pairs. The new Section 14 counts the contacts between the bars, without a limit on the ratio. Theorem 13: for a, b ≥ 3 every packing without certain chains of parallel bars that touch, called bad chains, has lower density at least (a+b)/(ab+1). Theorem 15: for a, b ≥ 4 every packing satisfies a lower bound that is weaker than the conjectured value; for (4,29), the first open pair with a = 4, it is 0.27522, and the conjectured value is 0.28205. Not proved: that the loss from the bad chains is always recovered, which would be enough for the conjecture. So no exact value is added, and the open pairs stay open. The review of a working note in Japanese found the two theorems proved and wrote out the argument for the border of a square; a second one confirmed the English text of Section 14 and its test program and asked for one correction in the wording, which was made. The new theorems are not in Lean. Theorems 1 to 4 and 10, their proofs, certificates and programs are unchanged. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-066-v1",
     "updated": "2026-12-24T17:37:16Z",
     "path": "discrete/papers/push-pull-guaranteed-time/",
