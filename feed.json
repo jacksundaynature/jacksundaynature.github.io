@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-057-v2",
+    "updated": "2026-12-24T14:29:02Z",
+    "path": "discrete/papers/push-pull-minimum-degree/",
+    "title": "AMR-2026-057 version 2: asynchronous push&pull rumour spreading: the bound of the path for regular graphs and for graphs of large minimum degree",
+    "summary": "New version, with new results on the mean time. AMR-2026-049 conjectured that in the asynchronous push&pull protocol the mean time until all n vertices of a connected graph know a rumour is at most n − 5/3, the value for a path started at an end. Version 2 proves this for all connected graphs of minimum degree at least 28, whatever the maximum degree is; version 1 needed 45. For every order in which the vertices can learn the rumour, the corresponding bound now holds for minimum degree at least 40 in place of 45. For minimum degree tending to infinity the mean time is at most (1/2 + o(1))n, in place of (0.618… + o(1))n, and 1/2 is the best possible. For a bound that holds for every order the constant is between 0.5329 and 0.618…. For all connected graphs the bound n − 5/3 remains a conjecture. The proofs for minimum degree 28 and 40 are computer-assisted, with a finite check in exact arithmetic, which the reviewer repeated with separate programs. Nothing is in Lean. There are three new review reports: two on notes in Japanese, which found the new theorems proved, and one on the English text and the programs of version 2, which found them correct. After it, the statements about the reviews and one sentence about the tests were edited. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-051-v2",
     "updated": "2026-12-24T14:08:02Z",
     "path": "discrete/papers/error-detecting-identifying-codes/",
