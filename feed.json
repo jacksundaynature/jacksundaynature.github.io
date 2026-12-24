@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-057-v1",
+    "updated": "2026-12-24T13:31:56Z",
+    "path": "discrete/papers/push-pull-minimum-degree/",
+    "title": "AMR-2026-057 version 1: asynchronous push&pull rumour spreading: the bound of the path for regular graphs and for graphs of large minimum degree",
+    "summary": "New report, a sequel to AMR-2026-049. In the asynchronous push&pull protocol every vertex of a connected graph with n vertices calls a random neighbour at rate one, and a rumour known to one of the two is then known to both. AMR-2026-049 conjectured that the mean time until all vertices know the rumour is at most n − 5/3, the value for a path started at an end, and proved this for trees and for maximum degree at most four. Here it is proved for all connected regular graphs, for graphs with degrees in certain ranges, and for all connected graphs of minimum degree at least 45, whatever the maximum degree is. For minimum degree tending to infinity the bound is (0.618… + o(1))n, and chains of regular graphs show that the constant cannot be below 1/2. For all connected graphs the bound n − 5/3 remains a conjecture. The proof for minimum degree 45 is computer-assisted, with a finite check in exact arithmetic, which the reviewer repeated with separate programs; the other proofs are by hand, with exact computations for a table and for one statement on the best constant. Nothing is in Lean. There are four review reports: two on notes in Japanese, which found the theorems proved and one error in a test, which was corrected, and two on the English text and the programs, which found them correct. Only the statements about the reviews were changed afterwards. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-056-v1",
     "updated": "2026-12-24T13:02:03Z",
     "path": "discrete/papers/subtraction-games-near-odd-multiple-preperiods/",
