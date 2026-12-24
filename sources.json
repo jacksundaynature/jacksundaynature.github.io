@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "bf2d4e54cdc270574b189429c996f7d3b48d0a6c",
+      "commit": "6272a20fb0311127d677927a1329a4761cff9898",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -496,7 +496,7 @@
           "dir": "fault-tolerant-identifying-codes-orders",
           "number": "AMR-2026-058",
           "label": "N36",
-          "formal": "None. Nothing new in this report is formalized; the lower bound from AMR-2026-054 that it uses is proved in Lean 4 there."
+          "formal": "Partly. Theorem 1 (a), the lower bounds, Lemma 5, and Theorem 2, the values for cubic graphs, without the column for small n, are proved in Lean 4 with Mathlib (standard axioms only), for the definitions of Section 1; their equivalence with the original definitions of the codes is not formalized. Theorem 1 (b), Theorems 3, 7 and 8 and the column for small n, except for n = 4, are not formalized."
         },
         {
           "dir": "subtraction-games-near-odd-multiple-preperiods",

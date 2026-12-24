@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-058-v2",
+    "updated": "2026-12-24T14:39:27Z",
+    "path": "discrete/papers/fault-tolerant-identifying-codes-orders/",
+    "title": "AMR-2026-058 version 2: the minimum size of fault-tolerant identifying codes in regular graphs with a given number of vertices",
+    "summary": "New version, with new results and a Lean proof of a part. The report is about the least size of redundant, error-detecting and error-correcting identifying codes over all d-regular graphs with exactly n vertices. Version 1 showed that for all large n it is the lower bound of AMR-2026-054, rounded up, except for a few residue classes of n, in which it is larger by one. Version 2 gives the answer for every n also for d = 4 and 5, by a complete computer search for the small n. It also studies the number from which on the formula holds: for redundant codes it is determined for every d, with a finite computation for small d, and for the other two kinds it is (2/3)d² + O(d); one upper bound uses a published theorem on decompositions into triangles. In Lean 4 are now the lower bounds for all d (Theorem 1 (a)) and the values for cubic graphs (Theorem 2), except for small n. The Lean file was compiled twice by Claude and was not reviewed. The other results are not formalized. There are three new review reports: two on notes in Japanese, which found the new theorems proved, and one on the English text and the programs of version 2, without the Lean files, which found them correct. After it only wording, the Lean proof and the statements about it and about the review were changed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-057-v2",
     "updated": "2026-12-24T14:29:02Z",
     "path": "discrete/papers/push-pull-minimum-degree/",
