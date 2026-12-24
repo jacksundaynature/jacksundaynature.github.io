@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "64a415c56069c10b35e5f2b6f11a2cada2c7b466",
+      "commit": "c66966fb1440e5abab6bb510613ebb3cbd84f402",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -436,7 +436,7 @@
           "dir": "cubic-lattice-bar-packings",
           "number": "AMR-2026-044",
           "label": "N26",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. Proposition 6, the periodic maximal packings for m = 3, 4, 5, 6 with their densities, and the statement of Section 5 that the least density for bars of 2 cells is 2/3, in three dimensions only, are proved in Lean 4 with Mathlib (standard axioms only). Propositions 1 and 2, Theorem 3 with the bounds on c₃, and Sections 6 to 8 are not formalized."
         },
         {
           "dir": "universal-tanglegrams",
@@ -484,7 +484,7 @@
           "dir": "common-subtrees-of-caterpillars",
           "number": "AMR-2026-055",
           "label": "N34",
-          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value, which includes Theorem 1, in another way."
+          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value in another way and derives Theorems 1 to 3 and Corollary 4 from it. The proof of the upper bound of Theorem 1 in the text, with Greene's theorem, is not formalized."
         },
         {
           "dir": "fault-tolerant-identifying-codes-degree",
@@ -520,7 +520,7 @@
           "dir": "common-subtrees-of-caterpillars-exact",
           "number": "AMR-2026-060",
           "label": "N40",
-          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, and Lemma 2 are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized."
+          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2 and Proposition 3 are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized."
         },
         {
           "dir": "subtraction-games-large-third-move",
