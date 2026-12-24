@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "6272a20fb0311127d677927a1329a4761cff9898",
+      "commit": "52bc93402386fdd92e25add77974dd5827764f12",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -521,6 +521,12 @@
           "number": "AMR-2026-060",
           "label": "N40",
           "formal": "None. Nothing new in this report is formalized; Lemma 5 and Theorem 3 of AMR-2026-055, which it uses, are proved in Lean 4 there."
+        },
+        {
+          "dir": "subtraction-games-large-third-move",
+          "number": "AMR-2026-061",
+          "label": "N41",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     }

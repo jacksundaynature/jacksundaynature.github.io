@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-061-v1",
+    "updated": "2026-12-24T15:11:22Z",
+    "path": "discrete/papers/subtraction-games-large-third-move/",
+    "title": "AMR-2026-061 version 1: subtraction games {a, b, c} with large c: the least period is a+c, b+c or a divisor of a+b",
+    "summary": "New report. For all a < b and all large enough c, depending on a and b, the least period of the Grundy values of the subtraction game with the moves a, b, c is a+c, or b+c, or a divisor of a+b, and which of these holds depends only on c modulo a+b. This is the first statement on the period in the conjecture of Ward (2016), for large c; Flammenkamp (1997) conjectured it earlier for the sequence of wins and losses, which has the same least period by a theorem of Low. The least preperiod of wins and losses is an affine function of c in each residue class. The second statement of the conjecture, that the period is the greatest common divisor of those of the three sums that it divides, is proved for large c if the period does not divide a+b, and in special cases otherwise. No explicit bound for c is given. The proofs are by hand; programs check them in finite ranges and are not used in them. Nothing is in Lean. Earlier notes with the proofs were reviewed, not blind, and found proved after one missing step was supplied; a review of the English text found the mathematics correct. The changes made after it, mainly about the literature, were not reviewed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-058-v2",
     "updated": "2026-12-24T14:39:27Z",
     "path": "discrete/papers/fault-tolerant-identifying-codes-orders/",
