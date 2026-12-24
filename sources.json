@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "ec38fbad0e906de91eabf06372102f116bcb753d",
+      "commit": "d27eab6b90caf47fcb6ffc04027f4320300bb18f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -387,6 +387,22 @@
             "surv_iff"
           ],
           "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): the first part of Theorem 2 under condition (1), where E is not defined and E ≤ k − 1 follows from two statements that are proved; a reformulation of Lemma 4; and the table for the class that survives. Theorem 1 (the explicit preperiod), Lemmas 5 and 6, Corollary 3, the bound for odd j and the example with E = k − 1 are not formalized."
+        },
+        {
+          "dir": "sound-colless-like-indices",
+          "number": "AMR-2026-040",
+          "label": "N22",
+          "lean_dir": "papers/sound-colless-like-indices/lean",
+          "lean_names": [
+            "collision_real",
+            "not_soundOn",
+            "main",
+            "conjecture_rat",
+            "conjecture",
+            "Tree.sound_of_squares",
+            "Tree.sound_rank_three"
+          ],
+          "formal": "Partly. Theorems 2, 4 and 7, Corollary 3 and Lemma 9 are proved in Lean 4 with Mathlib (standard axioms only), Theorem 7 without the upper bound for f(d). Corollary 5, Theorems 6 and 8 and Section 6 are not formalized."
         }
       ]
     }
