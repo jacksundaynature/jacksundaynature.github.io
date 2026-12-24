@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "06d6b87bcb0041aa3a9ab1e236d99d0966a75bb3",
+      "commit": "3676f75ff38fba2303cc8ed937bd3156caf5006d",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -258,7 +258,7 @@
           "dir": "maximal-bar-packings",
           "number": "AMR-2026-020",
           "label": "N8",
-          "formal": "Partly. Theorem 1, the existence of periodic maximal packings of density 24/41 by bars of three cells and of density 8/17 by bars of four cells, and Theorem 4 (b) are proved in Lean 4 with Mathlib (standard axioms only). The lower bounds (Theorems 2 and 3), and so the statement that these densities are the least, Theorem 4 (a), the bound 27/47 and Theorem 5 are not formalized."
+          "formal": "Partly. Theorem 1, the existence of periodic maximal packings of density 24/41 by bars of three cells and of density 8/17 by bars of four cells, Theorem 4 (b), and the lower bound 27/47 of Section 7 for the lower density of every maximal packing by bars of three cells, periodic or not, are proved in Lean 4 with Mathlib (standard axioms only). The lower bounds 24/41 and 8/17 (Theorems 2 and 3), and so the statement that these densities are the least, Theorem 4 (a) and Theorem 5 are not formalized."
         },
         {
           "dir": "subtraction-games-three-moves",
