@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-050-v2",
+    "updated": "2026-12-24T12:52:18Z",
+    "path": "discrete/papers/two-length-bar-packings/",
+    "title": "AMR-2026-050 version 2: maximal packings of the square grid by horizontal bars of one length and vertical bars of another",
+    "summary": "New version, with a Lean proof of Theorems 1 and 2. Now also proved in Lean 4: for all a, b ≥ 2 there are maximal packings of density at most (a+b)/(ab+1), at most a/(2a−1) and at most b/(2b−1), and for a = 2 no maximal packing has a density below the last value. The density itself is not defined in Lean; the theorems are stated as inequalities for the number of covered cells in every square of N × N cells, and the passage to the limit is not in Lean. In two places the Lean proof takes another route than the text. Theorems 3 and 4, the computer-assisted lower bounds for a, b ≥ 3, are not formalized, and Conjecture 5 stays open. The Lean files were compiled twice by Claude and were not reviewed. The theorems, the proofs in the text, the certificates and the programs are those of version 1. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-054-v2",
     "updated": "2026-12-24T12:30:13Z",
     "path": "discrete/papers/fault-tolerant-identifying-codes-degree/",
