@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "a49230bb005064b57c048c94c0161a5ca83c3fec",
+      "commit": "4e0aa06ce08c57ee42e85d949921eae414947ca8",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -484,7 +484,7 @@
           "dir": "common-subtrees-of-caterpillars",
           "number": "AMR-2026-055",
           "label": "N34",
-          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value in another way and derives Theorems 1 to 3 and Corollary 4 from it. The proof of the upper bound of Theorem 1 in the text, with Greene's theorem, is not formalized."
+          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value in another way and derives Theorems 1 to 3, Corollary 4 and the limit stated at the end of Section 1 from it. The proof of the upper bound of Theorem 1 in the text, with Greene's theorem, is not formalized."
         },
         {
           "dir": "fault-tolerant-identifying-codes-degree",
@@ -520,7 +520,7 @@
           "dir": "common-subtrees-of-caterpillars-exact",
           "number": "AMR-2026-060",
           "label": "N40",
-          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2 and Proposition 3 are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized."
+          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized."
         },
         {
           "dir": "subtraction-games-large-third-move",
@@ -532,7 +532,7 @@
           "dir": "common-subtrees-caterpillars-and-a-tree",
           "number": "AMR-2026-062",
           "label": "N42",
-          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, the first statement of Corollary 2, for a fixed number of leaves, and Theorem 10 on rooted trees with bounded chains and bounded agreement sets are proved in Lean 4 with Mathlib (standard axioms only); agreement of trees is defined by quartets. The asymptotic formula in Corollary 2, Theorem 3 on rooted trees with bounded chains only and the results of Section 5 for several caterpillars are not formalized."
+          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only); agreement of trees is defined by quartets. That a binary tree is determined by its quartets, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized."
         },
         {
           "dir": "push-pull-fastest-graph",
