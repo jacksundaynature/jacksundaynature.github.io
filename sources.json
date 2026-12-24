@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "8e7b0e36bf31bb71ce9ac5d638256f066ac665bb",
+      "commit": "46de0216f3be546dc9c551ca3ee5b4fb6763eba9",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -327,7 +327,7 @@
           "lean_names": [
             "theorem1"
           ],
-          "formal": "Partly. Theorem 1 is proved in Lean 4 with Mathlib (standard axioms only), with an argument of AMR-2026-041 in place of Lemma 8. Corollary 2 and Theorems 3 and 4 are not formalized."
+          "formal": "Partly, in Lean 4 with Mathlib (standard axioms only). Theorem 1 is proved, with an argument of AMR-2026-041 in place of Lemma 8. In the folder Subtr041: Corollary 2 for even k ≥ 4 (linear_even), and the formulas of Theorem 3 only under condition (1) of AMR-2026-041 (last_family). Corollary 2 for k = 2 and for odd k, Theorem 3 for the smaller c, Theorem 4 and Lemma 8 are not formalized."
         },
         {
           "dir": "colless-imbalance-powers",
@@ -382,9 +382,11 @@
           "lean_dir": "papers/subtraction-games-a-ka-c/lean/Subtr041",
           "lean_names": [
             "theorem1_041",
-            "lastTurn_le"
+            "lastTurn_le",
+            "lastTurn_le_odd",
+            "slope_family"
           ],
-          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): Theorem 1 (the explicit preperiod) under condition (1); the bound E ≤ k − 1 of Theorem 2; the bound (k + 2)c for the preperiod under condition (1), and that the class that survives decides the period; a reformulation of Lemma 4; and the table for the class that survives. Lemmas 5 and 6 are there only in the forms that Theorem 1 needs. Corollary 3, Lemma 5 (1) for γ ≥ 2, the bound for odd j and the family with E = k − 1 are not formalized."
+          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): Theorem 1 (the explicit preperiod) under condition (1); Theorem 2, that is, E ≤ k − 1, E ≤ k − 3 for odd j, the bound (k + 2)c for the preperiod under condition (1), and the family with E = k − 1, its formula for the preperiod under condition (1); that the class that survives decides the period; a reformulation of Lemma 4; and the table for the class that survives. Lemmas 5 and 6 are there only in the forms that Theorem 1 needs. Corollary 3 and Lemma 5 (1) for γ ≥ 2 are not formalized."
         },
         {
           "dir": "sound-colless-like-indices",
