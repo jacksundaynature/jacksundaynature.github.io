@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-030-v1",
+    "updated": "2026-12-24T03:08:41Z",
+    "path": "discrete/papers/colless-concave-weights/",
+    "title": "AMR-2026-030 version 1: a condition under which greedy-from-the-bottom trees minimize weighted Colless indices",
+    "summary": "New report, sequel to AMR-2026-023. If the weight w(j) of a vertex with j leaves is nonincreasing and (j − 1)w(j) is nondecreasing and concave, the greedy-from-the-bottom tree has the least weighted Colless index among all trees with n leaves; with strict concavity it is the only such tree for n ≥ 5. None of the three conditions can be dropped, but they are not necessary. The theorem and its corollary are also in Lean, except the uniqueness for four leaves; the small changes made after the last review were not reviewed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-026-v1",
     "updated": "2026-12-24T03:03:01Z",
     "path": "discrete/papers/most-frequent-subsequences-short-periods/",
