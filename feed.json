@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-063-v1",
+    "updated": "2026-12-24T16:18:36Z",
+    "path": "discrete/papers/subtraction-games-large-third-move-gcd/",
+    "title": "AMR-2026-063 version 1: subtraction games {a, b, c} with large c: when the least period is a greatest common divisor",
+    "summary": "New report, a sequel to AMR-2026-061. Let p be the least period of the Grundy values of the subtraction game with the moves a < b < c. Ward (2016) conjectured for c ≠ a+b that p divides at least one of the sums a+b, a+c, b+c (the first statement, proved in AMR-2026-061 for all large enough c) and that p is the greatest common divisor of those that it divides. The report proves a part of the second statement for large c. If b ≥ 3a and p divides at least two of the sums, then p is the greatest common divisor of those that it divides; for b < 3a this is proved for some residues of c modulo a+b. If b ≥ 3a and the distance of b to the nearest odd multiple of a is at most 5, the second statement is proved in full for large c. Not proved in general: the other residues for b < 3a, and that p = a+b if p divides only a+b. No explicit bound for c is given. The proofs are by hand; programs check their steps for small a+b and are not used in them. Nothing is in Lean. The reviews were not blind: four are about working notes in Japanese or an earlier form of the text and found the results proved, after a missing case was supplied and, outside of the proofs, one correction was made; a fifth found Theorem 1.4 and Corollary 1.5, the case of distance at most 5, proved in a note in Japanese. The English form of these two (Section 7) has not been reviewed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-064-v1",
     "updated": "2026-12-24T16:03:37Z",
     "path": "discrete/papers/identifying-codes-regular-graphs/",
