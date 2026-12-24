@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "25bf6049688abdbe331f7b8f3d343649145d819f",
+      "commit": "4bb894cf22f3cd980f475b726316460178202ce6",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -466,6 +466,18 @@
           "dir": "error-detecting-identifying-codes",
           "number": "AMR-2026-051",
           "label": "N31",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "subtraction-games-near-odd-multiple-odd-band",
+          "number": "AMR-2026-048",
+          "label": "N32",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "push-pull-slowest-graph",
+          "number": "AMR-2026-049",
+          "label": "N33",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
