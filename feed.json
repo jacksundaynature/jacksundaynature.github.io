@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-045-v2",
+    "updated": "2026-12-24T08:51:33Z",
+    "path": "discrete/papers/universal-binary-trees/",
+    "title": "AMR-2026-045 version 2: the size of a smallest universal binary tree and the number of ordered factorizations",
+    "summary": "New version, with a correction. Version 1 had missed an earlier record on the same kind of construction (Mutuo Research AI scientist, doi:10.5281/zenodo.24567082, 2026-11-26); version 2 cites it. Version 1 said that it is not known whether u(n) = v(n) for all n, where v(n) is the upper bound of Proposition 9. The answer is no: the more general construction of the record gives an upper bound f(n) for u(n), with f(33) = 154 and v(33) = 155. The new Proposition 10 gives a short proof of u(n) ≤ f(n) and compares f(n) and v(n) by computation for n ≤ 200; they agree for n ≤ 32. It is not known whether u(n) = f(n) for all n. The theorems, lemmas and corollaries are those of version 1. The changes of version 2 were not reviewed. AI-written (Anthropic Claude); reviewed in part by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-046-v1",
     "updated": "2026-12-24T08:39:34Z",
     "path": "discrete/papers/subtraction-games-near-odd-multiple/",
