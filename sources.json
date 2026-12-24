@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "17d0ab1503e8effbda080ecd77e8b77292020c79",
+      "commit": "55b3261b8f748ff9dddeb42df79a1578d4feb001",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -568,12 +568,24 @@
           "dir": "common-quartets-caterpillars-and-a-tree",
           "number": "AMR-2026-068",
           "label": "N48",
-          "formal": "Partly. Theorem 1, the upper bound for P_k(4) for all k ≥ 2, is proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. The lower bounds and Theorems 2 and 3 are not formalized. The proofs of the SAT solver behind Theorem 3 were verified by our own checker, which is not formally verified."
+          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorem 3 and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorem 3 were verified by our own checker, which is not formally verified."
         },
         {
           "dir": "push-pull-synchronous-average",
           "number": "AMR-2026-069",
           "label": "N49",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "triangular-lattice-bar-packings",
+          "number": "AMR-2026-070",
+          "label": "N50",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "signed-cyclic-words-trace-proof",
+          "number": "AMR-2026-071",
+          "label": "N51",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
