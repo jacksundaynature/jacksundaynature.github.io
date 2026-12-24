@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-068-v1",
+    "updated": "2026-12-24T20:59:43Z",
+    "path": "discrete/papers/common-quartets-caterpillars-and-a-tree/",
+    "title": "AMR-2026-068 version 1: common quartets of caterpillars and one binary tree",
+    "summary": "New report, a sequel to AMR-2026-060 and AMR-2026-062. A caterpillar is a binary tree whose inner vertices form a path. Let P_k(m) be the least n such that any k − 1 caterpillars and any unrooted binary tree on the same n labelled leaves have a common induced subtree with m leaves. For m = 4, that is, for a common quartet, the report shows 2^k + 2 ≤ P_k(4) ≤ (5/4) · 2^k + 1 for all k ≥ 2; the lower bound is the known value for k caterpillars (Snir and Yuster, 2026), and the upper bound in AMR-2026-062 was 5^(2^(k−2)) + 1. The upper bound is attained for k = 2 and k = 3, for k = 3 by the exhaustive search in AMR-2026-062. For k = 4 it is 21, and P_4(4) = 19. This value is computer-assisted: that 19 leaves are enough rests on 52 formulas which a SAT solver found unsatisfiable; it wrote proofs, and a checker that we wrote ourselves verified them. The checker is not formally verified. For general m the lower bound of AMR-2026-062 is improved. The exact value of P_k(4) for k ≥ 5 is not known to us. The other proofs are by hand. Nothing is in Lean. Two reviews of working notes in Japanese, not blind, found the results proved, P_4(4) = 19 as a computer-assisted result after its proofs had been checked; the second one repeated the verification for 8 of the 52 formulas. The English text was not reviewed. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-060-v6",
     "updated": "2026-12-24T20:50:28Z",
     "path": "discrete/papers/common-subtrees-of-caterpillars-exact/",

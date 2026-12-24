@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "a66a3ec18a877ff35db51685b2c9ec9998693292",
+      "commit": "9956ff46f4d4762ea848b1c0a5ab1565c39c2dcc",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -563,6 +563,12 @@
           "number": "AMR-2026-067",
           "label": "N47",
           "formal": "Partly. Theorem 3.1, the bound for the time of the last conversion and its sharpness, is proved in Lean 4 with Mathlib (standard axioms only). Lemma 2.1 (b), that all entries are ±1 after it, and the other results, among them all statements on the numbers of start words, are not formalized."
+        },
+        {
+          "dir": "common-quartets-caterpillars-and-a-tree",
+          "number": "AMR-2026-068",
+          "label": "N48",
+          "formal": "None. Nothing in this report is formalized. The proofs of the SAT solver behind Theorem 3 were verified by our own checker, which is not formally verified."
         }
       ]
     }
