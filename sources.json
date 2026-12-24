@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "727e8c2c802e8fe6115d34298b2185b67abc9e52",
+      "commit": "856642f443a0cff11f2ee2f29e30217066242ac7",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -448,7 +448,7 @@
           "dir": "common-subtrees-of-several-trees",
           "number": "AMR-2026-052",
           "label": "N28",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Lemmas 1, 2 and 4 and Propositions 3 and 5 are proved in Lean 4 with Mathlib (standard axioms only). Theorem 1 is stated as inequalities for all large n, with constants that exist, and with common subtrees and G_r(n) defined as in the text. Section 5, Theorems 2 and 3 and Section 7 are not formalized. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
         },
         {
           "dir": "two-length-bar-packings",

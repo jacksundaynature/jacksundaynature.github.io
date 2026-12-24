@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-052-v3",
+    "updated": "2026-12-24T23:10:28Z",
+    "path": "discrete/papers/common-subtrees-of-several-trees/",
+    "title": "AMR-2026-052 version 3: common subtrees of several leaf-labelled binary trees",
+    "summary": "New version, with a Lean proof of a part of the results. Let mast_k(n) be the largest m such that any k unrooted binary trees on the same n labelled leaves have a common induced subtree with m leaves. Theorem 1 is about the case in which one of the trees is a caterpillar, a binary tree whose inner vertices form a path: if G_r(n) is the corresponding number for one caterpillar and r trees, then, with L = log n and for every fixed p ≥ 1, G_(2p−1)(n) has the order L^(1/p) and G_(2p)(n) has the order (L/log L)^(1/p). This theorem, Lemmas 1, 2 and 4 and Propositions 3 and 5 are now also proved in Lean 4 with Mathlib. Theorem 1 is stated there as inequalities for all large n, with constants that exist, and with common subtrees and G_r(n) defined as in the text. Not in Lean are Section 5, Theorems 2 and 3, on k general trees, and Section 7. The file contains the Lean file of AMR-2026-062, unchanged, and a copy of the Erdős–Szekeres theorem from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license), unchanged except for the place of its import lines. The Lean proof was compiled twice by Claude and was not reviewed. The statements, the proofs in the text, the programs and the data are unchanged. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean file; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-069-v2",
     "updated": "2026-12-24T22:49:04Z",
     "path": "discrete/papers/push-pull-synchronous-average/",
