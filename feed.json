@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-002-v2",
+    "updated": "2026-12-24T00:45:24Z",
+    "path": "a369713/papers/moebius-order/",
+    "title": "AMR-2026-002 version 2: absolute values in the two-colour recurrence (Appendix B)",
+    "summary": "Appendix B concerns the size of the Möbius numbers ν(a,b) for two colours. Replacing every term of one recurrence (that of ANS-120) by its absolute value and iterating gives no bound C^k for |ν(k,k)|: the resulting bound is superexponential along k = 3q(q+1). The absolute mass L of the inverse coefficients satisfies L(a,b) ≤ M(a,b) ≤ L(2a+b,a+2b), where M is the absolute mass of the upper Möbius column and ν(a,b) is one such coefficient, and log L ≤ (4/9) n log n + O(n). So estimating coefficients and sources separately is not easier than the original problem. Whether |ν(a,b)| ≤ A^(a+b) holds remains open. Results by OpenAI Codex, refereed by Anthropic Claude; appendix written by Claude and refereed by a separate Codex run; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-006-v32",
     "updated": "2026-12-23T23:13:56Z",
     "path": "a369713/papers/general-intervals/",
