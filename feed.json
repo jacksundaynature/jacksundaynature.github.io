@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-047-v1",
+    "updated": "2026-12-24T09:13:31Z",
+    "path": "discrete/papers/universal-tanglegrams/",
+    "title": "AMR-2026-047 version 1: universal tanglegrams need more than n^2.08 edges",
+    "summary": "New report. A tanglegram is a pair of rooted binary trees with the same number of leaves and a perfect matching between their leaves. Let q(n) be the least size of a tanglegram that contains every tanglegram of size n. The report proves q(n) ≥ c·n^2.084 for some c > 0 and all n ≥ 1; the lower bound of Clifton and coauthors, by counting, has the order n². Their upper bound is not improved, and the exponent stays open. Searches of DataCite and arXiv found no other work on universal tanglegrams than the paper of Clifton and coauthors; they are not complete, and novelty is not claimed. The proof is by hand and uses the value of one finite sum, which the reviewer computed with a separately written program. The reviewer could not run the programs of the report. Not reviewed: the program for this sum, the abstract, Sections 8 and 9, and one sentence added after the last review. Not in Lean. AI-written (Anthropic Claude); reviewed in part by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-044-v1",
     "updated": "2026-12-24T09:10:48Z",
     "path": "discrete/papers/cubic-lattice-bar-packings/",

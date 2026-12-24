@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "aa3b10ceb9ef015eda675498c855c6928e27ffca",
+      "commit": "6a1e1a256542df47aaf83f7d425bcad542930a07",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -436,6 +436,12 @@
           "dir": "cubic-lattice-bar-packings",
           "number": "AMR-2026-044",
           "label": "N26",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "universal-tanglegrams",
+          "number": "AMR-2026-047",
+          "label": "N27",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
