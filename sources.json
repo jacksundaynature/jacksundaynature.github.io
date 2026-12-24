@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "9ef1469cf81e0492b550d82532095cee34d3e150",
+      "commit": "247abec5e0442065a6c3b3901a111af22ebe50a4",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -520,7 +520,7 @@
           "dir": "common-subtrees-of-caterpillars-exact",
           "number": "AMR-2026-060",
           "label": "N40",
-          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized."
+          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement defined by quartets. That a binary tree is determined by its quartets is not formalized in this file; it is proved in the Lean file of AMR-2026-062."
         },
         {
           "dir": "subtraction-games-large-third-move",
@@ -532,7 +532,7 @@
           "dir": "common-subtrees-caterpillars-and-a-tree",
           "number": "AMR-2026-062",
           "label": "N42",
-          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only); agreement of trees is defined by quartets. That a binary tree is determined by its quartets, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized."
+          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only), with the definition of agreement sets of Sections 1 and 5; the form with quartets that the proofs use is proved equivalent. The description (1) of agreement sets by a path, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized."
         },
         {
           "dir": "push-pull-fastest-graph",
