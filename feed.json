@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-062-v1",
+    "updated": "2026-12-24T15:46:07Z",
+    "path": "discrete/papers/common-subtrees-caterpillars-and-a-tree/",
+    "title": "AMR-2026-062 version 1: common subtrees of caterpillars and one binary tree",
+    "summary": "New report. A caterpillar is a binary tree whose inner vertices form a path. Let P(m) be the least n such that any caterpillar and any unrooted binary tree on the same n labelled leaves have a common induced subtree with m leaves. The report shows P(m) = p_(m−1) + 1 for all m ≥ 4, where 1, 2, 5, 12, 29, 70, … are the Pell numbers; for example P(6) = 30. So the largest common subtree that can be guaranteed for n leaves has log n / log(1 + √2) + O(1) leaves; the order log n was known (Martin and Thatte, 2013). For k − 1 caterpillars and one binary tree the least number of leaves is between p_(m−3)^q + 1 and p_(m−1)^q + 1 with q = 2^(k−2), and for rooted trees with bounded monotone chains the largest number of leaves is a Delannoy number. The exact value for k ≥ 3 stays open. The proofs are by hand; programs check small cases and are not used in them. Nothing is in Lean. Reviews of drafts, not blind, found the results proved; a confirmation review of version 1 asked for no correction, and after it only the statements about the reviews and the commands for one program in the README were changed. In the published copy of one report some passages are omitted; the note under it says which and why. Priority is not established and novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-020-v2",
     "updated": "2026-12-24T15:31:17Z",
     "path": "discrete/papers/maximal-bar-packings/",

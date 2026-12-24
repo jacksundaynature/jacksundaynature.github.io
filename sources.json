@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "e979b6ccb26e9201c729a0c610fad4d83661be56",
+      "commit": "2512b9865974d98c7c465844eb8067a19bfbef87",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -526,6 +526,12 @@
           "dir": "subtraction-games-large-third-move",
           "number": "AMR-2026-061",
           "label": "N41",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "common-subtrees-caterpillars-and-a-tree",
+          "number": "AMR-2026-062",
+          "label": "N42",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
