@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-050-v1",
+    "updated": "2026-12-24T10:47:27Z",
+    "path": "discrete/papers/two-length-bar-packings/",
+    "title": "AMR-2026-050 version 1: maximal packings of the square grid by horizontal bars of one length and vertical bars of another",
+    "summary": "New report. Horizontal bars of a cells and vertical bars of b cells are placed on the square grid so that no further bar can be added; d(a,b) is the least density of covered cells. AMR-2026-020 and AMR-2026-037 treat a = b. For all a, b ≥ 2 there is a packing of density (a+b)/(ab+1). It is the minimum if a, b ≥ 4 and a/b is between 1/2 and 2, if a, b ≥ 5 and a/b is between 1/5 and 5, and for the pair (3,4); these lower bounds are computer-assisted, with exact integer certificates. For a = 2 it is not the minimum: a proof by hand gives d(2,b) = b/(2b−1). The other pairs are open, and it is a conjecture that (3,3) is the only exception for a, b ≥ 3. The mathematics was reviewed in three reports, on notes written before the text, and found proved. A confirmation review checked parts of the English text and ran all programs; it was not a full audit. Not reviewed: one test put back after that review, the numerical evidence for the conjecture and the literature searches. Nothing is in Lean. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-052-v1",
     "updated": "2026-12-24T10:34:25Z",
     "path": "discrete/papers/common-subtrees-of-several-trees/",
