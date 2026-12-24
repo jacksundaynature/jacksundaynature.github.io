@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "2cba8726525c77ac7cf750e823974418e9208c8d",
+      "commit": "17d0ab1503e8effbda080ecd77e8b77292020c79",
       "papers": [
         {
           "dir": "most-frequent-subsequences",

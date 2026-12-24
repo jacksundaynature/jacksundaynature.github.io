@@ -20,6 +20,12 @@ def fetch(repo, commit, dest):
     run("checkout", "-q", "FETCH_HEAD")
 
 
+def old_form(text):
+    """The formulas as they were before discrete-notes/tools/formulas.py: \\operatorname{name}, and no zero width space after a formula."""
+    text = re.sub(r"\\mathop\{\\mathrm\{([A-Za-z]+)\}\}\\nolimits", r"\\operatorname{\1}", text)
+    return re.sub(r"\$`([^`$]+)`\$(?:&#8203;)?", r"$\1$", text)
+
+
 def math_fences(text):
     """```math fences -> $$ displays, and $`...`$ -> $...$ (pandoc reads these with tex_math_dollars)."""
     out, inside = [], False
@@ -125,6 +131,7 @@ def main():
             d = "papers/" + paper["dir"]
             text = open(os.path.join(repo_dir, d, "paper.md"), encoding="utf-8").read()
             text = "\n".join(l for l in text.split("\n") if not l.startswith("Rendering note:"))
+            text = old_form(text)
             title = re.search(r"^# (.+)$", text, re.M).group(1).strip()
             ver, date = versions(text)
             missing = []
