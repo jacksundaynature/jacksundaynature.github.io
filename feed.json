@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-064-v1",
+    "updated": "2026-12-24T16:03:37Z",
+    "path": "discrete/papers/identifying-codes-regular-graphs/",
+    "title": "AMR-2026-064 version 1: the minimum size of identifying codes and locating-dominating sets in regular graphs with a given number of vertices",
+    "summary": "New report. An identifying code of a graph is a set S of vertices such that the sets N[v] ∩ S are nonempty and distinct for all vertices v; for a locating-dominating set this is required only for the vertices outside S. For every d ≥ 3 and every n with nd even the report determines the least size of both over all d-regular graphs with n vertices, connected or not. It is the least s that passes a count of the sizes of distinct subsets of an s-element set, except for one family of parameters for locating-dominating sets, which parity excludes. For n larger than about d²/2 the values are ⌈2n/(d+2)⌉ and ⌈2n/(d+3)⌉. These lower bounds and several special cases were known; the report names them. The proof is written, but one part of the construction is a finite computation with 1146 cases, which the reviewer repeated with a separately written program. Nothing is in Lean. The first review is about a working note in Japanese and found the results proved, with this dependence on the computation. The second one checked only the requested items of the English text, that is, the changed passages, the statements about earlier work and the programs, and found them correct; it did not compare the other parts with the note. After it only the statements about the reviews were changed. Priority is not established and novelty is not claimed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-062-v2",
     "updated": "2026-12-24T16:00:49Z",
     "path": "discrete/papers/common-subtrees-caterpillars-and-a-tree/",
