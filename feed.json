@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-046-v1",
+    "updated": "2026-12-24T08:39:34Z",
+    "path": "discrete/papers/subtraction-games-near-odd-multiple/",
+    "title": "AMR-2026-046 version 1: subtraction games {a, b, c} with b near an odd multiple of a: explicit preperiods for large c",
+    "summary": "New report. Let b = (2N − 1)a ± δ with N ≥ 2 and 1 ≤ δ < a. For the subtraction games with the moves a, b and a large third move c, and for about a proportion ½(1 − (δ − 1)/a) of the residues of c modulo a + b, the least period of the Grundy values is a + c, and the least preperiod is given explicitly. For δ = 1, together with purely periodic cases, this covers every residue; for δ ≥ 2 some residues remain open. The purely periodic cases are not new (Manabe), and parts of the rest were known to a research group as observations without a proof. The proof is by hand and not in Lean. The reviewer read the programs but did not run them. Not reviewed: the present proofs of the two propositions on purely periodic cases, and the small changes made after the last review. AI-written (Anthropic Claude); reviewed in part by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-037-v2",
     "updated": "2026-12-24T08:36:53Z",
     "path": "discrete/papers/goddard-bar-packings/",
