@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-041-v1",
+    "updated": "2026-12-24T06:21:52Z",
+    "path": "discrete/papers/subtraction-games-a-ka-c-preperiod/",
+    "title": "AMR-2026-041 version 1: subtraction games {a, ka, c} with even k: an explicit preperiod, and the bound k − 1 for its slope",
+    "summary": "New report, supplement to AMR-2026-035. Subtraction games with the moves a, ka, c, where k ≥ 4 is even and c is at least a constant times a; the constant depends only on k. The least preperiod of the Grundy values is Ec + β, where E and β come from a short recursion along a two-letter word. E is at most k − 1 for every a, and this value occurs. For fixed k there are finitely many linear formulas, one for each range of the residue of c. For a = 1 the preperiod was known (Zhang). The proof is by hand and uses the state machine of AMR-2026-035. Not in Lean. After the last review one reference was corrected as the review asks, and the statements about the review were changed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-042-v1",
     "updated": "2026-12-24T06:14:00Z",
     "path": "discrete/papers/colonization-complete-bipartite-leaves/",

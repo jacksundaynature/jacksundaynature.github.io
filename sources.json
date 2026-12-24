@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "cf1fa47517ec55cb0832f1d44e74794a27b70827",
+      "commit": "6e5fb58ba0df2f88c171cefe70ffdc4f33fd258c",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -369,6 +369,12 @@
           "dir": "colonization-complete-bipartite-leaves",
           "number": "AMR-2026-042",
           "label": "N20",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "subtraction-games-a-ka-c-preperiod",
+          "number": "AMR-2026-041",
+          "label": "N21",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
