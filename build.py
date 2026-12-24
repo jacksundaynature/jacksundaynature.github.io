@@ -21,7 +21,7 @@ def fetch(repo, commit, dest):
 
 
 def math_fences(text):
-    """```math fences -> $$ displays (pandoc reads these with tex_math_dollars)."""
+    """```math fences -> $$ displays, and $`...`$ -> $...$ (pandoc reads these with tex_math_dollars)."""
     out, inside = [], False
     for line in text.split("\n"):
         s = line.strip()
@@ -32,7 +32,7 @@ def math_fences(text):
             inside = False
             out += ["$$", ""]
         else:
-            out.append(line)
+            out.append(line if inside else re.sub(r"\$`([^`$]+)`\$", r"$\1$", line))
     assert not inside, "unclosed math fence"
     return "\n".join(out)
 
