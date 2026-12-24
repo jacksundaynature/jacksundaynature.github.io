@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-054-v2",
+    "updated": "2026-12-24T12:30:13Z",
+    "path": "discrete/papers/fault-tolerant-identifying-codes-degree/",
+    "title": "AMR-2026-054 version 2: fault-tolerant identifying codes: sharp lower bounds in terms of the maximum degree",
+    "summary": "New version, with a Lean proof of Theorem 1: the lower bounds 4n/(2Δ+1), 18n/(6Δ+7) and 15n/(5Δ+3) for the size of redundant, error-detecting and error-correcting identifying codes in finite graphs with n vertices and maximum degree at most Δ are now also proved in Lean 4. Theorems 2 and 3, that is, the graphs with equality and the description of the codes with equality, are not formalized. The Lean definitions use the characterizations of Jean and Seo, as the report does; the equivalence with the original definitions is not proved in Lean. For redundant codes the Lean proof takes another route than the text. The Lean files were compiled twice by Claude and were not reviewed. The theorems, the proofs in the text, the programs and the data are those of version 1. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-054-v1",
     "updated": "2026-12-24T12:10:01Z",
     "path": "discrete/papers/fault-tolerant-identifying-codes-degree/",
