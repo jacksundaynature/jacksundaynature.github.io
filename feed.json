@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-043-v1",
+    "updated": "2026-12-24T07:40:15Z",
+    "path": "discrete/papers/colonization-balanced-bipartite-core-by-core/",
+    "title": "AMR-2026-043 version 1: colonization times: core-by-core orders in balanced complete bipartite graphs with pendant leaves",
+    "summary": "New report, supplement to AMR-2026-042. It takes complete bipartite graphs with two sides of the same size, at least 2, and any numbers of pendant leaves at all vertices. The product inequality of AMR-2026-024 is proved for the core-by-core orders only, in which all leaves at one vertex of the bipartite graph are occupied before the next such vertex. Nothing is proved for other orders, so neither the product inequality for these graphs nor a bound for their colonization time follows. Unequal sides are not covered. Three exact examples show that core-by-core orders do not always give the largest value of the sum that the proof estimates. The proof uses finitely many inequalities checked by exact integer enclosures of logarithms. Not in Lean. The small changes made after the last review were not reviewed. AI-written (Anthropic Claude, with an example supplied by OpenAI Codex); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-041-v3",
     "updated": "2026-12-24T07:32:27Z",
     "path": "discrete/papers/subtraction-games-a-ka-c-preperiod/",

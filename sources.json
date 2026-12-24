@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "642c5c7fda048cc108119402ddafef7b4b8cb1da",
+      "commit": "0c3d9d207cfd4182220f8a7cd2d5288052bcc9a8",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -401,6 +401,12 @@
             "Tree.sound_rank_three"
           ],
           "formal": "Partly. Theorems 2, 4 and 7, Corollary 3 and Lemma 9 are proved in Lean 4 with Mathlib (standard axioms only), Theorem 7 without the upper bound for f(d). Corollary 5, Theorems 6 and 8 and Section 6 are not formalized."
+        },
+        {
+          "dir": "colonization-balanced-bipartite-core-by-core",
+          "number": "AMR-2026-043",
+          "label": "N23",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     }
