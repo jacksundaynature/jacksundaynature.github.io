@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d27eab6b90caf47fcb6ffc04027f4320300bb18f",
+      "commit": "642c5c7fda048cc108119402ddafef7b4b8cb1da",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -379,14 +379,12 @@
           "dir": "subtraction-games-a-ka-c-preperiod",
           "number": "AMR-2026-041",
           "label": "N21",
-          "lean_dir": "papers/subtraction-games-a-ka-c/lean/Subtr035",
+          "lean_dir": "papers/subtraction-games-a-ka-c/lean/Subtr041",
           "lean_names": [
-            "theorem2_first",
-            "hit_le",
-            "lemma4",
-            "surv_iff"
+            "theorem1_041",
+            "lastTurn_le"
           ],
-          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): the first part of Theorem 2 under condition (1), where E is not defined and E ≤ k − 1 follows from two statements that are proved; a reformulation of Lemma 4; and the table for the class that survives. Theorem 1 (the explicit preperiod), Lemmas 5 and 6, Corollary 3, the bound for odd j and the example with E = k − 1 are not formalized."
+          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): Theorem 1 (the explicit preperiod) under condition (1); the bound E ≤ k − 1 of Theorem 2; the bound (k + 2)c for the preperiod under condition (1), and that the class that survives decides the period; a reformulation of Lemma 4; and the table for the class that survives. Lemmas 5 and 6 are there only in the forms that Theorem 1 needs. Corollary 3, Lemma 5 (1) for γ ≥ 2, the bound for odd j and the family with E = k − 1 are not formalized."
         },
         {
           "dir": "sound-colless-like-indices",
