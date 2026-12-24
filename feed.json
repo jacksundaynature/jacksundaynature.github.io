@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-050-v5",
+    "updated": "2026-12-24T21:05:51Z",
+    "path": "discrete/papers/two-length-bar-packings/",
+    "title": "AMR-2026-050 version 5: maximal packings of the square grid by horizontal bars of one length and vertical bars of another",
+    "summary": "New version, with a Lean proof of Theorem 4. Horizontal bars of a cells and vertical bars of b cells are placed on the square grid so that no further bar can be added; d(a,b) is the least density of the covered cells. Theorem 4 says d(4,5) = 3/7 and d(3,4) = 7/13; its lower bounds are computer-assisted, with a certificate for each pair. Now also proved in Lean 4: in every maximal packing for (4,5) every square of N × N cells has at least (3/7) N² − (32709/875) N covered cells, and for (3,4) at least (7/13) N² − (28603/1300) N, the bounds of the text with the same constants. The tables of the two certificates are written into the Lean files, and the kernel of Lean checks all steps. The Lean proof differs from the text in three places, which Section 12 lists. The upper bounds are those of Theorem 1, which is in Lean since version 2; the two are not combined into one Lean theorem, the density is not defined in Lean, and the passage to the limit is not there. The other lower bounds for a, b ≥ 3 (Theorems 3, 10, 13 and 15) are not formalized, and Conjecture 5 stays open. The Lean files were compiled twice by Claude and were not reviewed. The theorems, their proofs in the text, the certificates and the programs for them are unchanged. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-068-v1",
     "updated": "2026-12-24T20:59:43Z",
     "path": "discrete/papers/common-quartets-caterpillars-and-a-tree/",
