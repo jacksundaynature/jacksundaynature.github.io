@@ -8,7 +8,11 @@ Research reports in combinatorics, discrete probability, formalized mathematics 
 
 ### [Factorization posets (multiset partitions under refinement)](a369713/)
 
-The poset of unordered factorizations of an integer, ordered by merging factors; equivalently the partitions of a multiset ordered by refinement. Seven reports: Cohen–Macaulayness and shellability, order structure and Möbius signs, rank numbers, automorphisms, and the classification of intervals up to isomorphism. The classifications of automorphisms, of lower intervals and of upper intervals are proved in Lean 4.
+The poset of unordered factorizations of an integer, ordered by merging factors; equivalently the partitions of a multiset ordered by refinement. Eight reports: Cohen–Macaulayness and shellability, order structure and Möbius signs, rank numbers, automorphisms, the classification of intervals up to isomorphism, an application to Japanese incense games, and bounds for the Möbius numbers of two colours. The classifications of automorphisms, of lower intervals and of upper intervals are proved in Lean 4.
+
+### [Discrete notes](discrete/)
+
+Reports on separate problems in discrete mathematics. Six reports: the most frequent subsequence of a periodic word (two reports, with a counterexample to a conjecture of Fang), determinants of sparse 0-1 matrices, the least equal weights Colless index of binary trees, the slowest graphs for a colonization process, and the least number of matching coalescent histories. Parts of three of them are proved in Lean 4.
 
 ### [Scoring without revision](scoring/)
 

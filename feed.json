@@ -1,5 +1,54 @@
 [
   {
+    "id": "AMR-2026-026-v1",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "discrete/papers/most-frequent-subsequences-short-periods/",
+    "title": "AMR-2026-026 version 1: Fang's Conjecture 5.5 for words of length at most 15",
+    "summary": "New report, sequel to AMR-2026-021. A sufficient condition for Conjecture 5.5 of Fang on the most frequent subsequences of periodic words, and a criterion for words with several critical cycles. Among the binary words of length at most 15 the conjecture fails exactly for 0001011, for its square, and for the words obtained from these by cyclic shift, reversal and exchange of letters. The failure is proved for a set of exponents of positive density, not for all large exponents. Length 16 is not treated. Also μ₃ ≤ 1.3730 and μ₄ ≤ 1.2915. Computer-assisted, with exact certificates; the changes made after the last review were not reviewed; not in Lean. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-025-v2",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "discrete/papers/min-coalescent-histories/",
+    "title": "AMR-2026-025 version 2: the minimum number of matching coalescent histories",
+    "summary": "New report. The least number of matching coalescent histories of a rooted binary tree with m leaves grows with exponential rate exactly 4, and the correction to its logarithm has the order N^(3/5) (log N)^(−2/5) with N = m − 1. The least values for more than 46 leaves, except two, come from one program and were not computed independently. Version 1 was not published separately. Not in Lean. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-024-v2",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "discrete/papers/colonization-times/",
+    "title": "AMR-2026-024 version 2: the star is the slowest tree, the slowest graph of diameter two, and the slowest large graph",
+    "summary": "New report. For a process in which occupied vertices occupy random neighbours, the star is the only graph with the longest expected completion time among all trees, among all graphs of diameter at most two, and among all connected graphs with more than 300,000 vertices. The result for large graphs uses numerical inequalities checked in interval arithmetic. For connected graphs in general, the range from 9 to 300,000 vertices is open. Version 1 was not published separately. Two of the bounds for trees and for diameter two are in Lean. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-023-v1",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "discrete/papers/equal-weights-colless/",
+    "title": "AMR-2026-023 version 1: the minimum of the equal weights Colless index of binary trees",
+    "summary": "New report. The least equal weights Colless index of a rooted binary tree with n leaves, for every n, with all trees that attain it and their number, and the optimal trees for some families of other weights. The main theorems, except for the number of trees, are also in Lean. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-022-v1",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "discrete/papers/sparse-determinants/",
+    "title": "AMR-2026-022 version 1: determinants of sparse 0-1 matrices",
+    "summary": "New report. For every k ≥ 8, an n × n matrix with entries 0 and 1 and at most kn ones has absolute determinant at most the value for direct sums of incidence matrices of projective planes of order k − 1, and only these attain it. For 3 ≤ k ≤ 14 this was proved earlier by Tripodo. The bounds and the equality cases for at most kn ones are also in Lean; the Lean files for equality were not reviewed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-021-v1",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "discrete/papers/most-frequent-subsequences/",
+    "title": "AMR-2026-021 version 1: the most frequent subsequence of a periodic word",
+    "summary": "New report. The growth rate of the most frequent subsequence of a periodic word as a joint spectral radius, the bound μ₂ ≤ 1.5268 for binary words, and a word of period 16 that is a counterexample to Conjecture 5.5 of Fang. The bound and the counterexample are computer-assisted, with exact certificates and two separately written checkers. Not in Lean. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-027-v1",
+    "updated": "2026-12-24T03:03:01Z",
+    "path": "a369713/papers/level-decomposition/",
+    "title": "AMR-2026-027 version 1: level decompositions of the two-colour core recurrence",
+    "summary": "For two colours the recurrence of ANS-120 for the Möbius numbers splits into levels, and the matrix of each level has an explicit inverse. This gives upper bounds that are exponential for elements with O(√a) blocks of blue content 2 and all other blocks of blue content at most 1. It also gives a limitation: the sum of the absolute values of the terms of the resulting expansion of ν(k,k) is at least exp((1/3) k log k − O(k)), so this expansion, estimated term by term, gives no exponential bound. The region in which ν(a,b) is known to be exponentially bounded is not enlarged; for ν(a,b) itself there is only another proof of an estimate weaker than the published |ν(a,b)| ≤ 10^(k²)·4^M with k = min(a,b), M = max(a,b). Whether |ν(a,b)| ≤ A^(a+b) holds remains open. AI-written (Anthropic Claude); the main results refereed by OpenAI Codex; the values for k = 9, 10 and the conditional Proposition 9.1 not refereed; not in Lean; no human has checked it."
+  },
+  {
     "id": "AMR-2026-002-v2",
     "updated": "2026-12-24T00:45:24Z",
     "path": "a369713/papers/moebius-order/",

@@ -3,7 +3,7 @@
   "projects": {
     "a369713": {
       "repo": "jacksundaynature/a369713-factorization-moebius",
-      "commit": "09569ed241247ff8795feb086e2770cc72d0bd1e",
+      "commit": "94fb34bd4b99cc1eea68ce3ff4743ad0c1f5d50a",
       "papers": [
         {
           "dir": "cm-classification",
@@ -57,6 +57,12 @@
           "dir": "kumiko",
           "number": "AMR-2026-008",
           "label": "P7",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "level-decomposition",
+          "number": "AMR-2026-027",
+          "label": "P8",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
@@ -158,6 +164,77 @@
           "dir": "youth-pathway",
           "number": "AMR-2026-018",
           "label": "F1",
+          "formal": "None. Nothing in this report is formalized."
+        }
+      ]
+    },
+    "discrete": {
+      "repo": "jacksundaynature/discrete-notes",
+      "commit": "603ef4e15c7ce349faddc077901aa2a6746c2aa3",
+      "papers": [
+        {
+          "dir": "most-frequent-subsequences",
+          "number": "AMR-2026-021",
+          "label": "N1",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "sparse-determinants",
+          "number": "AMR-2026-022",
+          "label": "N2",
+          "lean_dir": "papers/sparse-determinants/lean",
+          "lean_names": [
+            "det_pow_le",
+            "det_pow_eq_iff",
+            "log_bound_count",
+            "det_pow_le_of_card",
+            "det_pow_eq_iff_of_card"
+          ],
+          "formal": "Partly. The bounds of Theorems 1 and 2, and their equality cases for at most kn ones, are proved in Lean 4 with Mathlib (standard axioms only). Theorem 3, the equality case for more than kn ones and Section 5 are not formalized."
+        },
+        {
+          "dir": "equal-weights-colless",
+          "number": "AMR-2026-023",
+          "label": "N3",
+          "lean_dir": "papers/equal-weights-colless/lean",
+          "lean_names": [
+            "thmA",
+            "good_succ",
+            "good_other",
+            "GFB_unique",
+            "f_formula",
+            "thmB",
+            "thmC",
+            "thmC_unique",
+            "thmD",
+            "exists_good",
+            "good_iff",
+            "corD"
+          ],
+          "formal": "Partly. Theorems A (without the number of optimal trees), B, C and D are proved in Lean 4 with Mathlib (standard axioms only); Section 6 says how the Lean statements correspond to the text."
+        },
+        {
+          "dir": "colonization-times",
+          "number": "AMR-2026-024",
+          "label": "N4",
+          "lean_dir": "papers/colonization-times/lean",
+          "lean_names": [
+            "sum_inv_rate_le",
+            "sum_inv_rate_star",
+            "le_rate"
+          ],
+          "formal": "Partly. The bound for every occupation order of a tree and the rate bound for diameter at most two (Theorem 4.1) are proved in Lean 4 with Mathlib (standard axioms only). The passage to the random process, the uniqueness of the star and the result for large graphs are not formalized."
+        },
+        {
+          "dir": "min-coalescent-histories",
+          "number": "AMR-2026-025",
+          "label": "N5",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "most-frequent-subsequences-short-periods",
+          "number": "AMR-2026-026",
+          "label": "N6",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
