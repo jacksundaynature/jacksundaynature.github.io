@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-056-v1",
+    "updated": "2026-12-24T13:02:03Z",
+    "path": "discrete/papers/subtraction-games-near-odd-multiple-preperiods/",
+    "title": "AMR-2026-056 version 1: subtraction games {a, b, c} with b near an odd multiple of a, III: preperiods in the odd band",
+    "summary": "New report, a sequel to AMR-2026-048, on the subtraction game with the moves a, b = (2N−1)a ± D (or b = 2Na) and c, for the same residues of c modulo a + b: those at a distance y ≤ D from an odd multiple of a, on one side. AMR-2026-048 gave the least preperiod of the Grundy values only in the middle case of its table, and for the lower sign only if a ≥ 2D. Here it is given also in the two outer cases, and without the condition a ≥ 2D, with exactly two exceptional families for the lower sign. All formulas hold for c ≥ 2N(a+b). They contain a number T and a few numbers from a finite process that involves only N, D, y and the odd multiple; T is given by a procedure like the Euclidean algorithm and a first passage along an explicit word, and T ≤ 2N − 3. The case a = 1 was known (Miklós and Post; Eriksson). The other residues remain open. The proofs are by hand and not in Lean; no program is used in them. Two earlier reviews are about notes; each found one gap in a proof and repaired it. The review of the text found it correct and recommended a clarification, which was made and not reviewed. The reviews were not blind, and our set of programs was not run to the end by the reviewer. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-048-v2",
+    "updated": "2026-12-24T13:02:03Z",
+    "path": "discrete/papers/subtraction-games-near-odd-multiple-odd-band/",
+    "title": "AMR-2026-048 version 2: subtraction games {a, b, c} with b near an odd multiple of a, II: the odd band",
+    "summary": "New version, which only adds two sentences and a reference: the preperiod in the cases that this report leaves open for its residues is given in AMR-2026-056. The theorems, proofs, programs and data are those of version 1. The addition was not reviewed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-058-v1",
     "updated": "2026-12-24T12:55:33Z",
     "path": "discrete/papers/fault-tolerant-identifying-codes-orders/",

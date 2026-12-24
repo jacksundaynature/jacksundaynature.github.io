@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "f244bcd697566b67034dc0905e4df6f269facbf2",
+      "commit": "0f3c8a4dde7d0226ef53cf8e7f9f252847b9fa21",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -497,6 +497,12 @@
           "number": "AMR-2026-058",
           "label": "N36",
           "formal": "None. Nothing new in this report is formalized; the lower bound from AMR-2026-054 that it uses is proved in Lean 4 there."
+        },
+        {
+          "dir": "subtraction-games-near-odd-multiple-preperiods",
+          "number": "AMR-2026-056",
+          "label": "N37",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     }
