@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-066-v1",
+    "updated": "2026-12-24T17:37:16Z",
+    "path": "discrete/papers/push-pull-guaranteed-time/",
+    "title": "AMR-2026-066 version 1: the guaranteed time of push&pull rumour spreading: best constants",
+    "summary": "New report, a sequel to AMR-2026-049 and AMR-2026-065. In the push&pull protocol every vertex of a connected graph with n vertices calls random neighbours, and a rumour known to one of the two is then known to both. The guaranteed time is the least time at which, for every start, all vertices know the rumour with probability at least 1 − 1/n. Acan, Collevecchio, Mehrabian and Wormald bounded it and asked for the best constants. The report proves that it is at most log n + 1 times the average time and at most (1/4 + o(1)) n log n, for the asynchronous and the synchronous protocol, and that for the asynchronous one it is at least log n − 1, while some graphs have log n + O(log log n). These three leading constants are the best possible. The double star is, up to a factor 1 + o(1), the slowest graph for the guaranteed time. Not proved: for the synchronous average time the maximum (4/3)n − 2, the value of the path, is a conjecture, supported by a computation in double precision for all connected graphs with at most 9 vertices and all trees with at most 14. The best constants for the largest average time remain open for both protocols. The proofs of the theorems are by hand and use no computation. Nothing is in Lean. Two reviews, not blind: the first, about a working note in Japanese, found the three theorems proved and supplied the present form of the first one with its proof; the second, about the changes and the English text of the proofs, found them proved and asked for one correction in a remark, which was made. The other parts of the English text were not reviewed separately. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-064-v2",
     "updated": "2026-12-24T17:10:01Z",
     "path": "discrete/papers/identifying-codes-regular-graphs/",

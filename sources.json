@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "93ba286c907d58ebdf56aad764b361646fcac308",
+      "commit": "186f0599fd2dec18b967f31757dd93d9c9f71d44",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -550,6 +550,12 @@
           "dir": "subtraction-games-large-third-move-gcd",
           "number": "AMR-2026-063",
           "label": "N45",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "push-pull-guaranteed-time",
+          "number": "AMR-2026-066",
+          "label": "N46",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
