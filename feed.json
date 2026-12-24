@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-058-v3",
+    "updated": "2026-12-24T15:27:12Z",
+    "path": "discrete/papers/fault-tolerant-identifying-codes-orders/",
+    "title": "AMR-2026-058 version 3: the minimum size of fault-tolerant identifying codes in regular graphs with a given number of vertices",
+    "summary": "New version, which only extends the Lean proof and the statements about it. The report is about the least size of redundant, error-detecting and error-correcting identifying codes over all d-regular graphs with exactly n vertices. In Lean 4 were already the lower bounds for all d (Theorem 1 (a)) and the main rows of Theorem 2, the values for cubic graphs. New in Lean are the first table of Theorem 3, that is, the values for d = 4 and 5 for all n for which the lower bound is attained, and the cases n = 4 and 6 in the column for small n of Theorem 2. The second table of Theorem 3, with the other n for d = 4 and 5, and the value 7 for error-detecting codes in cubic graphs with 8 vertices rest on computations and are not in Lean; nor are the results for large n and general d (Theorems 1 (b), 7 and 8). The codes are defined in Lean by the characterizations of Jean and Seo. The Lean file was compiled twice by Claude and was not reviewed. The theorems, the proofs in the text, the programs and the data are those of version 2. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-060-v2",
     "updated": "2026-12-24T15:17:18Z",
     "path": "discrete/papers/common-subtrees-of-caterpillars-exact/",
