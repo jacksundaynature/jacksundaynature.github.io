@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "b50506e48e544bb7384fca683e60a109950587fe",
+      "commit": "a66a3ec18a877ff35db51685b2c9ec9998693292",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -460,7 +460,7 @@
           "dir": "common-subtrees-number-of-trees",
           "number": "AMR-2026-053",
           "label": "N30",
-          "formal": "Partly. Theorem 1, the lower bound, is proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement as defined in the text, by another route than in the text. The form of agreement with quartets that the proofs use is proved equivalent. Theorem 2 and Corollary 3 are not formalized."
+          "formal": "Partly. Theorem 1, the lower bound, is proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves, by another route than in the text. It is stated with agreement as defined in the text. The form of agreement with quartets that the proofs use is proved equivalent. Theorem 2 and Corollary 3 are not formalized."
         },
         {
           "dir": "error-detecting-identifying-codes",
@@ -520,7 +520,7 @@
           "dir": "common-subtrees-of-caterpillars-exact",
           "number": "AMR-2026-060",
           "label": "N40",
-          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement as defined in the text. The form of agreement with quartets that the proofs use is proved equivalent; for this it is proved, as in the Lean file of AMR-2026-062, that a binary tree is determined by its quartets."
+          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves. Theorem 1 is stated with agreement as defined in the text. The form of agreement with quartets that the proofs and the other statements use is proved equivalent; for this it is proved, as in the Lean file of AMR-2026-062, that a binary tree is determined by its quartets."
         },
         {
           "dir": "subtraction-games-large-third-move",
@@ -532,7 +532,7 @@
           "dir": "common-subtrees-caterpillars-and-a-tree",
           "number": "AMR-2026-062",
           "label": "N42",
-          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only), with the definition of agreement sets of Sections 1 and 5; the form with quartets that the proofs use is proved equivalent. The description (1) of agreement sets by a path, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized."
+          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only). The numbers in them that depend on agreement sets are defined as in Sections 1 and 5; the form with quartets that the proofs use is proved equivalent. The description (1) of agreement sets by a path, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized."
         },
         {
           "dir": "push-pull-fastest-graph",
