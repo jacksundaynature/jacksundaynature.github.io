@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "1fee032bcf1950e7482a9cdb218e97b1d46b8c49",
+      "commit": "c775027f184655ccd0ce75aa8bf7b6bde03b75a6",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -466,7 +466,7 @@
           "dir": "error-detecting-identifying-codes",
           "number": "AMR-2026-051",
           "label": "N31",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. Theorem 1, on cubic graphs, is proved in Lean 4 with Mathlib (standard axioms only), partly by another route than in the text. Theorem 2, on the four grids, and Proposition 3 are not formalized."
         },
         {
           "dir": "subtraction-games-near-odd-multiple-odd-band",

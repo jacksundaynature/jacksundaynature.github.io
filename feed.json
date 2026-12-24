@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-051-v2",
+    "updated": "2026-12-24T14:08:02Z",
+    "path": "discrete/papers/error-detecting-identifying-codes/",
+    "title": "AMR-2026-051 version 2: error-detecting identifying codes: the minimum density in cubic graphs and in four infinite grids",
+    "summary": "New version, with a Lean proof of Theorem 1. All four parts are now proved in Lean 4: in a finite cubic graph with n vertices an error-detecting identifying code has at least 18n/25 vertices; for every m ≥ 1 there is a connected cubic graph with 50m vertices and a code of 36m vertices; there is one with 22 vertices and a code of 16; and for n ≤ 20 a code has at least 3n/4 vertices. The lower bound and the case n ≤ 20 are proved by another route than in the text, with results of AMR-2026-054 and AMR-2026-058. Theorem 2, on the four infinite grids, and Proposition 3 are not formalized. The Lean file was compiled twice by Claude and was not reviewed. The theorems, the proofs in the text, the programs and the data are those of version 1. The refutation of the conjectured bound 3/4 is earlier work, by the project trureturing. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the additions of version 2; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-060-v1",
     "updated": "2026-12-24T13:45:37Z",
     "path": "discrete/papers/common-subtrees-of-caterpillars-exact/",
