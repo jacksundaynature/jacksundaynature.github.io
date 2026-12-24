@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "aca68b7e88498ab25a55aa180732d3d49a49f16c",
+      "commit": "2cba8726525c77ac7cf750e823974418e9208c8d",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -562,13 +562,19 @@
           "dir": "signed-cyclic-words",
           "number": "AMR-2026-067",
           "label": "N47",
-          "formal": "Partly. Theorem 3.1, the bound for the time of the last conversion and its sharpness, is proved in Lean 4 with Mathlib (standard axioms only). Lemma 2.1 (b), that all entries are ±1 after it, and the other results, among them all statements on the numbers of start words, are not formalized."
+          "formal": "Partly. Theorem 3.1, the bound for the time of the last conversion and its sharpness, and Lemma 2.1, with part (b), that all entries are ±1 after it, are proved in Lean 4 with Mathlib (standard axioms only). The other results, among them all statements on the numbers of start words, are not formalized."
         },
         {
           "dir": "common-quartets-caterpillars-and-a-tree",
           "number": "AMR-2026-068",
           "label": "N48",
-          "formal": "None. Nothing in this report is formalized. The proofs of the SAT solver behind Theorem 3 were verified by our own checker, which is not formally verified."
+          "formal": "Partly. Theorem 1, the upper bound for P_k(4) for all k ≥ 2, is proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. The lower bounds and Theorems 2 and 3 are not formalized. The proofs of the SAT solver behind Theorem 3 were verified by our own checker, which is not formally verified."
+        },
+        {
+          "dir": "push-pull-synchronous-average",
+          "number": "AMR-2026-069",
+          "label": "N49",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     }
