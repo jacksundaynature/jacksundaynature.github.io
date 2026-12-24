@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "4e0aa06ce08c57ee42e85d949921eae414947ca8",
+      "commit": "646186b824ba75b42195b6427954c6d17ec4b66c",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -556,6 +556,12 @@
           "dir": "push-pull-guaranteed-time",
           "number": "AMR-2026-066",
           "label": "N46",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "signed-cyclic-words",
+          "number": "AMR-2026-067",
+          "label": "N47",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
