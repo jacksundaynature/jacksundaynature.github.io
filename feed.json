@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-069-v2",
+    "updated": "2026-12-24T22:49:04Z",
+    "path": "discrete/papers/push-pull-synchronous-average/",
+    "title": "AMR-2026-069 version 2: the largest average time of synchronous push&pull rumour spreading: trees, and a linear bound for all graphs",
+    "summary": "New version with two new theorems. In synchronous push&pull rumour spreading every vertex of a connected graph with n ≥ 3 vertices calls a random neighbour in every round, all at the same time, and a rumour known to one of the two is then known to both. AMR-2026-066 conjectures that the expected number of rounds until all vertices know the rumour is at most (4/3)n − 2, the value of a path started at an end. Version 1 proved this for trees. Version 2 proves it also for all connected graphs with maximum degree at most six, with equality only for a path started at an end, and lowers the bound for all connected graphs from 1.651 n to (3 − √2) n, about 1.586 n; the known bound was 4.6 n (Acan, Collevecchio, Mehrabian and Wormald). The conjecture remains open for graphs with at least 9 vertices that have a cycle and a vertex of degree at least seven. The three theorems of version 1 and their proofs are unchanged. The new proofs are by hand; the new programs test their steps and are not used in them. Nothing is in Lean. Three more reviews, not blind: two about notes in Japanese, which found the two new theorems proved and for maximum degree six one sentence in the last step false as written and one test program incomplete, which were corrected; and one about the English statements and proofs of the two theorems, which asked for no change. After the first two of these reviews two more programs were corrected; the numbers of failures in their tests did not change. The search of the literature was not exhaustive. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-066-v3",
+    "updated": "2026-12-24T22:49:04Z",
+    "path": "discrete/papers/push-pull-guaranteed-time/",
+    "title": "AMR-2026-066 version 3: the guaranteed time of push&pull rumour spreading: best constants",
+    "summary": "New version, in which the results of version 2 of AMR-2026-069 are quoted. The conjecture of the report, that for synchronous push&pull rumour spreading on connected graphs with n vertices the largest average time is (4/3)n − 2, the value of the path, is now proved there for trees and for maximum degree at most six, and the general bound for this time is lowered there from 1.651 n to (3 − √2) n, about 1.586 n. For graphs with at least 9 vertices that have a cycle and a vertex of degree at least seven the conjecture remains open. The theorems of the report, on the best leading constants for the guaranteed time, their proofs, the programs and the data are unchanged. The changed sentences in Sections 1, 6 and 8 were reviewed, without a request for changes. Nothing is in Lean. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, except for some parts of the English text; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-070-v1",
     "updated": "2026-12-24T22:01:48Z",
     "path": "discrete/papers/triangular-lattice-bar-packings/",
