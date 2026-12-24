@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7ad126ce54bdc5495d34142262aa9b4f403c4c02",
+      "commit": "cfd47996ddd1fdbcd7978bd1829cd5e772a811fe",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -347,7 +347,17 @@
           "dir": "goddard-bar-packings",
           "number": "AMR-2026-037",
           "label": "N17",
-          "formal": "None. Nothing in this report is formalized."
+          "lean_dir": "papers/goddard-bar-packings/lean/Bars037",
+          "lean_names": [
+            "theoremA_a",
+            "prop1",
+            "T_iff",
+            "lemma2_packing",
+            "prop3",
+            "lower_bound",
+            "lowerDensity_ge"
+          ],
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; and Corollary 4, the lower bound 2/(m + 1), by another proof. The main result, the lower bound 2m/(m² + 1) of Theorem A (b), is not formalized, and neither are Theorem B and the rest of Sections 4 to 8."
         },
         {
           "dir": "colonization-complete-graphs-leaves",

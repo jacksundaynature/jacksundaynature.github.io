@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-037-v2",
+    "updated": "2026-12-24T08:36:53Z",
+    "path": "discrete/papers/goddard-bar-packings/",
+    "title": "AMR-2026-037 version 2: Goddard's conjecture on maximal packings by bars is false only for bars of three cells",
+    "summary": "New version, with Lean files for a part of the report. Checked in Lean 4: the periodic maximal packings of density 2m/(m² + 1); the identity that expresses the conjectured bound by the contacts between the bars, for lattices of the form Lℤ × Lℤ; and the weaker lower bound 2/(m + 1), also for packings that are not periodic. The main result, the lower bound 2m/(m² + 1), is not in Lean; it is computer-assisted as before. The reviewer compared the Lean statements with the text and found that they agree in this scope, but did not run Lean; Claude compiled the files. The theorems, proofs, programs and data are those of version 1. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-045-v1",
     "updated": "2026-12-24T08:22:16Z",
     "path": "discrete/papers/universal-binary-trees/",
