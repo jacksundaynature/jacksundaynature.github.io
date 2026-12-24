@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "4ded88161d2f126f421ba740034a6ba4e9aecdb0",
+      "commit": "a9f26ec8b641828a2e5d1e3ce7f4e1e0046d17be",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -454,7 +454,7 @@
           "dir": "two-length-bar-packings",
           "number": "AMR-2026-050",
           "label": "N29",
-          "formal": "Partly. Theorems 1 and 2 are proved in Lean 4 with Mathlib (standard axioms only), as inequalities for the number of covered cells in every square of N × N cells; the density itself is not defined there. Theorems 3 and 4 and Sections 4 to 6 are not formalized."
+          "formal": "Partly. Theorems 1 and 2 are proved in Lean 4 with Mathlib (standard axioms only), as inequalities for the number of covered cells in every square of N × N cells; the density itself is not defined there. Theorems 3, 4 and 10 and Sections 4 to 6 and 13 are not formalized."
         },
         {
           "dir": "common-subtrees-number-of-trees",

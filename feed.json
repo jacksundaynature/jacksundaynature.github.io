@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-050-v3",
+    "updated": "2026-12-24T16:24:08Z",
+    "path": "discrete/papers/two-length-bar-packings/",
+    "title": "AMR-2026-050 version 3: maximal packings of the square grid by horizontal bars of one length and vertical bars of another",
+    "summary": "New version with one more theorem. Horizontal bars of a cells and vertical bars of b cells are placed on the square grid so that no further bar can be added; d(a,b) is the least density of the covered cells. Until now d(a,b) = (a+b)/(ab+1) was proved for a, b ≥ 4 with a ratio between 1/2 and 2, for a, b ≥ 5 with a ratio between 1/5 and 5, and for the pair (3,4). Theorem 10 adds finitely many pairs with larger ratios: the formula holds if the shorter length is 4, 5, 6, 7 or 8 and the longer one is at most 28, 60, 90, 105 or 120, respectively. The proof is computer-assisted: seven certificates made of tables of integers, for which one C++ program checks 7,447,864,923 inequalities exactly. The reviewer found the argument and the program correct and ran the program in full; no second program has evaluated all of these inequalities. New numerical observations are no proof. The other pairs stay open, and so does the conjecture that (3,3) is the only exception for a, b ≥ 3. Theorem 10 is not in Lean. Theorems 1 to 4 and their proofs are those of version 1. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex, without the Lean files; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-063-v1",
     "updated": "2026-12-24T16:18:36Z",
     "path": "discrete/papers/subtraction-games-large-third-move-gcd/",
