@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "3676f75ff38fba2303cc8ed937bd3156caf5006d",
+      "commit": "37bbb71b3b0ef901e1ea3ce8d2da47b36a545203",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -532,7 +532,7 @@
           "dir": "common-subtrees-caterpillars-and-a-tree",
           "number": "AMR-2026-062",
           "label": "N42",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, and the first statement of Corollary 2, for a fixed number of leaves, are proved in Lean 4 with Mathlib (standard axioms only); agreement of trees is defined by quartets. The asymptotic formula in Corollary 2, Theorem 3 on rooted trees and the results of Section 5 for several caterpillars are not formalized."
         },
         {
           "dir": "push-pull-fastest-graph",
