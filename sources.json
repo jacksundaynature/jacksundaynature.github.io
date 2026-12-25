@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "b426b59919282f85d54fee3d45853e58ab5d5c45",
+      "commit": "253f9f14f4e4751f9b286e8c0a763285ea5f714f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -448,7 +448,7 @@
           "dir": "common-subtrees-of-several-trees",
           "number": "AMR-2026-052",
           "label": "N28",
-          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and the bound of Theorem 3, the last two without their last sentences, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text. The four cases of the upper bound in Section 7, for which the file has another proof, and the results quoted from AMR-2026-053 are not formalized. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
+          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and the bound of Theorem 3, the last two without their last sentences, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text. The four cases of the upper bound in Section 7, for which the file has another proof, are not formalized. The results quoted from AMR-2026-053 are proved in the Lean files of that report. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
         },
         {
           "dir": "two-length-bar-packings",
@@ -460,7 +460,7 @@
           "dir": "common-subtrees-number-of-trees",
           "number": "AMR-2026-053",
           "label": "N30",
-          "formal": "Partly. Theorem 1, the lower bound, is proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves, by another route than in the text. It is stated with agreement as defined in the text. The form of agreement with quartets that the proofs use is proved equivalent. Theorem 2 and Corollary 3 are not formalized."
+          "formal": "Partly. Theorem 1, the lower bound, is proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves, by another route than in the text. It is stated with agreement as defined in the text and, since version 5, for the number M_k(m) itself. The form of agreement with quartets that the proofs use is proved equivalent. Lemma 6, Proposition 7, Theorem 2 and Corollary 3(b), with the constants 1/8 and 8, are proved there as well. Part (D) of Lemma 6 is stated in a weaker form than in the text, without saying that the sets are intervals; this is enough for Proposition 7. Lemmas 4 and 5, the asymptotic statements of Corollary 3(a) and part (c), which is quoted from the literature, are not formalized. The Lean files were not reviewed by another AI system; they were compiled twice by Claude. They contain a copy of the Lean file of AMR-2026-052, with the Erdős–Szekeres theorem from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
         },
         {
           "dir": "error-detecting-identifying-codes",
