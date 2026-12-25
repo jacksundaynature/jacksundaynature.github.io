@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "617f7d7226c96d5bcffda53c1a245c3f5d451f8b",
+      "commit": "56f90ea35e3e64650cd68cbde2295db5bbda4fc4",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -448,7 +448,7 @@
           "dir": "common-subtrees-of-several-trees",
           "number": "AMR-2026-052",
           "label": "N28",
-          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Lemmas 1, 2 and 4 and Propositions 3 and 5 are proved in Lean 4 with Mathlib (standard axioms only). Theorem 1 is stated as inequalities for all large n, with constants that exist, and with common subtrees and G_r(n) defined as in the text. Section 5, Theorems 2 and 3 and Section 7 are not formalized. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
+          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and the bound of Theorem 3, the last two without their last sentences, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text. The four cases of the upper bound in Section 7, for which the file has another proof, and the results quoted from AMR-2026-053 are not formalized. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
         },
         {
           "dir": "two-length-bar-packings",
