@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-077-v1",
+    "updated": "2026-12-25T13:46:40Z",
+    "path": "discrete/papers/explicit-range-fault-tolerant-codes/",
+    "title": "AMR-2026-077 version 1: fault-tolerant codes in regular graphs: an explicit range, and cycles",
+    "summary": "New report, on two questions that earlier reports left open. A code here is a set of vertices that locates an intruder in a graph. For four kinds of codes, error-detecting and error-correcting locating-dominating sets and identifying codes, AMR-2026-072 and AMR-2026-058 give a formula F(d, n) for the least size over all d-regular graphs with n vertices, for all large n; how large n must be was known only up to a constant that is not explicit. The new report gives explicit numbers for large d: if nd is even, d ≥ d₀ and F(d, n) ≥ 2d + C, the least size is F(d, n), and it is attained by a connected graph. For error-detecting locating-dominating sets d₀ = 829 and C = 269; for the other three kinds d₀ is 830, 1438 or 1672. For smaller d nothing is improved. A deep theorem on designs is replaced by an explicit construction from Langford sequences. This uses a theorem of Simpson (1983) whose original text only the reviewer has compared; a version with larger constants does without it. The second question, from AMR-2026-075, is about d = 2. For seven of eight kinds of codes the least size over all 2-regular graphs with n vertices is attained by the cycle, if there is a code at all; for identifying codes this fails exactly for odd n ≥ 11. The proofs are by hand and nothing is in Lean. Three reviews: two of working notes in Japanese, and one of the English text and its programs, which found the theorems proved. The reviewer could not run the submitted programs in this last review, so the tests of the construction in 56 large cases, which are not used in the proofs, were run only by Claude. After this review only the statements about the reviews were changed, and these changes were not reviewed. Parts of some proofs are by the reviewer. The full texts of some earlier papers were not available, and novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-076-v1",
     "updated": "2026-12-25T13:33:13Z",
     "path": "discrete/papers/subtraction-games-large-third-move-bound/",
