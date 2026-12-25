@@ -6,7 +6,7 @@ in content/.  Standard library only.  Usage: python3 build.py OUT [--src DIR] [-
 --src DIR     use DIR/<project> as an existing checkout instead of fetching
 --no-pandoc   run every step except pandoc (checks links and the ledger names)
 """
-import json, os, re, shutil, subprocess, sys, html
+import html, json, os, re, shutil, subprocess, sys, time, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
@@ -106,6 +106,49 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=
         cmd += ["--toc", "--toc-depth=2"]
     subprocess.run(cmd, input=md.encode("utf-8"), check=True)
     os.remove(tmp)
+
+
+def make_pdf(src_html, pdf, number, pcommit):
+    """Print one page to a PDF file and check its text.  Returns the problems, and whether the mathematics is rendered."""
+    problems = []
+    subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",
+                    "--virtual-time-budget=180000", "--no-pdf-header-footer",
+                    "--print-to-pdf=" + pdf, "file://" + src_html], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    txt = subprocess.run(["pdftotext", pdf, "-"], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
+    pages = txt.count("\f")
+    print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages", flush=True)
+    flat = " ".join(unicodedata.normalize("NFKC", txt).split())   # pdftotext keeps the fi ligature
+    need = [number, "Not peer reviewed", "No human has verified any proof", "commit " + pcommit[:12]]
+    miss = [x for x in need if x not in flat]      # cells of the cover; a wrapped header cell is interleaved by pdftotext
+    if miss:
+        print("missing:", miss)
+        print("first text of the pdf:", repr(flat[:1200]))
+        problems.append("cover missing in " + os.path.basename(pdf))
+    rendered = not ("\\lbrace" in txt or "\\(" in txt or pages < 3)
+    if not rendered:
+        problems.append("mathematics not rendered in " + os.path.basename(pdf))
+    return problems, rendered
+
+
+def make_pdfs(jobs, pauses=(30, 60)):
+    """Make all PDF files.  Now and then the mathematics is not rendered in one of them; the cause is not known.
+    The files without rendered mathematics are made again, all together after each pause (in seconds); the others are kept."""
+    found, todo = {}, list(jobs)
+    for n, pause in enumerate((0,) + tuple(pauses)):
+        if not todo:
+            break
+        if n:
+            print("pdf: attempt %d after %d seconds for %d files without rendered mathematics: %s" % (
+                n + 1, pause, len(todo), ", ".join(os.path.basename(x[1]) for x in todo)), flush=True)
+            time.sleep(pause)
+        again = []
+        for job in todo:
+            found[job[1]], rendered = make_pdf(*job)
+            if not rendered:
+                again.append(job)
+        todo = again
+    return [x for job in jobs for x in found[job[1]]]
 
 
 def main():
@@ -225,24 +268,7 @@ def main():
     shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "style.css"))
     open(os.path.join(out, ".nojekyll"), "w").close()
     if "--pdf" in args:
-        for src_html, pdf, number, pcommit in PDFS:
-            subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",
-                            "--virtual-time-budget=180000", "--no-pdf-header-footer",
-                            "--print-to-pdf=" + pdf, "file://" + src_html], check=True,
-                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            txt = subprocess.run(["pdftotext", pdf, "-"], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
-            pages = txt.count("\f")
-            print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages")
-            import unicodedata
-            flat = " ".join(unicodedata.normalize("NFKC", txt).split())   # pdftotext keeps the fi ligature
-            need = [number, "Not peer reviewed", "No human has verified any proof", "commit " + pcommit[:12]]
-            miss = [x for x in need if x not in flat]      # cells of the cover; a wrapped header cell is interleaved by pdftotext
-            if miss:
-                print("missing:", miss)
-                print("first text of the pdf:", repr(flat[:1200]))
-                problems.append("cover missing in " + os.path.basename(pdf))
-            if "\\lbrace" in txt or "\\(" in txt or pages < 3:
-                problems.append("mathematics not rendered in " + os.path.basename(pdf))
+        problems += make_pdfs(PDFS)
     site = CFG["site"]
     esc = lambda x: html.escape(x, quote=True)
     # sitemap and robots

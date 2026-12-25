@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-070-v3",
+    "updated": "2026-12-25T11:43:21Z",
+    "path": "discrete/papers/triangular-lattice-bar-packings/",
+    "title": "AMR-2026-070 version 3: sparse maximal packings of bars on the triangular lattice",
+    "summary": "New version, with a better lower bound for long bars. Bars of k consecutive cells are placed in the three directions of the triangular lattice, without overlap and so that no further bar can be added; t(k) is the infimum of the density of covered cells over periodic packings of this kind. The lower limit of k·t(k) is at least 54341/31250 = 1.738912; in versions 1 and 2 the bound was 28/17 = 1.647…. The upper bound for this limit is 2, as before; the limit and the value t(k) for every k ≥ 3 stay open. The new bound is computer-assisted: a finite certificate with 141 windows, in place of 57, is checked with integers. It also gives 1.738912 in place of 28/17 as a lower bound for the number of segments per unit of area in the segment problem of AMR-2026-044. A second new certificate, with 111 windows, gives 1.7116 for the limit and an explicit lower bound for t(k) for every k divisible by 4. The lower bound with Fibonacci numbers of version 2 is now the best one of the report for 10 ≤ k ≤ 51 and k = 53, 54, 55, 57 and 59. Two more reviews, both of working notes in Japanese, found the two certificates and their bounds proved, each with a separately written program. Each review also found that one of our programs accepted invalid input; this did not affect the results, and the programs were corrected. Not reviewed: the English text written for version 3, and four programs in their present form: three were changed after the last review, and one, which compares the bounds, was not part of the material of the last review. The reviewer's own programs do not use them. Nothing is in Lean. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-074-v2",
     "updated": "2026-12-25T11:19:12Z",
     "path": "discrete/papers/signed-cyclic-words-one-minus-sign/",
