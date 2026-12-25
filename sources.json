@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "253f9f14f4e4751f9b286e8c0a763285ea5f714f",
+      "commit": "39280a6f42e409014ff595270c9ba877b54e26aa",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -610,6 +610,12 @@
           "dir": "connected-codes-regular-graphs",
           "number": "AMR-2026-075",
           "label": "N55",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "subtraction-games-large-third-move-bound",
+          "number": "AMR-2026-076",
+          "label": "N56",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

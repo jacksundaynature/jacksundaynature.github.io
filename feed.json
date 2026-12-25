@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-076-v1",
+    "updated": "2026-12-25T13:33:13Z",
+    "path": "discrete/papers/subtraction-games-large-third-move-bound/",
+    "title": "AMR-2026-076 version 1: subtraction games {a, b, c}: an explicit bound for c in the stable range",
+    "summary": "New report, a sequel to AMR-2026-061. That report showed for the subtraction games with the moves a < b < c: for all large enough c the least period of the Grundy values is a+c, or b+c, or a divisor of a+b, and which of these holds depends only on c modulo a+b. It did not say how large c must be. Put h = a+b and w = b−a. The new report proves two bounds. For all a < b, c ≥ 2hw + a = 2(b² − a²) + a is large enough. If a and b are coprime, c ≥ max(w(h+1)/2 + h, w(h−1)) is large enough. In the other direction, a family of games in a paper of Zhang shows that a bound of the form C·h·w + O(h) for all a < b needs C ≥ 1/2; the two proved bounds have C = 2 and C = 1. A smaller bound for coprime a and b, c ≥ w(h+1)/2 + h, which has C = 1/2, is only conditional: it would follow from an inequality, called Δ ≤ Λ in the report, that is a conjecture and is proved only in a special case. For coprime a and b with a+b ≤ 120 a computation found no exception to the inequality, so in this range the smaller bound holds, but this depends on the computation. The two proved bounds do not use any computation. Nothing is in Lean. Two reviews of the English text, not blind: the main one found the theorems proved, among them the conditional one, and asked for corrections to one definition, one program and the wording; the second one found the corrections adequate. Four earlier reviews were of notes in Japanese, which are not published; a part of the proof for the special case is by the reviewer. The search of the literature was limited, and novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-053-v6",
     "updated": "2026-12-25T12:50:16Z",
     "path": "discrete/papers/common-subtrees-number-of-trees/",
