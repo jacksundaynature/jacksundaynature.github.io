@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "723d709f7dc07a6c7bed963fa85e825f788c1b6c",
+      "commit": "251b2b5243d85ae4e351cde8042d69798aa781e5",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -586,6 +586,12 @@
           "dir": "signed-cyclic-words-trace-proof",
           "number": "AMR-2026-071",
           "label": "N51",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "signed-cyclic-words-density",
+          "number": "AMR-2026-073",
+          "label": "N52",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

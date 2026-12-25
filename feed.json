@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-073-v1",
+    "updated": "2026-12-25T09:46:52Z",
+    "path": "discrete/papers/signed-cyclic-words-density/",
+    "title": "AMR-2026-073 version 1: the density of sign changes in the final word of a random signed cyclic word",
+    "summary": "New report, a continuation of AMR-2026-071. A cyclic word of ℓ odd integers changes by u_n → u_n + sgn u_(n+1) − sgn u_n, all entries at once. If the absolute value of the sum is less than ℓ, it becomes a word of signs, the final word. The report takes a start word with independent letters: a random sign, and a geometric distribution of (|u_n| − 1)/2 whose ratio P or Q depends on the sign. Let ρ be the limit of the share of plus signs in the final word. If 0 < ρ < 1, the proportion of places where the final word changes its sign tends to 2ρ(1 − ρ)(1 − P)(1 − Q)/(1 + PQ) as ℓ tends to infinity, and the errors and the probabilities of deviations are exponentially small. The proof writes the trace formula of AMR-2026-071 with a self-adjoint operator, whose largest eigenvalue and eigenvector are explicit, with Rogers–Szegő polynomials; the remaining sums are cases of the q-Mehler formula, which is classical. The proof is by hand; the program tests the steps and the value of the density, not the rates, and is not used in it. Nothing is in Lean. One review, not blind, of a working note with the same results and proofs found them proved and asked for three clarifications of the wording, which were made. The English text of the report and the program in its present form were not reviewed separately. The search of the literature was short. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-070-v2",
     "updated": "2026-12-25T09:38:15Z",
     "path": "discrete/papers/triangular-lattice-bar-packings/",
