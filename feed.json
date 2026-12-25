@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2026-074-v1",
+    "updated": "2026-12-25T09:58:23Z",
+    "path": "discrete/papers/signed-cyclic-words-one-minus-sign/",
+    "title": "AMR-2026-074 version 1: signed cyclic words with one minus sign and the exclusion process on a ring",
+    "summary": "New report, a continuation of AMR-2026-071. A cyclic word of ℓ odd integers changes by u_n → u_n + sgn u_(n+1) − sgn u_n, all entries at once. If the absolute value of the sum is less than ℓ, it becomes a word of signs, the final word. The report puts the start words whose final word has exactly one minus sign in bijection with words in three letters with marks, by a cycle lemma, and so counts them for each number m of lost pairs of runs. A statistic on these start words has the configurations of the partially asymmetric exclusion process on a ring with one second-class particle as its values; for each m it gives a refinement of the stationary weights, whose sum over m is the stationary weight, up to a common factor. For m at most 1 the statistic is explicit. For m at least 2 it depends on a finite table that is chosen only so that the numbers agree, so it is not a natural correspondence. The sum of the traces for a given number of particles is a special case of lemmas of Martin. The proofs are by hand; the computations are not used in them. Nothing is in Lean. Two reviews, not blind: the first, of a working note, found the theorems proved, and a remark on q-hit numbers and a number of cases false, which are corrected; the second, of the text and the program, found no mathematical error, and its changes of wording and an attribution are made and were not reviewed again. The searches of the literature were short. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-072-v1",
+    "updated": "2026-12-25T09:58:23Z",
+    "path": "discrete/papers/fault-tolerant-locating-dominating-sets/",
+    "title": "AMR-2026-072 version 1: the minimum size of fault-tolerant locating-dominating sets in regular graphs",
+    "summary": "New report. In a graph with n vertices and maximum degree at most d, a redundant, error-detecting or error-correcting locating-dominating set has at least 2n/(d+1), 3n/(d+2) or 3n/(d+1) elements, respectively. For every d ≥ 3 and every n ≥ 6(d+2)² with nd even, the minimum size over all d-regular graphs with n vertices is this bound rounded up, except that for the first two kinds it is larger by one in certain cases, which come from parity and are listed exactly. The minimum for smaller n is not determined. The arguments for the first and the third bound, and the constants for d = 3, were known (Jean and Seo). The paper of Slater (2002) that introduced error-detecting sets could not be read; it may contain the general lower bound for them. The proofs are by hand; the computations are not used in them. Nothing is in Lean. Three reviews: the first, of a working note in Japanese with the same results, found the theorem proved and asked for the correction of an attribution; the second found the changes adequate; the third compared the English text with the note, found the mathematics correct, and asked for corrections of wording and of citations, which are made and were not reviewed again. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-069-v3",
+    "updated": "2026-12-25T09:58:23Z",
+    "path": "discrete/papers/push-pull-synchronous-average/",
+    "title": "AMR-2026-069 version 3: the largest average time of synchronous push&pull rumour spreading: trees, and a linear bound for all graphs",
+    "summary": "New version with one more example; the theorems and their proofs are unchanged. AMR-2026-066 conjectures that in synchronous push&pull rumour spreading on a connected graph with n ≥ 3 vertices the expected number of rounds until all vertices know the rumour is at most (4/3)n − 2. Version 2 proves this for all connected graphs with maximum degree at most six. Version 3 shows with a chain of complete graphs with eight vertices that the method of that proof cannot reach maximum degree eight: the inequality on which it rests, for every course of the process, is false for this graph. The chain is not a counterexample to the conjecture for the start considered: the report proves that its mean is smaller than (4/3)n − 2. The conjecture remains open for graphs with at least 9 vertices that have a cycle and a vertex of degree at least seven. The two new programs compute in rational arithmetic, and the two statements on the chain rest on their values. Nothing is in Lean. Two more reviews: the first found the example correct and an error in a simulation, which was removed before publication; the second found the bound for the mean, written after it, proved and asked for no change. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-073-v1",
     "updated": "2026-12-25T09:46:52Z",
     "path": "discrete/papers/signed-cyclic-words-density/",
