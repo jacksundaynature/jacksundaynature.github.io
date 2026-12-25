@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "56f90ea35e3e64650cd68cbde2295db5bbda4fc4",
+      "commit": "d347f9fb904f499c53fcc4e4c0fcdba7d9f6b5c7",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -568,7 +568,7 @@
           "dir": "common-quartets-caterpillars-and-a-tree",
           "number": "AMR-2026-068",
           "label": "N48",
-          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorem 3 and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorem 3 were verified by our own checker, which is not formally verified."
+          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorems 3 and 5, on P_4(4) and P_5(4), and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorems 3 and 5 were verified by our own checker, which is not formally verified."
         },
         {
           "dir": "push-pull-synchronous-average",
