@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "86366f6ea97e7291bb32ae64656cb1cb21494691",
+      "commit": "87fb09829ededc866d851a81bca3110ecc1a02f3",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -640,7 +640,7 @@
           "dir": "comparator-networks-one-displaced-element",
           "number": "AMR-2026-083",
           "label": "N60",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the Theorem, with standard comparators and with comparators in either direction, and the Corollary, for permutations of finitely many wires. Sequences with ties or with values in another ordered set, the remark on 1-correction networks, the depth of networks and the computations are not formalized."
         },
         {
           "dir": "power-law-reversible-reaction-steady-states",
@@ -688,6 +688,18 @@
           "dir": "loss-servers-stale-snapshots",
           "number": "AMR-2026-091",
           "label": "N68",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "reversing-environments-fixation",
+          "number": "AMR-2026-092",
+          "label": "N69",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "taxi-drive-cover-time",
+          "number": "AMR-2026-093",
+          "label": "N70",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
