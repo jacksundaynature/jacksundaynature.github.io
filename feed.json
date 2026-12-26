@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-100-v1",
+    "updated": "2026-12-26T02:44:00Z",
+    "path": "discrete/papers/tree-independence-plus-one/",
+    "title": "AMR-2026-100 version 1: a linear-time graph transformation that increases the tree-independence number by exactly one",
+    "summary": "New report. Add a new vertex to a graph and join it to every vertex by two paths of length two. This increases the tree-independence number (α-treewidth), the α-pathwidth and the α-treedepth of every graph by exactly one, which answers Question 6.4 of Bešter Štorgel, Dallard, Lozin, Milanič and Zamaraev (arXiv:2511.05285). With one path instead of two, the α-treewidth increases by one if and only if the graph has an edge. The construction and the idea of the proof are close to those of Theorem 3.8 of Dallard, Milanič and Štorgel (arXiv:2111.04543). The theorem on two paths is also proved in Lean; the theorem on one path is not. One review, not blind, of a draft found both theorems correct; explanations, remarks and another proof of one bound were added afterwards and not reviewed again. A second review found that the Lean statements agree with the text; the reviewer did not run Lean and had drafted a part of the file. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-098-v1",
+    "updated": "2026-12-26T02:44:00Z",
+    "path": "discrete/papers/potts-product-image-convexity/",
+    "title": "AMR-2026-098 version 1: the product image of belief propagation for the antiferromagnetic Potts model",
+    "summary": "New report. For the antiferromagnetic Potts model with q colours, degree d and parameter β, the outputs of belief propagation on product measures form a convex set for 0 < β < 1 if and only if q ≤ 3, and for β = 0 if and only if q ≤ 3 or d ≥ q − 1. This answers Question 4 of Liu, Mani and Pernice (arXiv:2411.06541). For q ≥ 3 and β < 1 there are no universal fields that are defined for every input, not even random ones. Special cases, among them q = 4 and d = 2, are in two earlier Zenodo records, by Zixuan He and by DannyExperiments. That the set is not convex for q ≥ 4 is also proved in Lean, the rest is not. One review by Codex, not blind, found both theorems and all proofs correct; the corrections made afterwards were not reviewed, except for one replaced proof step. A second review found the Lean statements adequate; the reviewer did not run Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-080-v1",
     "updated": "2026-12-26T02:27:44Z",
     "path": "baseball/papers/bunt-attempts/",

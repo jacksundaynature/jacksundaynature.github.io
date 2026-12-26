@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "87fb09829ededc866d851a81bca3110ecc1a02f3",
+      "commit": "8874dac5101b3dd5678d355f57cab9b7c808134f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -701,6 +701,18 @@
           "number": "AMR-2026-093",
           "label": "N70",
           "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "potts-product-image-convexity",
+          "number": "AMR-2026-098",
+          "label": "N71",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Proposition 3.1, that the set is not convex for q ≥ 4 if 0 < β < 1, and if β = 0 and d ≤ q − 2, and so the negative answer to Question 4 of Liu, Mani and Pernice read as a statement for all its parameters. The other parts of Theorem 1, Theorem 2 and the computations are not formalized."
+        },
+        {
+          "dir": "tree-independence-plus-one",
+          "number": "AMR-2026-100",
+          "label": "N72",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Lemma 3 and Theorem 1, for the α-treewidth, the α-pathwidth and the α-treedepth. Theorem 2, the number of edges, the running time and the remarks of Section 5 are not formalized."
         }
       ]
     },
