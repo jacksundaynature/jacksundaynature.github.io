@@ -97,8 +97,17 @@ def inline(text):
     return "".join(out)
 
 
+TEX_CHARS = {"le": "≤", "leq": "≤", "ge": "≥", "geq": "≥", "ne": "≠", "neq": "≠", "times": "×", "cdot": "·",
+             "pm": "±", "infty": "∞", "to": "→", "in": "∈"}
+
+
 def plain(text):
-    return re.sub(r"\$`?([^$`]+)`?\$", r"\1", text).replace("`", "")
+    """A title or description for places that take text only (<title>, meta, link title): formulas lose
+    their marks and the common TeX commands become characters.  A command left over is reported by main()."""
+    def chars(m):
+        t = re.sub(r"\\([A-Za-z]+)", lambda c: TEX_CHARS.get(c.group(1), c.group(0)), m.group(1))
+        return t.replace("{", "").replace("}", "") if "\\" not in t else t
+    return re.sub(r"\$`?([^$`]+)`?\$", chars, text).replace("`", "")
 
 
 def lean_status(paper):
@@ -155,7 +164,7 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=
     os.makedirs(os.path.dirname(out_file), exist_ok=True)
     path = os.path.relpath(os.path.dirname(out_file), OUT).replace(os.sep, "/")
     path = "" if path == "." else path + "/"
-    desc = desc or title
+    title, desc = plain(title), plain(desc or title)
     PAGES.append((path, title, desc))
     if not enabled:
         open(out_file, "w", encoding="utf-8").write(md)
@@ -408,7 +417,7 @@ def main():
             if len(near) > 2:
                 body = body + "\n\n" + "\n".join(near) + "\n"
             cover = ['<section class="cover">', '<p class="cv-series">AI Mathematics Research Reports</p>',
-                     '<p class="cv-num">%s</p>' % paper["number"], '<p class="cv-title">%s</p>' % html.escape(title),
+                     '<p class="cv-num">%s</p>' % paper["number"], '<p class="cv-title">%s</p>' % inline(title),
                      "<table>",
                      "<tr><th>Version</th><td>%s%s</td></tr>" % ("%d" % ver if ver else "not numbered", ", dated %s" % date if date else ""),
                      "<tr><th>Source</th><td>commit %s of github.com/%s, file %s/paper.md</td></tr>" % (commit, repo, d),
@@ -511,6 +520,9 @@ def main():
         for path, _, _ in PAGES:
             if re.search(r'<pre\s+class="math', open(os.path.join(out, path, "index.html"), encoding="utf-8").read()):
                 problems.append("formula left as source text in " + (path or "index.html"))
+    for path, title, desc in PAGES:
+        if re.search(r"[\\$]", title + desc):
+            problems.append("TeX left in the title or description of " + (path or "index.html"))
     # sitemap and robots
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += ["<url><loc>%s</loc></url>" % esc(site + p) for p, _, _ in sorted(PAGES)]
