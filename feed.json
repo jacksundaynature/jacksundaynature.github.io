@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-211-v1",
+    "updated": "2026-12-26T15:39:33Z",
+    "path": "discrete/papers/fault-tolerant-codes-infinite-grids/",
+    "title": "AMR-2026-211 version 1: fault-tolerant identifying and locating codes in infinite grids: eight minimum densities and two narrower intervals",
+    "summary": "New report. Fault-tolerant identifying and locating codes are sets of detectors that still locate an intruder when a detector is removed or gives a wrong report. In the square, triangular, hexagonal and king grids the report determines eight minimum densities and narrows two published intervals. The lower bounds are computer-assisted: rational certificates on finite windows, checked by two programs. RED:IC = 1/3 in the king grid may be contained in earlier work (Honkala, Karpovsky and Levitin 2006, not read). Anthropic Claude found the certificates and periodic sets; Google Gemini audited them and wrote the text, which Claude then read. There has been no independent review. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-210-v1",
     "updated": "2026-12-26T15:29:22Z",
     "path": "discrete/papers/redundant-locating-dominating-square-grid/",

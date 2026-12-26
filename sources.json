@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "af0c5f8db9daa01763e60ce4ff3ac50dbaa03c7e",
+      "commit": "1c3643637bd4443727539545af6fe2003c7c2af2",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1783,6 +1783,15 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "codes",
           "kind": "answers"
+        },
+        {
+          "dir": "fault-tolerant-codes-infinite-grids",
+          "number": "AMR-2026-211",
+          "label": "N166",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "partial",
+          "producers": "Google Gemini, Anthropic Claude"
         }
       ]
     },
