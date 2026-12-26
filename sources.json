@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "633385ea180de4db70c2f9bac76187e96755c13f",
+      "commit": "61dd5f65721f0a34f1dc3217ae04dca1ce7de656",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -357,7 +357,7 @@
             "lower_bound",
             "lowerDensity_ge"
           ],
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; Corollary 4, the lower bound 2/(m + 1), by another proof; and for m = 4 Proposition 8 and Theorem B, and so the lower bound 8/17 of Theorem A (b). So for m = 4 both bounds of the least density are formalized, in separate files. For m ≥ 5 the lower bound 2m/(m² + 1) of Theorem A (b), the main result, is not formalized, and neither are Theorem B for m = 5 and the rest of Sections 4 to 8."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; Corollary 4, the lower bound 2/(m + 1), by another proof; and for m = 4 Proposition 8 and Theorem B, and so the lower bound 8/17 of Theorem A (b). Since version 4 also Theorem A (b) for every m ≥ 5, the lower bound 2m/(m² + 1) with the error term 2864·N, with Propositions 5 and 6 and Lemma 7. So for every m ≥ 4 both bounds of the least density are formalized, in separate files that are not combined into one theorem. Theorem B for m = 5 is not formalized."
         },
         {
           "dir": "colonization-complete-graphs-leaves",

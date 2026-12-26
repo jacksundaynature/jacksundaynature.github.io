@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-037-v4",
+    "updated": "2026-12-26T00:23:51Z",
+    "path": "discrete/papers/goddard-bar-packings/",
+    "title": "AMR-2026-037 version 4: Goddard's conjecture on maximal packings by bars is false only for bars of three cells",
+    "summary": "New version, which only adds a Lean proof of the lower bound for bars of five or more cells and the statements about it. Bars of m cells, horizontal or vertical, are placed on the square grid so that no further bar can be added; for every m ≥ 4 the least density of covered cells is 2m/(m² + 1), as Goddard conjectured in 1995 for m ≥ 3. Now proved in Lean 4 for all m ≥ 5: every square of N × N cells contains at least 2m/(m² + 1) · N² − 2864 · N covered cells, so the lower density along the squares with any fixed corner is at least 2m/(m² + 1). The finite checks of the certificate run in the kernel of Lean, without native_decide. The periodic packings of density 2m/(m² + 1) and the lower bound for m = 4 were already in Lean, so for every m ≥ 4 both bounds of the least density are in Lean, in separate files that are not combined into one theorem. A second, separate certificate for m = 5 is not in Lean. The reviewer found the new Lean statements faithful to the text and the definitions in agreement with those of the other files, but did not compile the files or check every proof; Claude compiled them twice. After this review a program that compares the tables and a README were corrected as it asked; this was not reviewed. The theorems, their proofs in the text, the older programs and the data are those of version 1. Novelty is not claimed. AI-written (Anthropic Claude, with the contributions by OpenAI Codex that the report names); reviewed by OpenAI Codex, without the Lean proof for m = 4; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-068-v5",
     "updated": "2026-12-26T00:15:49Z",
     "path": "discrete/papers/common-quartets-caterpillars-and-a-tree/",
