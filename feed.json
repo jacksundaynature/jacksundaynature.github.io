@@ -1,5 +1,103 @@
 [
   {
+    "id": "AMR-2026-182-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/broadcast-graphs-without-universal-vertex/",
+    "title": "AMR-2026-182 version 1: large broadcast graphs without a universal vertex",
+    "summary": "New report. Evangelista, Harutyunyan and Khanlari (arXiv:2601.23104) constructed series-parallel broadcast graphs with 2^(k−1) + 2^⌊k/2⌋ vertices and planar ones with 2^(k−1) + 2^(⌊3k/4⌋−1) vertices, with broadcast time k, and asked whether a universal vertex, one adjacent to all others, is needed. It is not: there are graphs of exactly these orders without a universal vertex, series-parallel for every k ≥ 2 and planar for every k ≥ 3. An older question of Hell and Seyffarth (1998), with the larger threshold 2^(t−1) + 2^(t−2), is not settled here for large t. The construction is by OpenAI Codex; Anthropic Claude checked the proofs and wrote the text and an independent program. Another run of Codex reviewed a draft and found both theorems correct; a later change of wording was not reviewed. Citing papers could not be checked. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-175-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/quad-array-transposes/",
+    "title": "AMR-2026-175 version 1: the transpose of a non-trivial quad array",
+    "summary": "New report. A quad array is a triple array with one more condition on the intersections of two rows and a column. Gordeev and Öhman (arXiv:2512.08681) asked whether the transpose of a quad array can be a quad array too (Question 9.6). For non-trivial arrays it cannot. The proof is short and uses only the divisibility conditions on the parameters; the authors of the question had suggested this way and checked it by computer up to replication number 10^5. Trivial triple arrays with at least two rows and columns are quad arrays in both orientations. The proof is by Anthropic Claude. OpenAI Codex reviewed an earlier draft and found the results correct; later changes of wording were not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-174-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/frank-wolfe-adaptive-steps-distance-rate/",
+    "title": "AMR-2026-174 version 1: adaptive steps do not improve the distance rate of Frank-Wolfe",
+    "summary": "New report. For a class of variational inequalities on polytopes, Harks (arXiv:2610.17127) proved that the Frank-Wolfe method with suitable prescribed steps has last-iterate distance O(1/k) from the solution, and asked whether adaptive steps can improve this with one oracle call per step. For the last iterate they cannot: for one strongly convex quadratic on a trapezoid in the plane, no rule for the steps and the minimizing vertices gives distance o(1/k), even with knowledge of the solution. Averages, the best iterate, away steps and several oracle calls are not treated. For exact line search and short steps a larger lower bound, of order k^(−1/2), is shown on a second example, a rectangle. The theorem is by OpenAI Codex; Anthropic Claude checked it and wrote the text. Another run of Codex reviewed a draft and found the theorem and its corollaries correct. The bound for line search and short steps, Proposition 4, comes from that review and was added afterwards; it and the other later changes were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-172-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/two-stage-stateful-traversals/",
+    "title": "AMR-2026-172 version 1: uniform safety of two-stage stateful traversals is NL-complete",
+    "summary": "New report. Dong and Li (arXiv:2612.02336) studied when a pipeline of traversals with a shared finite state may be fused into one traversal, and left open a lower bound for two stages when every initial state is allowed. That problem is NL-complete, already when all three alphabets have two letters; membership in NL was proved by Dong and Li. A shortest counterexample can have length of order m^2 for m states, which is the order of their upper bound 2m^2 − 1. Both constructions are by OpenAI Codex; Anthropic Claude checked the proofs and wrote the text and an independent program. Another run of Codex reviewed a draft and found both theorems correct; later corrections of two sentences and of the range of one test were not reviewed. Papers that cite the source could not be checked. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-169-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/s-club-cluster-edge-deletion-fvs/",
+    "title": "AMR-2026-169 version 1: s-Club Cluster Edge Deletion is W[1]-hard for the feedback vertex set number",
+    "summary": "New report. In s-Club Cluster Edge Deletion one asks whether at most k edges of a graph can be deleted so that every component has diameter at most s. Gaikwad (arXiv:2510.07065) listed the feedback vertex set number as an open parameter. With s and k part of the input the problem is W[1]-hard for this parameter, even on connected graphs with a feedback vertex set given. The questions of the same paper on the feedback edge set number and on modular width are not decided. The reduction is by OpenAI Codex; Anthropic Claude checked it, rewrote the proof and tested the reduction on small instances. Another run of Codex reviewed a first draft and found the theorem correct and one intermediate sentence false; the repairs were not reviewed again. The search for earlier work was limited. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-168-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/approval-ranking-turns/",
+    "title": "AMR-2026-168 version 1: approval rankings by turns: Pareto optimality at every size, PJR at multiples of the number of voters",
+    "summary": "New report. An approval ranking orders the candidates, so that it gives a committee of each size. Becker and Frank (arXiv:2612.35194) asked whether there is always a ranking in which the committees of all sizes satisfy proportional justified representation (PJR) and weak Pareto optimality. This question stays open; the report gives a partial result. If voters take turns, all committees can be made fractionally Pareto optimal. If the n voters take turns cyclically, PJR holds at every size that is a multiple of n or differs from one by 1. With at most three different ballots, a suitable order of turns gives PJR at every size. OpenAI Codex reviewed a draft and found the lemmas and theorems correct. The sizes next to the multiples of n were noted and proved in that review and added afterwards; this and the other later changes were not reviewed again. The citation lists of OpenAlex and Semantic Scholar could not be checked. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-167-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/hitting-set-bounded-piercing-ptas/",
+    "title": "AMR-2026-167 version 1: approximation of Hitting Set for regions with bounded piercing",
+    "summary": "New report. For points and regions in the plane in which every region is pierced by at most r others, Banik, Raman and Ray (arXiv:2609.30829) gave approximation schemes by local search for unweighted Set Cover and Discrete Independent Set, and asked for comparable guarantees for Hitting Set. For every fixed r local search is a polynomial-time approximation scheme for unweighted Hitting Set too. All three schemes also work under a weaker hypothesis, a subquadratic number of piercing pairs in every subfamily; how far the hypothesis can be relaxed is not settled. The radius of the search is far from practical. The argument is by OpenAI Codex; Anthropic Claude checked its main lemmas and rewrote it. Another run of Codex reviewed a first draft, found the conclusions correct, a symmetry taken from the source wrong, and four gaps; a further review found the repairs correct and one new remark wrong, whose correction was not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-166-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/biseparable-bases-spans-distinguishable/",
+    "title": "AMR-2026-166 version 1: local discrimination in the spans of unextendible biseparable bases",
+    "summary": "New report. Bera, Bhunia, Biswas, Chattopadhyay and Sarkar (arXiv:2508.17154) call it natural to expect that no orthonormal basis of the span of any of their unextendible biseparable bases can be perfectly discriminated by local operations and classical communication, and that the complementary subspaces have the same property. For their three-qubit example with six states neither is so: the span and its complement each have an orthogonal basis that is identified by one product measurement with one-way communication. For the complement this also follows from a known theorem on two states. For the 27 three-qutrit examples of the paper the expectation on the spans is right when the three parties are separate, by computer; the complements there are not treated. The argument started from an answer of OpenAI Codex; Anthropic Claude redid the computations and wrote the text and the Lean file, which covers only the finite statements for three qubits. Another run of Codex reviewed a draft and found both theorems correct; later changes were not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-165-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/gap-free-graphs-matching-bound/",
+    "title": "AMR-2026-165 version 1: a matching bound for gap-free graphs without computer",
+    "summary": "New report. A graph is gap-free if it has no two edges that form an induced matching. Dupont García (arXiv:2611.00961) proved, with an exhaustive computer search, that the edge ideal of a gap-free graph with matching number at most 5 has regularity at most 3, and asked for a proof without computer. The report gives one: every nonempty gap-free graph in which all vertices are exceptional, in the sense of that paper, has matching number at least 6. The reduction from algebra to graphs is that of the source, and the bound of 12 vertices used in the proof is essentially due to Eriksson. The first version of the argument is by OpenAI Codex; Anthropic Claude checked it and wrote the text. Another run of Codex reviewed a draft and found the proof correct; later changes of wording were not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-163-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/resistance-curvature-products/",
+    "title": "AMR-2026-163 version 1: resistance curvature of Cartesian products",
+    "summary": "New report. Guo, Sun and Yang (arXiv:2608.20778) asked for conditions under which Cartesian products of connected graphs are resistance nonnegative or resistance positive. If the second factor has m ≥ 2 vertices and a random spanning tree with equal expected degrees, both properties hold exactly when a linear program on the first factor has value below m. For a tree this means that m is at least the maximum degree. This is a partial answer. One review by Codex, not blind, found the theorems correct; small changes made afterwards were not reviewed. The theorems and proofs are by OpenAI Codex; Anthropic Claude checked them, corrected one proof and added a corollary. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-160-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/pareto-equilibria-reachability/",
+    "title": "AMR-2026-160 version 1: Pareto-optimal Nash equilibria in reachability games",
+    "summary": "New report. Bhaduri (arXiv:2505.07501) asked whether it is P^NP-hard to decide if a concurrent reachability game has a pure Nash equilibrium from a given state whose payoff is Pareto optimal among the payoffs of all plays. The problem is Σ₂ᵖ-complete, already for simple turn-based games in which only two players ever have a choice; so it is P^NP-hard. The same holds for turn-based games with costs. There the arXiv version of a paper by Brihaye, Bruyère, Goeminne and Thomasset lists NP-hardness and membership in Σ₂ᵖ; its journal version could not be read, so a stronger result there is not excluded. The membership proofs use cited results that were not rechecked. The reduction was first given by OpenAI Codex; Anthropic Claude checked it, adapted it to costs and wrote the text. Another run of Codex reviewed a first draft and found the results correct and two attributions wrong; the corrections were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-146-v1",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/z8-hadamard-codes-length-16/",
+    "title": "AMR-2026-146 version 1: nonlinear Z8-linear Hadamard codes of length 16",
+    "summary": "New report. Several papers on Z_{2^s}-linear Hadamard codes define them as the Gray images of all subgroups of Z_{2^s}^n, with the map of Carlet, and say that every such code is equivalent to a code of a canonical recursive family. With the definitions printed there this does not hold in that form: among the images of subgroups of Z_8^4 there are Hadamard codes of length 16 with binary rank 6 and 7, while the canonical codes of that length have rank 5. Statements about the canonical family itself are not affected, and some of the papers restrict their statements or counts to it. There are exactly three classes of pure Z_8-linear Hadamard codes of length 16. The report does not know how the authors intend their wording, and published versions were not checked. The examples are by Anthropic Claude; the classification was first stated by OpenAI Codex in its review of a draft. A second review found the changes correct; two later corrections were not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-128-v2",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/frequent-sumset-sizes-threshold/",
+    "title": "AMR-2026-128 version 2: a better threshold for the most frequent sumset sizes",
+    "summary": "New section. For large q the h most frequent sizes of the h-fold sumset, over all k-element subsets of the numbers from 1 to q, are known. Version 2 adds, for k = 4 and h = 2, …, 27, the exact least q from which this holds. These values are computer-assisted: a lemma bounds the range to be checked, and a program checks it. That they appear to be of order h^2 is only an observation from these values, not proved. The theorems of version 1, among them the bound of order h^(2k−4) for fixed k ≥ 4, are unchanged. OpenAI Codex reviewed the new section, found one sentence wrong and reproduced all 26 values with a separate program; a further review found the corrections right. The search for earlier work could not be completed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-096-v2",
+    "updated": "2026-12-26T07:21:40Z",
+    "path": "discrete/papers/grundy-packing-well-covered-trees/",
+    "title": "AMR-2026-096 version 2: packing chromatic and Grundy packing chromatic numbers of well-covered trees",
+    "summary": "Version 2 adds Lean proofs, with the standard axioms only: the values for coronas of stars, the inequality for coronas of trees, the list of the well-covered trees with equality, the inequality for coronas of connected graphs that are not complete and have radius at most 6 or at most 13 vertices, and the negative answer to the question of Gözüpek and Peterin. The case of 14 vertices, one further sufficient condition, the statement on forests and the computations are not formalized. OpenAI Codex compared the Lean statements with the text and found them adequate, without running Lean. The statements and the proofs in the text are unchanged. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-161-v1",
     "updated": "2026-12-26T06:26:34Z",
     "path": "discrete/papers/suffixient-set-sensitivity/",
@@ -11,7 +109,7 @@
     "updated": "2026-12-26T06:26:34Z",
     "path": "discrete/papers/roommate-swapping-not-strategy-proof/",
     "title": "AMR-2026-159 version 1: swapping in roommate matching is not strategy-proof under any selection rule",
-    "summary": "New report. Leng and Roy (arXiv:2508.14194) study a swapping algorithm for roommates with room values and binary symmetric roommate values, and conjectured that it is not strategy-proof under any rule for the choice of the pair to be swapped. An instance with six agents shows this: with the true report and with one false report there is exactly one allowed swap in every step, so no rule has a choice, and the false report raises the true utility of that agent from 1 to 2. The example extends to more agents. The instance with six agents is also checked in Lean. The example and the proof are by OpenAI Codex; Anthropic Claude checked them and added the extension. Another run of Codex reviewed a draft and found it correct, and a further one found the Lean statement adequate, without running Lean; later changes of wording were not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. Leng and Roy (arXiv:2508.14194) study a swapping algorithm for roommates with room values and binary symmetric roommate values, and conjectured that it is not strategy-proof under any rule for the choice of the pair to be swapped. An instance with six agents shows this: with the true report and with one false report by one agent there is exactly one allowed swap in every step, so no rule has a choice, and the false report raises the true utility of that agent from 1 to 2. The example extends to more agents. The instance with six agents is also checked in Lean. The example and the proof are by OpenAI Codex; Anthropic Claude checked them and added the extension. Another run of Codex reviewed a draft and found it correct, and a further one found the Lean statement adequate, without running Lean; later changes of the text were not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-158-v1",
@@ -39,7 +137,7 @@
     "updated": "2026-12-26T06:26:34Z",
     "path": "discrete/papers/acyclic-cuts-tournaments/",
     "title": "AMR-2026-153 version 1: finding an acyclic cut with two large sides in a tournament is NP-complete",
-    "summary": "New report. Bang-Jensen, Picasarri-Arrieta and Yeo (arXiv:2511.20246) asked how hard it is to decide whether a tournament has a partition into two sets with at least k1 and k2 vertices such that the arcs between them form an acyclic digraph. This is NP-complete if k1 and k2 are part of the input. For fixed k1 and k2, both at least 2, the question is open. The report also shows that the bipartite tournaments with acyclic dichromatic number at most 2 cannot be described by finitely many forbidden induced subdigraphs; the complexity of recognizing them, Problem 40 of that paper, is not decided. The results and proofs are by OpenAI Codex; Anthropic Claude checked and rewrote them. Another run of Codex reviewed a draft and found all proofs correct and one statement about the literature wrong; the correction was not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. Bang-Jensen, Picasarri-Arrieta and Yeo (arXiv:2511.20246) asked how hard it is to decide whether a tournament has a partition into two sets with at least k1 and k2 vertices such that the arcs between them form an acyclic digraph. This is NP-complete if k1 and k2 are part of the input. The report does not settle the case of fixed k1 and k2, both at least 2. The report also shows that the bipartite tournaments with acyclic dichromatic number at most 2 cannot be described by finitely many forbidden induced subdigraphs; the complexity of recognizing them, Problem 40 of that paper, is not decided. The results and proofs are by OpenAI Codex; Anthropic Claude checked and rewrote them. Another run of Codex reviewed a draft and found all proofs correct and one statement about the literature wrong; the correction was not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-152-v1",
@@ -81,7 +179,7 @@
     "updated": "2026-12-26T06:26:34Z",
     "path": "discrete/papers/untouchable-sets-2q-plus-1/",
     "title": "AMR-2026-132 version 1: sets without tangents of size 2q+1 in projective planes, partial results",
-    "summary": "New report with partial results. Do sets of 2q+1 points exist in PG(2,q) that no line meets in exactly one point? For q ≡ 1 (mod 4) the general question is open. The report gives a family made of halves of three conics, which has this property exactly for q = 17, 29, 41 and 49. For q ≥ 9 no such set lies on three lines except for at most one point. There is none for q = 5, and for q = 5, 9, 13 none contains a conic, as Dover conjectured (arXiv:2505.08551) for all q ≡ 1 (mod 4); for q ≥ 17 this stays open. The result on three lines and an example for q = 9 are by OpenAI Codex, the rest is by Anthropic Claude. Codex reviewed a draft and found all conclusions correct and one small gap; the repair and other changes were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report with partial results. Do sets of 2q+1 points exist in PG(2,q) that no line meets in exactly one point? For q ≡ 1 (mod 4) the general question is open. The report gives a family made of halves of three conics, which has this property exactly for q = 17, 29, 41 and 49. For q ≥ 9 no such set lies on three lines except for at most one point. There is none for q = 5 (examples for q = 9 and 13 were known), and for q = 5, 9, 13 none contains a conic, as Dover conjectured (arXiv:2505.08551) for all q ≡ 1 (mod 4); for q ≥ 17 this stays open. The result on three lines and an example for q = 9 are by OpenAI Codex, the rest is by Anthropic Claude. Codex reviewed a draft and found all conclusions correct and one small gap; the repair and other changes were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-149-v1",
@@ -102,7 +200,7 @@
     "updated": "2026-12-26T05:54:14Z",
     "path": "discrete/papers/iterated-round-robin/",
     "title": "AMR-2026-144 version 1: two agents, iterated picking sequences converge under adjacent swaps",
-    "summary": "New report. In iterated Round Robin, agents announce rankings of the items, the items are handed out by a picking sequence, and in each step one agent may change the announced ranking if this gives a better bundle. Lucet, Surugue, Benabbou, Beynier, Maudet and Novaro (arXiv:2610.23040) conjectured that with two agents, and with swaps of two neighbouring items only, the process always ends, and proved it for 4 items. The report proves the conjecture for every number of items, and more generally for every picking sequence, all starting rankings and all additive values. The theorem and the conjecture are also proved in Lean, with the standard axioms only. A good upper bound for the number of steps is open. The proofs are by Anthropic Claude. OpenAI Codex reviewed an earlier draft and found it correct, and found the Lean statements adequate, without running Lean; a shorter proof of one lemma was not reviewed again in the text, but it is proved in Lean. The citation lists of OpenAlex and Semantic Scholar could not be checked. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. In iterated Round Robin, agents announce rankings of the items, the items are handed out by a picking sequence, and in each step one agent may change the announced ranking if this gives a better bundle. Lucet, Surugue, Benabbou, Beynier, Maudet and Novaro (arXiv:2610.23040) conjectured that with two agents, and with swaps of two neighbouring items only, the process always ends, and proved it for 4 items. The report proves the conjecture for every number of items, and more generally for every picking sequence, all starting rankings and all additive values. The theorem and the conjecture are also proved in Lean, with the standard axioms only. A good upper bound for the number of steps is open. The proofs are by Anthropic Claude. OpenAI Codex reviewed an earlier draft and found it correct, and found the Lean statements adequate, without running Lean; a shorter proof of one lemma and an explicit increasing order, both added after the review, were not reviewed again in the text, but both are proved in Lean. The citation lists of OpenAlex and Semantic Scholar could not be checked. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-142-v1",
