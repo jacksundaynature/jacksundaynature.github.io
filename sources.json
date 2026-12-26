@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "fa4eae8a48e45b0d960c3f1d3fb846819482cba6",
+      "commit": "633385ea180de4db70c2f9bac76187e96755c13f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -568,7 +568,7 @@
           "dir": "common-quartets-caterpillars-and-a-tree",
           "number": "AMR-2026-068",
           "label": "N48",
-          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorems 3 and 5, on P_4(4) and P_5(4), and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorems 3 and 5 were verified by our own checker, which is not formally verified."
+          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorems 3 and 5, on P_4(4) and P_5(4), and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorems 3 and 5 were verified by our own checker, which is not formally verified, and since version 5 also by the LRAT checker of the Lean standard library, whose soundness is proved in Lean; it was run as a compiled program."
         },
         {
           "dir": "push-pull-synchronous-average",

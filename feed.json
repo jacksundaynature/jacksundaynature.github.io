@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-068-v5",
+    "updated": "2026-12-26T00:15:49Z",
+    "path": "discrete/papers/common-quartets-caterpillars-and-a-tree/",
+    "title": "AMR-2026-068 version 5: common quartets of caterpillars and one binary tree",
+    "summary": "New version, in which the computations behind two values are verified a second time, with a checker whose soundness is proved in Lean. Let P_k(m) be the least n such that any k − 1 caterpillars, binary trees whose inner vertices form a path, and any unrooted binary tree on the same n labelled leaves have a common induced subtree with m leaves. The bounds P_4(4) ≤ 19 and P_5(4) ≤ 39 rest on 52 and 90 formulas which a SAT solver found unsatisfiable. Up to version 4 its proofs were verified only with a checker of our own, which is not formally verified. Now the LRAT checker of the standard library of Lean 4 has accepted all 142 proofs. The two bounds are still computer-assisted and are not theorems of Lean: the reductions by hand, the programs that write the formulas and our reader of the formulas are not formally verified, and the checker was run as a compiled program. A review, not blind, checked all 142 proofs again with the program that we had compiled, and judged a gap closed that an earlier review had recorded for P_5(4) ≤ 39. It also found a false message in our program: the program says that the formula it has read is the file, but it does not compare the first line. The program is unchanged, and the report says that the message is wrong; the reviewer checked the first lines of all 142 files separately and found them correct. The English text was not reviewed. The statements, the other proofs, the older programs and data and the Lean file on the bounds for all k are unchanged. Novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex in the form of working notes, programs and records, without the Lean file on the bounds for all k; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-077-v1",
     "updated": "2026-12-25T13:46:40Z",
     "path": "discrete/papers/explicit-range-fault-tolerant-codes/",
