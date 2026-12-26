@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7f3dae4abf97eaf84afb4abb14ac5e47e298a23a",
+      "commit": "7ee94ef89adfe03515a05fc29b8f7294092d1451",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -706,7 +706,7 @@
           "dir": "potts-product-image-convexity",
           "number": "AMR-2026-098",
           "label": "N71",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Proposition 3.1, that the set is not convex for q ≥ 4 if 0 < β < 1, and if β = 0 and d ≤ q − 2, and so the negative answer to Question 4 of Liu, Mani and Pernice read as a statement for all its parameters. The other parts of Theorem 1, Theorem 2 and the computations are not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the classification of convexity in Theorem 1, for all q, d ≥ 2 and 0 ≤ β ≤ 1; Propositions 3.1 and 4.1; the description of the set by inequalities for three colours (Proposition 2.3); and the negative answer to Question 4 of Liu, Mani and Pernice read as a statement for all its parameters. Not formalized: the equality of the set with the set for all measures, the statement that it is one point for β = 1, Theorem 2 and the computations."
         },
         {
           "dir": "tree-independence-plus-one",
@@ -730,6 +730,54 @@
           "dir": "degeneracy-symmetric-difference-not-awesome",
           "number": "AMR-2026-101",
           "label": "N75",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "right-angle-free-plane-sets",
+          "number": "AMR-2026-095",
+          "label": "N76",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "temporal-voting-core",
+          "number": "AMR-2026-099",
+          "label": "N77",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, that every stable outcome provides Core for non-empty groups of voters and that such outcomes exist. Propositions 3 to 6, the algorithm and the case of weights are not formalized."
+        },
+        {
+          "dir": "outer-mutual-visibility-vertex-removal",
+          "number": "AMR-2026-103",
+          "label": "N78",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "cyclic-sieving-packed-tree-labelings",
+          "number": "AMR-2026-104",
+          "label": "N79",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "universal-fields-two-row-classes",
+          "number": "AMR-2026-107",
+          "label": "N80",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "skating-system-manipulation",
+          "number": "AMR-2026-111",
+          "label": "N81",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "collaborating-walks-odd-time",
+          "number": "AMR-2026-112",
+          "label": "N82",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "chromatic-number-not-weakly-awesome",
+          "number": "AMR-2026-114",
+          "label": "N83",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
