@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "61dd5f65721f0a34f1dc3217ae04dca1ce7de656",
+      "commit": "0199fbc7a7eb96481a3c8602be5cd4baf473ee32",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -448,7 +448,7 @@
           "dir": "common-subtrees-of-several-trees",
           "number": "AMR-2026-052",
           "label": "N28",
-          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and the bound of Theorem 3, the last two without their last sentences, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text. The four cases of the upper bound in Section 7, for which the file has another proof, are not formalized. The results quoted from AMR-2026-053 are proved in the Lean files of that report. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
+          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and Theorem 3, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text; the last sentences of Theorems 2 and 3, in Lean since version 6, are inequalities with explicit constants. The four cases of the upper bound in Section 7, for which the file has another proof, are not formalized. The results quoted from AMR-2026-053 are proved in the Lean files of that report. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
         },
         {
           "dir": "two-length-bar-packings",
