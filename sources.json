@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "736a1b2752e2626439d0998f78d04ef049d3f2d1",
+      "commit": "7012446b7e7f089e76b03446626b4c28f422c4de",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -628,6 +628,12 @@
           "dir": "subtraction-games-kink-overlaps",
           "number": "AMR-2026-078",
           "label": "N58",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "extremal-word-waiting-times",
+          "number": "AMR-2026-082",
+          "label": "N59",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-082-v1",
+    "updated": "2026-12-26T00:50:14Z",
+    "path": "discrete/papers/extremal-word-waiting-times/",
+    "title": "AMR-2026-082 version 1: extremal waiting times for words: pairs, sets, and words with a given number of ones",
+    "summary": "New report. Letters are drawn independently until one word of a given set appears as a block. For uniform letters from an alphabet of size q the expected time for two different words of length k is at most (q + q² + … + q^k)/2, half of the maximum for one word, and all pairs with equality are listed. For sets of s words the order of magnitude of the maximum is found for fixed q. For a coin with any bias the slowest words with r ones and N zeros are determined if (r−1)⌈N/(r+1)⌉ ≤ N; they do not depend on the bias. Otherwise the question is open. The theorem for two ones and one lower bound are by OpenAI Codex, the other results by Anthropic Claude. One case of the theorem on pairs uses a small enumeration; nothing is in Lean. Two reviews by Codex, not blind, found the theorems proved; small changes made afterwards were not reviewed. A paper of Blom and Thorburn (1982) could be read only in the abstract, and novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-078-v1",
     "updated": "2026-12-26T00:39:30Z",
     "path": "discrete/papers/subtraction-games-kink-overlaps/",
