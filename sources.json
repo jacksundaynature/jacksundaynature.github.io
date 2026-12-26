@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "678cf2d2e20150e4c5f8a729790c4f9931fed9c6",
+      "commit": "574109aef251b251b9c033f1e53f0e9d12ea2326",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1569,7 +1569,7 @@
           "dir": "envy-cycle-best-responses-ef1",
           "number": "AMR-2026-188",
           "label": "N143",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the theorems for the variants Standard, Priority and Preferred-Item, for every number of agents from four on. Not formalized: the numbers of final allocations, the example reports whose outcome depends on the order of the cycles, and the controls.",
           "topic": "choice",
           "kind": "partial"
         },
@@ -1599,6 +1599,93 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "words",
           "kind": "partial"
+        },
+        {
+          "dir": "two-one-visibility-cops-14-vertices",
+          "number": "AMR-2026-179",
+          "label": "N147",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
+        },
+        {
+          "dir": "zero-sum-modulo-p-not-p2",
+          "number": "AMR-2026-190",
+          "label": "N148",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial"
+        },
+        {
+          "dir": "bounded-density-vertex-deletion-feedback-edge",
+          "number": "AMR-2026-191",
+          "label": "N149",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
+        },
+        {
+          "dir": "binary-chores-lotteries",
+          "number": "AMR-2026-195",
+          "label": "N150",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial"
+        },
+        {
+          "dir": "cubic-locating-dominating-exact-range",
+          "number": "AMR-2026-198",
+          "label": "N151",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-072",
+            "AMR-2026-079"
+          ]
+        },
+        {
+          "dir": "nash-welfare-friends-constant-factor",
+          "number": "AMR-2026-199",
+          "label": "N152",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial"
+        },
+        {
+          "dir": "linkstones-cactus-graphs",
+          "number": "AMR-2026-200",
+          "label": "N153",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
+        },
+        {
+          "dir": "nt-st-orientations-small-diameter",
+          "number": "AMR-2026-201",
+          "label": "N154",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
+        },
+        {
+          "dir": "s-club-cluster-edge-deletion-cactus",
+          "number": "AMR-2026-203",
+          "label": "N155",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-169"
+          ]
+        },
+        {
+          "dir": "cyclic-pivot-gray-codes-no-k4-minor",
+          "number": "AMR-2026-204",
+          "label": "N156",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "theorem"
         }
       ]
     },
