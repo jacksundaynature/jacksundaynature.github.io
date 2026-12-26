@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "138e0a34963a796fcc1d2edf9b99a5eebd390661",
+      "commit": "d50551c5dbf941d932a6c41a11fe073de9d2f33f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -748,7 +748,7 @@
           "dir": "outer-mutual-visibility-vertex-removal",
           "number": "AMR-2026-103",
           "label": "N78",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, that no function of the number is a bound after the removal of a vertex, and the negative answer to Problem 6.1 of the source. Not formalized: the ratio in terms of the number of vertices, that the graph after the removal is a tree, Theorems 2 and 3, Lemma 4, Proposition 5 and the computations."
         },
         {
           "dir": "cyclic-sieving-packed-tree-labelings",
@@ -785,6 +785,12 @@
           "number": "AMR-2026-113",
           "label": "N84",
           "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "kravitz-sets-window-126",
+          "number": "AMR-2026-106",
+          "label": "N85",
+          "formal": "Partly, with compiled code. In Lean 4 with Mathlib: both values of Theorem 1, and parts 1 and 2 of Corollary 2. These theorems use native_decide, so they depend on the compilers of Lean and C and not only on the kernel and the standard axioms. The soundness of the search program is proved with the standard axioms only. Not formalized: part 3 of Corollary 2, and the other values of the table as separate theorems."
         }
       ]
     },

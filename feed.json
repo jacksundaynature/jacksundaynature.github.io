@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-106-v1",
+    "updated": "2026-12-26T04:03:28Z",
+    "path": "discrete/papers/kravitz-sets-window-126/",
+    "title": "AMR-2026-106 version 1: the window conjecture for Kravitz sets",
+    "summary": "New report. A set of integers from 0 to 461 without x, y, z (equal ones allowed) with x + y − 2z = 42 has at most 126 elements, as conjectured by Lev, Matolcsi, Pach and Varga (arXiv:2510.16522); in the integers from 0 to 307 the maximum is 84. It follows that for every prime p ≥ 11 a subset A of the field with p elements, for which A + A − 2A is not the whole field, has at most 3p/11 elements; for p = 11 this is sharp, and for large p a bound of Ju is better. The two maxima are computer-assisted: an exhaustive search with two C++ programs and with a third program that is proved correct in Lean. The Lean theorems use the results of compiled code (native_decide), so they depend on compilers and not only on the kernel. The journal version of the source could not be read; it may contain more. Two reviews by OpenAI Codex, not blind, found the results and the Lean statements correct; it repeated the C++ computation but did not run Lean, and small later changes were not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-103-v2",
+    "updated": "2026-12-26T04:03:28Z",
+    "path": "discrete/papers/outer-mutual-visibility-vertex-removal/",
+    "title": "AMR-2026-103 version 2: removing a vertex can raise the outer mutual-visibility number from 5 to any larger integer",
+    "summary": "New version, with the same theorems and proofs; the title said \"any value\" before. The main theorem and the negative answer to the question of Dokyeesun and Bujtás are now also proved in Lean, with the standard axioms only. The other results are not in Lean. A review by OpenAI Codex found the Lean statements adequate, without running Lean; the new section of the text was not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-113-v1",
     "updated": "2026-12-26T03:48:56Z",
     "path": "discrete/papers/temporal-droop-pav/",
@@ -25,7 +39,7 @@
     "updated": "2026-12-26T03:33:46Z",
     "path": "discrete/papers/chromatic-number-not-weakly-awesome/",
     "title": "AMR-2026-114 version 1: the chromatic number has no weakly awesome hyperparameterisation",
-    "summary": "New report. Bešter Štorgel, Dallard, Lozin, Milanič and Zamaraev (arXiv:2511.05285) asked whether the chromatic number has a weakly awesome hyperparameterisation. It has none, among the basic hyperparameterisations for which the notion is defined. In the graphs that arise from one vertex by repeated substitution into the cycle of length five, every induced subgraph H has chromatic number at most ω(H)², while every vertex set at least as large as the chromatic number has a large independence number. That no hyperparameterisation is awesome, and that the canonical one is not weakly awesome, was known. Theorem and proof are by Anthropic Claude. OpenAI Codex reviewed a draft and found the theorem proved; additions to two remarks and clarifications were made afterwards and not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. Bešter Štorgel, Dallard, Lozin, Milanič and Zamaraev (arXiv:2511.05285) asked whether the chromatic number has a weakly awesome hyperparameterisation. It has none, among the basic hyperparameterisations for which the notion is defined. In the graphs that arise from one vertex by repeated substitution into the cycle of length five, every induced subgraph H has chromatic number at most ω(H)², while in the graphs themselves the independence number of every vertex set at least as large as the chromatic number grows without bound with the number of substitutions. That no hyperparameterisation is awesome, and that the canonical one is not weakly awesome, was known. Theorem and proof are by Anthropic Claude. OpenAI Codex reviewed a draft and found the theorem proved; additions to two remarks and clarifications were made afterwards and not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-112-v1",
@@ -46,7 +60,7 @@
     "updated": "2026-12-26T03:33:46Z",
     "path": "discrete/papers/universal-fields-two-row-classes/",
     "title": "AMR-2026-107 version 1: universal external fields for multispin systems and the rows of the interaction matrix",
-    "summary": "New report, on Questions 1 and 2 of Liu, Mani and Pernice (arXiv:2411.06541) about substitutes for the reduction of Weitz with more than two spins. For a positive interaction matrix whose rows belong to at most two classes up to scalar factors, fixed universal fields exist. For three classes or more, among them the Potts model with q ≥ 3 and β ≠ 1, there are not even random ones, if the potential in Question 1 is strictly monotone and the distance in Question 2 is continuous and separates points. Read literally, Question 2 has the answer yes, for a trivial reason: the zero pseudometric satisfies the inequality; the discrete metric also works. One lemma and the example with the discrete metric are by OpenAI Codex, the rest is by Anthropic Claude. One review by Codex, not blind, found both theorems and all proofs correct; the repairs made afterwards were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report, on Questions 1 and 2 of Liu, Mani and Pernice (arXiv:2411.06541) about substitutes for the reduction of Weitz with more than two spins. For a positive interaction matrix whose rows belong to at most two classes up to scalar factors, fixed universal fields exist. For three classes or more, among them the Potts model with q ≥ 3, β > 0 and β ≠ 1, and also for proper colourings (β = 0, q ≥ 3), there are not even random ones for d ≥ 2 neighbours, if the potential in Question 1 is strictly monotone and the distance in Question 2 is continuous and separates points. Read literally, Question 2 has the answer yes, for a trivial reason: the zero pseudometric satisfies the inequality; the discrete metric also works. One lemma and the example with the discrete metric are by OpenAI Codex, the rest is by Anthropic Claude. One review by Codex, not blind, found both theorems and all proofs correct; the repairs made afterwards were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-104-v1",
@@ -60,14 +74,14 @@
     "updated": "2026-12-26T03:33:46Z",
     "path": "discrete/papers/outer-mutual-visibility-vertex-removal/",
     "title": "AMR-2026-103 version 1: removing a vertex can raise the outer mutual-visibility number from 5 to any value",
-    "summary": "New report. Dokyeesun and Bujtás (arXiv:2505.19340) asked whether the outer mutual-visibility number of a graph after the removal of a vertex is bounded by a linear function of the number before. It is not, and no other function is a bound: for every k ≥ 6 there is a graph in which the number rises from 5 to k. If the removed vertex has degree d, the new number is at most 2^(d−1) times the old number plus 1. The first negative answer is by OpenAI Codex, the stronger one by Anthropic Claude. A review by Codex, not fully blind, found all results correct; two sentences were corrected afterwards and not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. Dokyeesun and Bujtás (arXiv:2505.19340) asked whether the outer mutual-visibility number of a graph after the removal of a vertex is bounded by a linear function of the number before. It is not, and no other function is a bound: for every k ≥ 6 there is a graph in which the number rises from 5 to k. If the removed vertex has degree d, the new number is at most 2^(d−1)·(m + 1), where m is the old number. The first negative answer is by OpenAI Codex, the stronger one by Anthropic Claude. A review by Codex, not fully blind, found all results correct; two sentences were corrected afterwards and not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-099-v1",
     "updated": "2026-12-26T03:33:46Z",
     "path": "discrete/papers/temporal-voting-core/",
     "title": "AMR-2026-099 version 1: Core stability in temporal voting is always satisfiable",
-    "summary": "New report. In temporal voting one candidate is chosen in each round. Phillips, Elkind, Teh and Wąs (arXiv:2505.22513) left open whether outcomes with the properties Core and wCore always exist. They do, if Core is understood for non-empty groups of voters. The outcomes are those of Proposition 5.4 of Teh (arXiv:2609.35826), who proved that they exist and have another representation property. An outcome that only maximises the PAV score can violate wCore. No algorithm is given that is polynomial also in the number of rounds. The existence theorem is also proved in Lean; the other results are not. Two reviews by OpenAI Codex, not blind, found a working note and a draft correct, and a third one the Lean statements adequate, without running Lean and before one theorem was added; the final text was not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. In temporal voting one candidate is chosen in each round. Phillips, Elkind, Teh and Wąs (arXiv:2505.22513) left open whether outcomes with the properties Core and wCore always exist. They do, if Core is understood for non-empty groups of voters. The outcomes are those of Proposition 5.4 of Teh (arXiv:2609.35826), who proved that they exist and have another representation property. An outcome that only maximises the PAV score can violate wCore. No algorithm is given that is polynomial also in the number of rounds. Theorem 1 and Corollary 2 (the condition for Core and the existence of such outcomes) are also proved in Lean; the other results are not. Two reviews by OpenAI Codex, not blind, found a working note and a draft correct, and a third one the Lean statements adequate, without running Lean and before one theorem was added; the final text was not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-098-v2",
