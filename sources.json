@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "174d0bc9947468d1869ecfb7118c12fa29f105a9",
+      "commit": "64fd1db0b698e7750a6061ed0e77b5508cc44872",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -934,6 +934,78 @@
           "dir": "unit-disk-obstacles-binary-trees",
           "number": "AMR-2026-149",
           "label": "N109",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "untouchable-sets-2q-plus-1",
+          "number": "AMR-2026-132",
+          "label": "N110",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "two-token-sliding-grids-tori",
+          "number": "AMR-2026-147",
+          "label": "N111",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "mostar-equality-cores-exponential",
+          "number": "AMR-2026-148",
+          "label": "N112",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "no-exact-pq-hyperplane-splitting",
+          "number": "AMR-2026-150",
+          "label": "N113",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 for finite sets, Theorem 2 for finite sets and for measures, and the main theorem for α = 1/2, for finite sets in general position and for measures. Not formalized: Theorems 3 and 4, the main theorem for α below 1/2, the explicit construction in the plane, the remarks and the computations."
+        },
+        {
+          "dir": "shortened-universal-cycles",
+          "number": "AMR-2026-151",
+          "label": "N114",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the theorem, for all n ≥ 3 and d ≥ 2 and the whole range of lengths. Not formalized: the program and its computations."
+        },
+        {
+          "dir": "seeing-the-robber-hamming-graphs",
+          "number": "AMR-2026-152",
+          "label": "N115",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, the exact value for d = 3, both bounds, for every n ≥ 1. Not formalized: Theorems 2 and 3 on general d, and the computations."
+        },
+        {
+          "dir": "acyclic-cuts-tournaments",
+          "number": "AMR-2026-153",
+          "label": "N116",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "temporal-path-cover-stars",
+          "number": "AMR-2026-155",
+          "label": "N117",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "zarankiewicz-below-design-threshold",
+          "number": "AMR-2026-157",
+          "label": "N118",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "doubly-prime-stable-marriage",
+          "number": "AMR-2026-158",
+          "label": "N119",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "roommate-swapping-not-strategy-proof",
+          "number": "AMR-2026-159",
+          "label": "N120",
+          "formal": "Partly. In Lean 4 (core only, no Mathlib; axiom propext only): the instance with six agents, under every selection rule, also one that depends on the reports and on the history. Not formalized: the extension to more agents, and the program."
+        },
+        {
+          "dir": "suffixient-set-sensitivity",
+          "number": "AMR-2026-161",
+          "label": "N121",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

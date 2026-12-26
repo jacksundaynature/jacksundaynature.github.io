@@ -1,5 +1,89 @@
 [
   {
+    "id": "AMR-2026-161-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/suffixient-set-sensitivity/",
+    "title": "AMR-2026-161 version 1: the additive sensitivity of the smallest suffixient set",
+    "summary": "New report. Suffixient sets are sets of positions in a word that are used in text indexing. One insertion, deletion, substitution or rotation in a word of length n changes the size of a smallest suffixient set by at most 20⌈√(n+2)⌉ + 2, for every alphabet. Fujimaru, Navarro, Romana and Urbina (arXiv:2506.05638) had proved a lower bound of order √n and conjectured that this is the true order; so it is, for alphabets with at least two letters. The report also gives their lower bound for every large n on a binary alphabet. The upper bound is by OpenAI Codex; Anthropic Claude checked it and shortened a proof. Another run of Codex reviewed a draft and found it correct; changes made afterwards were not reviewed again, and the search for earlier work is incomplete. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-159-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/roommate-swapping-not-strategy-proof/",
+    "title": "AMR-2026-159 version 1: swapping in roommate matching is not strategy-proof under any selection rule",
+    "summary": "New report. Leng and Roy (arXiv:2508.14194) study a swapping algorithm for roommates with room values and binary symmetric roommate values, and conjectured that it is not strategy-proof under any rule for the choice of the pair to be swapped. An instance with six agents shows this: with the true report and with one false report there is exactly one allowed swap in every step, so no rule has a choice, and the false report raises the true utility of that agent from 1 to 2. The example extends to more agents. The instance with six agents is also checked in Lean. The example and the proof are by OpenAI Codex; Anthropic Claude checked them and added the extension. Another run of Codex reviewed a draft and found it correct, and a further one found the Lean statement adequate, without running Lean; later changes of wording were not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-158-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/doubly-prime-stable-marriage/",
+    "title": "AMR-2026-158 version 1: doubly prime stable-marriage instances",
+    "summary": "New report. Ishida (arXiv:2610.05617) calls a stable-marriage instance doubly prime if it decomposes neither as an input nor as a run of deferred acceptance. The least number of reachable states of such an instance of size n is 3·2^(n−1) − 1. Every instance that attains it makes exactly 2n − 1 proposals, but the converse fails for every n ≥ 3. Every integer from 2n − 1 to n^2 − n + 1 is the number of proposals of some doubly prime instance. This answers Problems A and C of that paper. The two main proofs are by OpenAI Codex; Anthropic Claude checked them and added the statement on the converse. Another run of Codex reviewed a draft and found the results correct and a gap in one citation; the proof added for it was not reviewed. Papers that cite the source could not be checked. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-157-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/zarankiewicz-below-design-threshold/",
+    "title": "AMR-2026-157 version 1: Zarankiewicz numbers just below the design threshold",
+    "summary": "New report. The Zarankiewicz number z(m,n;s,t) is the largest number of ones in an m × n matrix of zeros and ones without an s × t submatrix of ones. Sadhu (arXiv:2608.07607) conjectured that for odd s, just below the design threshold, it misses the upper bound of Roman by exactly one if a suitable design exists. This is false: for every m ≡ 2, 4 (mod 6), m ≥ 8, and n = C(m,3)/4 − 8 one has z(m,n;3,2) ≤ 4n + 3, where the conjecture gives 4n + 4. The report also answers a question of the same paper on s = 4, t = 3 for m ≡ 1 (mod 3). Some small cases, and a part of the statement on s = 4, follow from earlier bounds. The counterexamples and proofs are by OpenAI Codex; Anthropic Claude checked them and compared them with earlier bounds. Another run of Codex reviewed a draft and found the five theorems correct, and a further one found the mathematical changes correct. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-155-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/temporal-path-cover-stars/",
+    "title": "AMR-2026-155 version 1: temporally disjoint path covers of oriented stars",
+    "summary": "New report. Par (arXiv:2609.13877) left open the complexity of Temporally Disjoint Path Cover on oriented stars if the arcs on both sides may have several time labels. The answer depends on the definition. With the half-open intervals of that paper the problem is a maximum flow problem and solvable in polynomial time. With the closed intervals of the published version of the paper that introduced the problem (Chakraborty, Dailly, Foucaud and Klasing) it is NP-complete, even with at most two labels on every arc, and also if every arc on one side has a single label. One label on one side and at most two on the other stays open for closed intervals. The proofs are by Anthropic Claude. OpenAI Codex reviewed two drafts and found the theorems correct, after the repair of a gap in the assumptions of one proposition; the record of the literature search was changed afterwards. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-153-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/acyclic-cuts-tournaments/",
+    "title": "AMR-2026-153 version 1: finding an acyclic cut with two large sides in a tournament is NP-complete",
+    "summary": "New report. Bang-Jensen, Picasarri-Arrieta and Yeo (arXiv:2511.20246) asked how hard it is to decide whether a tournament has a partition into two sets with at least k1 and k2 vertices such that the arcs between them form an acyclic digraph. This is NP-complete if k1 and k2 are part of the input. For fixed k1 and k2, both at least 2, the question is open. The report also shows that the bipartite tournaments with acyclic dichromatic number at most 2 cannot be described by finitely many forbidden induced subdigraphs; the complexity of recognizing them, Problem 40 of that paper, is not decided. The results and proofs are by OpenAI Codex; Anthropic Claude checked and rewrote them. Another run of Codex reviewed a draft and found all proofs correct and one statement about the literature wrong; the correction was not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-152-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/seeing-the-robber-hamming-graphs/",
+    "title": "AMR-2026-152 version 1: seeing the robber on Hamming graphs",
+    "summary": "New report. In a game of Cops and Robbers the cops see the robber only within a given distance, and one asks how many cops are needed to be sure of seeing the robber. On the product H(d,n) of d complete graphs with n vertices, with visibility d−1, Jones and Kinnersley (arXiv:2509.05196) conjectured that the number is (1+o(1))n/(d+1). This is false for every d ≥ 3: at least n/(2+H) cops are needed, where H is the harmonic number of d−1, and for d = 3 the exact value is ⌈(n+1)/3⌉. The limit of the number divided by n exists for every d; its value for d ≥ 4 is not determined. The exact value for d = 3 is also proved in Lean, with the standard axioms only. The proofs of the three theorems are by OpenAI Codex, two of them from its review of a draft; Anthropic Claude checked them and wrote the programs and the Lean file. A further review by Codex found the theorems correct, and another one the Lean statements adequate, without running Lean; later changes of the text were not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-151-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/shortened-universal-cycles/",
+    "title": "AMR-2026-151 version 1: shortened universal cycles for multidimensional permutations",
+    "summary": "New report. Kitaev and Qiu (arXiv:2603.01005) shortened universal words for d-dimensional permutations of length n by means of equal entries and asked whether universal cycles exist for all these lengths. They do, for all n ≥ 3 and d ≥ 2. For d = 2 this is a theorem of Kirsch, Lidický, Sibley and Sprangel (arXiv:2204.02910). For n ≥ 4 the step to all d is a short application of their proof, row by row; for n = 3 and d ≥ 3 the report has a separate construction. The theorem is also proved in Lean, with the standard axioms only. The construction is by OpenAI Codex; Anthropic Claude checked and rewrote it and wrote the Lean proof. Another run of Codex reviewed a draft and found it correct, and a further one found the Lean statement adequate, without running Lean; the account of earlier work was changed afterwards and not reviewed again, and the search for earlier work is incomplete. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-150-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/no-exact-pq-hyperplane-splitting/",
+    "title": "AMR-2026-150 version 1: no exact (p,q)-theorem for splitting point sets with hyperplanes",
+    "summary": "New report. Portal and Rubin (arXiv:2609.02180) proved a (p,q)-theorem for splitting finite point sets with hyperplanes: an α-splitting condition on the sets gives a bounded number of hyperplanes that β-split all of them, for some β < α. They asked whether β = α is possible. It is not, for any α in (0, 1/2], any dimension d ≥ 2 and any p ≥ q ≥ d+1. The examples can be pairwise disjoint and in general position, and there are examples made of measures with smooth densities. In dimension 1 the answer is yes. The case α = 1/2 is also proved in Lean, for finite sets and for measures, with the standard axioms only. The first example, in the plane, and the version for general position and measures at α = 1/2 are by OpenAI Codex; the other theorems are by Anthropic Claude. Codex reviewed drafts and found the main results correct; corrections of two side statements were not reviewed again. Papers that cite the source could not be checked. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-148-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/mostar-equality-cores-exponential/",
+    "title": "AMR-2026-148 version 1: Mostar equality cores of maximum degree three have exponential size",
+    "summary": "New report. Kat (arXiv:2610.00829) constructed for every cyclomatic number c a rooted cactus of maximum degree three and order O(4^c) such that, after a long path is attached at the root, the Mostar index of the line graph equals that of the graph, and asked whether a polynomial order is possible. It is not: every such cactus with root degree two has at least 2^(7c/32−3/2) edges, and more than 4^(c−3)/c^4 for c ≥ 32. Nothing is said about graphs that are not cacti. The proof rests on a formula of the source that was not proved again. The first negative answer and the stronger bound are by OpenAI Codex; the count in the theorem and the text are by Anthropic Claude. Codex reviewed a draft and found the theorem correct, and a further review confirmed the stronger bound and the changed text. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-147-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/two-token-sliding-grids-tori/",
+    "title": "AMR-2026-147 version 1: grids, long cylinders and long tori are not two-token sliding graphs",
+    "summary": "New report. The vertices of the two-token sliding graph of a graph G are the independent pairs of vertices of G, and its edges are the moves of one token along an edge of G. Hoang (arXiv:2606.03765) listed products of paths and cycles for which it was open whether they are such graphs. The product of X and Y is not, if each of X and Y is a path with at least three vertices or a cycle with at least five. Products with a cycle of length 3 or 4 were treated in public by others; the authors of the report did not verify those arguments. The cases of three tokens stay open. The proof is by OpenAI Codex; Anthropic Claude checked and rewrote it. Another run of Codex reviewed a draft and found it correct; two wording repairs and an added section were not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-132-v1",
+    "updated": "2026-12-26T06:26:34Z",
+    "path": "discrete/papers/untouchable-sets-2q-plus-1/",
+    "title": "AMR-2026-132 version 1: sets without tangents of size 2q+1 in projective planes, partial results",
+    "summary": "New report with partial results. Do sets of 2q+1 points exist in PG(2,q) that no line meets in exactly one point? For q ≡ 1 (mod 4) the general question is open. The report gives a family made of halves of three conics, which has this property exactly for q = 17, 29, 41 and 49. For q ≥ 9 no such set lies on three lines except for at most one point. There is none for q = 5, and for q = 5, 9, 13 none contains a conic, as Dover conjectured (arXiv:2505.08551) for all q ≡ 1 (mod 4); for q ≥ 17 this stays open. The result on three lines and an example for q = 9 are by OpenAI Codex, the rest is by Anthropic Claude. Codex reviewed a draft and found all conclusions correct and one small gap; the repair and other changes were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-149-v1",
     "updated": "2026-12-26T05:54:14Z",
     "path": "discrete/papers/unit-disk-obstacles-binary-trees/",
@@ -11,7 +95,7 @@
     "updated": "2026-12-26T05:54:14Z",
     "path": "discrete/papers/rational-conics-and-polygon-degree/",
     "title": "AMR-2026-145 version 1: arithmetic visibility in polygons, a degree bound in the number of reflex vertices",
-    "summary": "New report. In a model of Barrett (arXiv:2610.19506) sight in a polygon may bend along an arc of an algebraic curve of bounded degree. In a rational simple polygon with r reflex vertices every rational interior point sees every point over a given real number field along a curve of degree at most 4r + 2 with coefficients in that field. This answers one of the questions of Problem 10.2 of that paper; the others are not addressed. The report also shows, by a direct application of an argument of the source, that the guard of its Proposition 5.2 does not see every quadratic target along rational conics. The main arguments are by OpenAI Codex; Anthropic Claude checked them and wrote the text. A review by Codex found both theorems correct and a gap in a lemma; a second one found the repairs correct; one later correction was not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. In a model of Barrett (arXiv:2610.19506) sight in a polygon may bend along an arc of an algebraic curve of bounded degree. In a rational simple polygon with r reflex vertices every rational interior point sees every point of the polygon with coordinates in a given real number field, along a curve of degree at most 4r + 2 with coefficients in that field. This answers one of the questions of Problem 10.2 of that paper; the others are not addressed. The report also shows, by a direct application of an argument of the source, that the guard of its Proposition 5.2 does not see every quadratic target in the upper arm of its L-shaped gallery along rational conics. The main arguments are by OpenAI Codex; Anthropic Claude checked them and wrote the text. A review by Codex found both theorems correct and a gap in a lemma; a second one found the repairs correct; one later correction was not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-144-v1",
