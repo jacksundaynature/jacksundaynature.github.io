@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "b027a53be75a34741d82f0ccc3e9bd59ab177f70",
+      "commit": "c596376e9dcf6f9453e0e33d2b6f75e1b2c8b960",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -580,7 +580,7 @@
           "dir": "triangular-lattice-bar-packings",
           "number": "AMR-2026-070",
           "label": "N50",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1(a), the bounds 3k/(2k² + 1) ≤ t(k) ≤ 2k/(k² + 1) for every k ≥ 2 and t(2) = 2/3; t(3) ≥ 1/2 (Corollary 4); Proposition 9; and the upper bounds of Theorem 1(c) for k = 3, 4, 5, 6. The two lower bounds are proved there for every maximal packing, periodic or not. Theorem 1(b) and (d), the certificates and all lower bounds in the table of Theorem 1(c), so also the better bounds for k = 3, 4, 5, Corollary 7, Section 8 and Proposition 15 are not formalized."
         },
         {
           "dir": "signed-cyclic-words-trace-proof",
