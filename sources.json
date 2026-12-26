@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "c596376e9dcf6f9453e0e33d2b6f75e1b2c8b960",
+      "commit": "4dfd2502bd5f2be5f730f6f8556932dfe4a84df7",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -646,6 +646,24 @@
           "dir": "power-law-reversible-reaction-steady-states",
           "number": "AMR-2026-086",
           "label": "N61",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "max-permanent-circulants-three-ones",
+          "number": "AMR-2026-085",
+          "label": "N62",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "cut-games-middle-odd-cut",
+          "number": "AMR-2026-087",
+          "label": "N63",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "heraclitus-walks-steps-one-two",
+          "number": "AMR-2026-088",
+          "label": "N64",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
