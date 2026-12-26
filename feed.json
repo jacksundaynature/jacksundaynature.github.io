@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-212-v1",
+    "updated": "2026-12-26T16:46:24Z",
+    "path": "discrete/papers/error-correcting-ld-triangular-king-grids/",
+    "title": "AMR-2026-212 version 1: error-correcting locating-dominating sets in the triangular and king grids: narrower density intervals",
+    "summary": "New report. Jean and Seo (arXiv:2212.08193) asked to improve the lower bounds on the minimum density of an error-correcting locating-dominating set in the triangular and king grids. The report narrows both published intervals, to about [0.48947, 0.48980] for the triangular grid and [0.43057, 0.43137] for the king grid. Neither density is determined. The lower bounds are computer-assisted. Google Gemini found the certificates and wrote the text; Anthropic Claude found the periodic sets, wrote checking programs and read the text. There has been no independent review. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-211-v1",
     "updated": "2026-12-26T15:39:33Z",
     "path": "discrete/papers/fault-tolerant-codes-infinite-grids/",

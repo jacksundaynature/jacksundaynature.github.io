@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "1c3643637bd4443727539545af6fe2003c7c2af2",
+      "commit": "8f2cf9b6fa389ffa8f7771bbde50b9cf0a5396d8",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1788,6 +1788,15 @@
           "dir": "fault-tolerant-codes-infinite-grids",
           "number": "AMR-2026-211",
           "label": "N166",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "partial",
+          "producers": "Google Gemini, Anthropic Claude"
+        },
+        {
+          "dir": "error-correcting-ld-triangular-king-grids",
+          "number": "AMR-2026-212",
+          "label": "N167",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "codes",
           "kind": "partial",
