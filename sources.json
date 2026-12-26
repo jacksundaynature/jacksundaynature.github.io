@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "f8edfb7855b1dd5e04634048068c022369d582e2",
+      "commit": "a7f399b335e479fc5e075e638632c20fcefd9ae4",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1753,6 +1753,24 @@
             "AMR-2026-079",
             "AMR-2026-094"
           ]
+        },
+        {
+          "dir": "error-correcting-locating-dominating-square-grid",
+          "number": "AMR-2026-209",
+          "label": "N164",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, the minimum density 2/3 in the square grid, from the definition by detector reports, for rectangles. Not formalized: density over balls, Theorem 2 (tori), the small tori and the second set of density 2/3.",
+          "topic": "codes",
+          "kind": "answers",
+          "lean_dir": "papers/error-correcting-locating-dominating-square-grid/lean",
+          "lean_names": [
+            "correcting_iff",
+            "lemma2",
+            "lower_bound",
+            "diag_correcting",
+            "diag_count",
+            "min_density"
+          ],
+          "producers": "Anthropic Claude, Google Gemini"
         }
       ]
     },

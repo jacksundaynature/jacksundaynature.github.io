@@ -421,7 +421,8 @@ def main():
                      "<table>",
                      "<tr><th>Version</th><td>%s%s</td></tr>" % ("%d" % ver if ver else "not numbered", ", dated %s" % date if date else ""),
                      "<tr><th>Source</th><td>commit %s of github.com/%s, file %s/paper.md</td></tr>" % (commit, repo, d),
-                     "<tr><th>Produced by</th><td>AI systems (Anthropic Claude, OpenAI Codex); see the provenance section of the report</td></tr>",
+                     "<tr><th>Produced by</th><td>AI systems (%s); see the provenance section of the report</td></tr>"
+                     % paper.get("producers", "Anthropic Claude, OpenAI Codex"),
                      "<tr><th>Peer review</th><td>None. Not peer reviewed.</td></tr>",
                      "<tr><th>Human verification</th><td>None. No human has verified any proof, computation or formalization.</td></tr>",
                      "<tr><th>Formalization</th><td>%s</td></tr>" % html.escape(paper.get("formal", "See the status paragraph at the start of the report.")),
