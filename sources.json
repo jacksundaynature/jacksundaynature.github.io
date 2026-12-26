@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "ff10d152b44cafabac43ed67b4f768c53c0a22f6",
+      "commit": "678cf2d2e20150e4c5f8a729790c4f9931fed9c6",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1072,12 +1072,90 @@
           "dir": "quad-array-transposes",
           "number": "AMR-2026-175",
           "label": "N132",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, Corollary 2, Remarks 3 and 4, and the statement that the array of Figure 1 of the source is a quad array. Not formalized: the other computations of Section 4."
         },
         {
           "dir": "broadcast-graphs-without-universal-vertex",
           "number": "AMR-2026-182",
           "label": "N133",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "identifying-codes-range-lower-bound",
+          "number": "AMR-2026-094",
+          "label": "N134",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "acceptable-graphs-rigidity-matroid",
+          "number": "AMR-2026-108",
+          "label": "N135",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "transparent-rectangle-visibility-14-edges",
+          "number": "AMR-2026-162",
+          "label": "N136",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "tars-graphs-pancyclic",
+          "number": "AMR-2026-171",
+          "label": "N137",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "crown-free-linear-hypergraphs",
+          "number": "AMR-2026-176",
+          "label": "N138",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "nash-welfare-friends-hardness",
+          "number": "AMR-2026-181",
+          "label": "N139",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "triple-arrays-affine-planes",
+          "number": "AMR-2026-183",
+          "label": "N140",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, for all prime powers q > 2. Not formalized: Remark 3, the second table of Section 3, the identification of the odd case with the array of Bagchi and Bagchi, and the computations of Section 6."
+        },
+        {
+          "dir": "sharp-ternary-bwt-images",
+          "number": "AMR-2026-185",
+          "label": "N141",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "coalition-announcements-four-states",
+          "number": "AMR-2026-186",
+          "label": "N142",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "envy-cycle-best-responses-ef1",
+          "number": "AMR-2026-188",
+          "label": "N143",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "acyclic-cuts-fixed-bounds",
+          "number": "AMR-2026-189",
+          "label": "N144",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "guillotine-rectangulations-vertex-guarding",
+          "number": "AMR-2026-192",
+          "label": "N145",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "colex-ranking-necklaces",
+          "number": "AMR-2026-196",
+          "label": "N146",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

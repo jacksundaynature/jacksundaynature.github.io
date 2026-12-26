@@ -1,5 +1,110 @@
 [
   {
+    "id": "AMR-2026-196-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/colex-ranking-necklaces/",
+    "title": "AMR-2026-196 version 1: colex ranking of necklaces and Lyndon words in time 2^O(√n) for a fixed alphabet",
+    "summary": "New report. A necklace is a word that is not larger than any of its rotations. Gabrić and Sawada (arXiv:2607.05324) asked how to rank and unrank necklaces and Lyndon words of length n efficiently in colexicographic order, in which words are compared from the right. For an alphabet of k letters the report gives an algorithm with poly(n, k) · 2^O(√(n log k)) bit operations. It is not a polynomial-time algorithm, and whether there is one is not settled. The report also shows that a small automaton cannot test one condition on the end of the least rotation; this is not a lower bound for ranking. The algorithm and this bound are by OpenAI Codex; Anthropic Claude checked and rewrote them. A separate run of Codex reviewed a draft and found both correct; changes of wording were not reviewed again. The full text of arXiv was not searched. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-192-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/guillotine-rectangulations-vertex-guarding/",
+    "title": "AMR-2026-192 version 1: vertex guarding of guillotine rectangulations is NP-complete",
+    "summary": "New report. A rectangulation divides a rectangle into rectangles, no four of which meet at a point. A guard at a vertex of the partition covers all rectangles at this vertex. Cruz and Tomás (arXiv:2611.36704) proved that it is NP-complete to decide whether k guards can cover all rectangles, and conjectured that this can be decided in polynomial time for guillotine rectangulations, which arise by repeated cuts through a whole rectangle. The report proves that the problem is NP-complete for these too, so the conjecture is false unless P = NP. The proof uses known results, one of them quoted from a handbook, and is by Anthropic Claude. OpenAI Codex reviewed three drafts: it found a gap in the first, which was repaired, and the theorem correct in the later ones; small changes after the last review were not reviewed. Papers that cite the source could not be listed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-189-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/acyclic-cuts-fixed-bounds/",
+    "title": "AMR-2026-189 version 1: finding an acyclic cut with two sides of fixed size in a tournament is NP-complete",
+    "summary": "New report. Bang-Jensen, Picasarri-Arrieta and Yeo (arXiv:2511.20246) asked how hard it is to decide whether a tournament has a partition into two sets with at least k1 and k2 vertices such that the arcs between them form an acyclic digraph. The report proves that this is NP-complete for all fixed k1 and k2, both at least 2, the case not settled in AMR-2026-153; if one of them is 1, the question is trivial. It also shows that a natural procedure, which guesses a bounded number of vertices, draws forced conclusions and puts all other vertices on one side, fails on some tournaments. The proof uses a finite check of two small tournaments. The reduction is by OpenAI Codex; Anthropic Claude checked and rewrote it and extended it from the bounds 2 and 2 to all fixed bounds. Another run of Codex reviewed the text and found both theorems correct; a proof that it supplied for a control and two changes of wording were not reviewed again. The search for earlier work was limited. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-188-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/envy-cycle-best-responses-ef1/",
+    "title": "AMR-2026-188 version 1: envy-cycle elimination: best responses need not be approximately EF1",
+    "summary": "New report. Envy-cycle elimination hands out indivisible items one by one. Amanatidis, Birmpas and Reiffenhäuser (arXiv:2605.31253) asked whether, with four or more agents who may misreport their values, every agent has some best response whose outcome is approximately EF1 from her own perspective, or whether a positive best-response value is enough for this. For three variants of the algorithm the answer to both is no, for every factor α > 0: Standard from four agents on, Priority and Preferred-Item from five agents on. The variant Best-Item, and four agents for the other two variants, are not settled. The two instances are by OpenAI Codex; Anthropic Claude checked them with its own exhaustive search and corrected one point. Codex reviewed a draft and found the theorem correct. The direct proof and the remark on more agents come from that review; Claude checked them, and the changed text was not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-186-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/coalition-announcements-four-states/",
+    "title": "AMR-2026-186 version 1: four states are not enough to make two coalition announcements do more than one",
+    "summary": "New report. In coalition announcement logic two consecutive announcements of one agent can achieve more than one. Dolgorukov (arXiv:2612.30854) gave a model with two agents and five states in which this happens and conjectured that it does not happen with at most four states (Conjecture 1). The report proves the conjecture, so five is the least number of states for two agents. The proof is a short reduction to finitely many cases and a computer check that takes a few seconds; its mathematical value is small. It is by Anthropic Claude. OpenAI Codex reviewed a draft, found the result correct and checked the cases with a separate program; two corrections made afterwards were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-185-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/sharp-ternary-bwt-images/",
+    "title": "AMR-2026-185 version 1: a lower bound for the number of sharp ternary Burrows-Wheeler images for n ≡ 0, 3 (mod 4)",
+    "summary": "New report. A Burrows-Wheeler image on three letters is sharp if no two neighbouring letters are equal and its necklace has the least possible number of runs, about half the length n. Kumallagov (arXiv:2606.01267) proved that there are at least 2^(n/64 − 8) of them and at most of order 2^(n/2), up to a factor n, and asked about the growth rate. For n ≡ 0 and 3 (mod 4) the report raises the lower bound to φ^(n/2 − o(n)), about 2^(0.347n), where φ is the golden ratio. Whether even and odd lengths have a common growth rate stays open. The proof is by Anthropic Claude; one of its methods is by OpenAI Codex. Codex reviewed an earlier draft with a weaker exponent and then the changes, and found the theorem correct and one remark wrong; its correction was not reviewed again. The full text of arXiv was not searched. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-183-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/triple-arrays-affine-planes/",
+    "title": "AMR-2026-183 version 1: triple arrays of size (q+1) × q² from affine planes, for every prime power q > 2",
+    "summary": "New report. A triple array is a rectangular array of symbols in which the numbers of common symbols of two rows, of two columns, and of a row and a column are constant. Gordeev and Öhman (arXiv:2512.08681, Conjecture 9.1) conjectured that for every prime power q > 2 the affine plane AG(2, q) gives such an array with q + 1 rows, q² columns and q(q + 1) symbols. For odd q this is a theorem of Bagchi and Bagchi, given here with a short direct proof. For q = 2^m ≥ 8 the report gives an explicit formula, by OpenAI Codex, and for q = 4 a table found by Anthropic Claude with a SAT solver. So the conjecture holds for all prime powers q > 2. The theorem and the corollary are also proved in Lean. Codex reviewed an earlier draft and found the results correct; as it also found the even case, the review is not independent for that part, and small later edits were not reviewed again. A further review by Codex found the Lean statements adequate, without running Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-181-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/nash-welfare-friends-hardness/",
+    "title": "AMR-2026-181 version 1: maximizing Nash welfare is NP-hard in appreciation of friends games",
+    "summary": "New report. In an appreciation of friends game each of n agents values a friend at n and any other agent at −1, and her utility is the sum over the other members of her coalition. Pagano and Schlenga (arXiv:2605.19030) study partitions of maximal Nash welfare, the geometric mean of the utilities, and write that they do not show hardness for these games. The report proves that finding such a partition is NP-hard, even if friendship is mutual and the friendship graph is connected, and that there is no fully polynomial-time approximation scheme unless P = NP. Hardness of approximation within a constant factor is not shown. For the sum and for the smallest utility hardness was known before (arXiv:2501.00976, arXiv:2512.20261). The first form of the reduction is by OpenAI Codex; Anthropic Claude changed the construction and wrote the proof. Codex reviewed a draft and found the theorem and the corollary correct; later changes were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-176-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/crown-free-linear-hypergraphs/",
+    "title": "AMR-2026-176 version 1: linear four-uniform hypergraphs without a crown",
+    "summary": "New report. A linear r-uniform hypergraph is crown-free if it has no three pairwise disjoint edges together with a fourth edge that meets all three. Adak and Verma (arXiv:2607.16854, Conjecture 9) conjectured that such a hypergraph with n vertices, s of them of degree at least 2r, has at most r(n − s)/(r − 1) edges; the case r = 3 was known. The report proves the case r = 4, with a computer enumeration for one finite step. For r ≥ 5 it has only a partial result, when some vertex has degree Δ ≥ 2r and n ≤ (r − 1)Δ + 2r + 2; the general case stays open. The proofs are by OpenAI Codex; Anthropic Claude checked them, wrote a second program for the finite step and wrote the text. Two reviews by further runs of Codex, of the first draft and of the later additions, found them correct. The citing literature was not searched completely. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-171-v2",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/tars-graphs-pancyclic/",
+    "title": "AMR-2026-171 version 2: TARS-graphs of proper circular-arc graphs are pancyclic",
+    "summary": "New report. The TARS-graph of a graph G has the dominating sets of G as vertices; two are adjacent if one arises from the other by adding or removing a vertex or by sliding a token along an edge. Messinger and Pipes (arXiv:2502.17227) asked whether all TARS-graphs are pancyclic, or at least hamiltonian. The general question stays open. The report shows that they are pancyclic for every proper circular-arc graph with at least one edge, for example for cycles, powers of cycles and proper interval graphs. The proofs are by hand; as a separate computation, a Hamilton cycle was found for every connected graph with 3 to 9 vertices. This is version 2; version 1, on proper interval graphs, was not published. OpenAI Codex reviewed version 1 and a draft of version 2 and found the theorems correct. The hand proofs of the finite base cases come from these reviews; putting them into the text, and small later edits, were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-162-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/transparent-rectangle-visibility-14-edges/",
+    "title": "AMR-2026-162 version 1: transparent rectangle visibility graphs: all graphs with at most 14 edges, and complements of cycle powers",
+    "summary": "New report. In a transparent rectangle visibility graph the vertices are disjoint axis-parallel rectangles, and two are adjacent if a horizontal or vertical line meets the interiors of both. Juntarapomdach and Kittipassorn (arXiv:2506.14522) conjectured that K_{3,5}, with 15 edges, is a graph with the least number of edges that is not of this kind (Conjecture 11), and that the complement of the a-th power of the n-cycle is not of this kind for a ≥ 3 and 2a + 5 ≤ n ≤ 2a + 7 (Conjecture 12). Both are proved. The first proof is computer-assisted: all 603,927 connected graphs with at most 14 edges are checked. The second is a short proof by hand. The arguments are by OpenAI Codex; Anthropic Claude checked them and wrote separate programs. Another run of Codex reviewed a draft and found both theorems correct; the repair of a record and of links was not reviewed again. The search for earlier work is incomplete. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-108-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/acceptable-graphs-rigidity-matroid/",
+    "title": "AMR-2026-108 version 1: for which orders acceptable graphs for the generic rigidity matroid exist",
+    "summary": "New report. Dewar and Vermant (arXiv:2610.12036) construct symmetric abstract d-rigidity matroids, different from the generic one, from graphs on n vertices that they call acceptable. For d = 2 they left the orders n = 8, 9 and 11 open. The report gives explicit graphs for these orders; for n = 8 the existence was reported before in a public repository. It then determines all pairs (d, n) with d ≥ 2 and n ≥ d + 3 for which an acceptable graph exists: for n = d + 3 only d = 3, for n = d + 4 all d, for n = d + 5 all d ≥ 3, and for n ≥ d + 6 all d. The proof uses results of Dewar and Vermant and two finite exact computations. The three graphs are by OpenAI Codex, the rest is mainly by Anthropic Claude. Another session of Codex reviewed a working note, not blind, and found the theorem and its proof correct; later changes were not reviewed. The search for earlier work is incomplete. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-094-v1",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/identifying-codes-range-lower-bound/",
+    "title": "AMR-2026-094 version 1: fault-tolerant identifying codes: a lower bound for the range of the formula, and exact values for small degrees",
+    "summary": "New report. AMR-2026-058 gave a formula for the least size of error-detecting and error-correcting identifying codes over all d-regular graphs with n vertices; it is exact for all large n. Let n₀(d) be the number from which on it is exact. This report shows n₀(d) > (2/3)d² + (2/5)d − 4 for error-correcting and n₀(d) > (2/3)d² + (4/9)d − 5 for error-detecting codes, for all d outside two short lists. A sharpened form of the bound is the exact value for 6 ≤ d ≤ 58 and 6 ≤ d ≤ 56, respectively; this uses constructions found by computer. That it holds for all d ≥ 6 is only a conjecture. OpenAI Codex reviewed a working note, found the bounds proved and the exact values adequate, and asked for one correction. The published text was written afterwards and not reviewed, and the final run of the computations for d ≥ 26, after an error in the search program was corrected, was not checked by the reviewer. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-175-v2",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/quad-array-transposes/",
+    "title": "AMR-2026-175 version 2: the transpose of a non-trivial quad array",
+    "summary": "Version 2 adds Lean proofs, with the standard axioms only, of the theorem, the corollary and the two remarks. The computations are not formalized, except that one array of the source is a quad array. OpenAI Codex compared the Lean statements with the text and the source and found them adequate, without running Lean. The statements and the proofs in the text are unchanged. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-153-v2",
+    "updated": "2026-12-26T08:13:50Z",
+    "path": "discrete/papers/acyclic-cuts-tournaments/",
+    "title": "AMR-2026-153 version 2: finding an acyclic cut with two large sides in a tournament is NP-complete",
+    "summary": "Version 2 adds a reference to AMR-2026-189, which shows that the problem is NP-complete also for fixed k1 and k2, both at least 2. This case is not settled in AMR-2026-153 itself. Nothing else is changed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-182-v1",
     "updated": "2026-12-26T07:21:40Z",
     "path": "discrete/papers/broadcast-graphs-without-universal-vertex/",
