@@ -29,16 +29,20 @@ def old_form(text):
 
 
 def math_fences(text):
-    """```math fences -> $$ displays, and $`...`$ -> $...$ (pandoc reads these with tex_math_dollars)."""
+    """```math fences -> $$ displays, and $`...`$ -> $...$ (pandoc reads these with tex_math_dollars).
+    A fence inside a quotation keeps its "> " marks, on the added lines too."""
     out, inside = [], False
     for line in text.split("\n"):
-        s = line.strip()
+        quote, rest = re.match(r"((?:\s*>)*\s*)(.*)", line).groups()
+        q = quote if ">" in quote else ""
+        blank = q.rstrip()
+        s = rest.strip()
         if not inside and s == "```math":
             inside = True
-            out += ["", "$$"]
+            out += [blank, q + "$$"]
         elif inside and s == "```":
             inside = False
-            out += ["$$", ""]
+            out += [q + "$$", blank]
         else:
             out.append(line if inside else re.sub(r"\$`([^`$]+)`\$", r"$\1$", line))
     assert not inside, "unclosed math fence"
@@ -503,6 +507,10 @@ def main():
     if "--pdf" in args:
         problems += make_pdfs(PDFS)
     site = CFG["site"]
+    if use_pandoc:      # a formula block that was left as TeX source
+        for path, _, _ in PAGES:
+            if re.search(r'<pre\s+class="math', open(os.path.join(out, path, "index.html"), encoding="utf-8").read()):
+                problems.append("formula left as source text in " + (path or "index.html"))
     # sitemap and robots
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += ["<url><loc>%s</loc></url>" % esc(site + p) for p, _, _ in sorted(PAGES)]
