@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d50551c5dbf941d932a6c41a11fe073de9d2f33f",
+      "commit": "c3f8214cd18a5f529ff82b26ba1a38932108bead",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -778,7 +778,7 @@
           "dir": "chromatic-number-not-weakly-awesome",
           "number": "AMR-2026-114",
           "label": "N83",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, and that the chromatic number has a basic hyperparameterisation. Not formalized: the remarks of Section 3, the equalities ω(W_k) = α(W_k) = 2^k, and the computations."
         },
         {
           "dir": "temporal-droop-pav",
@@ -790,7 +790,43 @@
           "dir": "kravitz-sets-window-126",
           "number": "AMR-2026-106",
           "label": "N85",
-          "formal": "Partly, with compiled code. In Lean 4 with Mathlib: both values of Theorem 1, and parts 1 and 2 of Corollary 2. These theorems use native_decide, so they depend on the compilers of Lean and C and not only on the kernel and the standard axioms. The soundness of the search program is proved with the standard axioms only. Not formalized: part 3 of Corollary 2, and the other values of the table as separate theorems."
+          "formal": "Partly, with compiled code. In Lean 4 with Mathlib: both values of Theorem 1, and parts 1 and 2 of Corollary 2. Except for the example for p = 11, these theorems use native_decide, so they depend on the compilers of Lean and C and not only on the kernel and the standard axioms. The example for p = 11 and the soundness of the search program are proved with the standard axioms only. Not formalized: part 3 of Corollary 2, and the other values of the table as separate theorems."
+        },
+        {
+          "dir": "proportionality-axioms-any-quota",
+          "number": "AMR-2026-102",
+          "label": "N86",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "online-efx-prediction-accuracy",
+          "number": "AMR-2026-116",
+          "label": "N87",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "near-optimal-matchings",
+          "number": "AMR-2026-117",
+          "label": "N88",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 with its constant, and Corollary 2. Not formalized: Proposition 6 as stated, Proposition 7 and the lower bound for the constant, the remark in Section 4, which cases were known, and the computations."
+        },
+        {
+          "dir": "run-lengths-all-one-patterns",
+          "number": "AMR-2026-125",
+          "label": "N89",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "gaussian-distance-to-convexity",
+          "number": "AMR-2026-126",
+          "label": "N90",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "compositional-graphoids-count",
+          "number": "AMR-2026-127",
+          "label": "N91",
+          "formal": "None. Nothing in this report is formalized."
         }
       ]
     },
