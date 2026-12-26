@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "4dfd2502bd5f2be5f730f6f8556932dfe4a84df7",
+      "commit": "d73b3a7b9b9abec45cb56cc78a4bc48130de6f5b",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -664,6 +664,18 @@
           "dir": "heraclitus-walks-steps-one-two",
           "number": "AMR-2026-088",
           "label": "N64",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "bethe-trees-algebraic-connectivity",
+          "number": "AMR-2026-089",
+          "label": "N65",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "nash-welfare-efx-bounded-values",
+          "number": "AMR-2026-090",
+          "label": "N66",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
