@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2026-113-v1",
+    "updated": "2026-12-26T03:48:56Z",
+    "path": "discrete/papers/temporal-droop-pav/",
+    "title": "AMR-2026-113 version 1: PAV and the Droop quota in temporal voting",
+    "summary": "New report, a sequel to AMR-2026-099. In temporal voting one candidate is chosen in each round, and proportional approval voting (PAV) chooses outcomes with the largest PAV score. With the usual (Hare) entitlements all such outcomes have the property EJR+, and some have the property Core. With the larger Droop entitlements neither holds: the report gives one election in which the only PAV maximiser violates wCore, Core and FJR, and one in which it violates EJR+. In committee elections PAV satisfies the Droop version of EJR+, by a theorem of Casey and Elkind. Outcomes with Droop EJR+ exist for at most 9 voters or at most 3 rounds; whether they always exist stays open. The existence result goes back to OpenAI Codex, the two elections are by Anthropic Claude. Two reviews by Codex, not blind, found the propositions correct; one definition was corrected. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-101-v2",
+    "updated": "2026-12-26T03:48:56Z",
+    "path": "discrete/papers/degeneracy-symmetric-difference-not-awesome/",
+    "title": "AMR-2026-101 version 2: degeneracy and the symmetric difference are not weakly awesome",
+    "summary": "New version, with the same theorems and proofs. The main results are now also proved in Lean: the graphs whose degeneracy and symmetric difference are bounded in terms of the clique number while the independence variants are large, and the three examples of hyperparameters that are weakly awesome but not awesome. Some remarks and the formulas for the third example are not in Lean. Two reviews by OpenAI Codex found the formal statements adequate, without running Lean. An explanation of a definition was added and not reviewed. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-099-v2",
+    "updated": "2026-12-26T03:48:56Z",
+    "path": "discrete/papers/temporal-voting-core/",
+    "title": "AMR-2026-099 version 2: Core stability in temporal voting is always satisfiable",
+    "summary": "New version, with the same main theorem. A new section shows that a polynomial-time local search of Teh, which perturbs the PAV score by a small multiple of the least satisfaction, can stop at an outcome that violates wCore; the example has 1361 voters and 80 rounds. This does not show that Core is hard to compute, and an algorithm that is polynomial also in the number of rounds is still not known to us. The examples are by OpenAI Codex, rewritten and checked by Anthropic Claude. A review of the new section by Codex, not blind, found it correct except for one section number, which was corrected. The new section is not in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-114-v1",
     "updated": "2026-12-26T03:33:46Z",
     "path": "discrete/papers/chromatic-number-not-weakly-awesome/",

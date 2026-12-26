@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7ee94ef89adfe03515a05fc29b8f7294092d1451",
+      "commit": "138e0a34963a796fcc1d2edf9b99a5eebd390661",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -730,7 +730,7 @@
           "dir": "degeneracy-symmetric-difference-not-awesome",
           "number": "AMR-2026-101",
           "label": "N75",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, Corollary 2, the formula of Lemma 3, Theorems 4 and 5, and the two conclusions of Section 4.3. Not formalized: the remark that σ is not inheritable, the monotonicity of σ as a separate statement, the formulas for κ and α-κ and their monotonicity, the results quoted from [1], and the first, random construction."
         },
         {
           "dir": "right-angle-free-plane-sets",
@@ -742,7 +742,7 @@
           "dir": "temporal-voting-core",
           "number": "AMR-2026-099",
           "label": "N77",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, that every stable outcome provides Core for non-empty groups of voters and that such outcomes exist. Propositions 3 to 6, the algorithm and the case of weights are not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, that every stable outcome provides Core for non-empty groups of voters and that such outcomes exist. Propositions 3 to 9, the algorithm and the case of weights are not formalized."
         },
         {
           "dir": "outer-mutual-visibility-vertex-removal",
@@ -778,6 +778,12 @@
           "dir": "chromatic-number-not-weakly-awesome",
           "number": "AMR-2026-114",
           "label": "N83",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "temporal-droop-pav",
+          "number": "AMR-2026-113",
+          "label": "N84",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
