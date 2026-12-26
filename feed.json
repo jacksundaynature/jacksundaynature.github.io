@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-091-v1",
+    "updated": "2026-12-26T01:59:16Z",
+    "path": "discrete/papers/loss-servers-stale-snapshots/",
+    "title": "AMR-2026-091 version 1: routing to two loss servers by a stale snapshot: when it hurts and the best bias",
+    "summary": "New report. Jobs arrive at rate λ at two servers without waiting room, each with service rate μ; a job sent to a busy server is lost. The router knows only a snapshot of both servers, which is renewed at rate ν. Always using the server seen idle loses fewer jobs than a fair coin if and only if ν(ν + μ) > λμ. Among all rules that use only the snapshot, the best one is given in closed form: it prefers the server seen idle with a certain probability, which is always larger than 1/2, and it always uses this server if and only if λ/μ ≤ (ρ + 1)(√(ρ + 1) − 1) with ρ = ν/μ. Rules that also use the age of the snapshot or the jobs sent since then are not covered. The model, the first statement and the method of proof are by OpenAI Codex and were checked by Anthropic Claude; the best rule is by Claude. The proofs are in the text and do not use a computer; nothing is in Lean. One review by Codex, not blind, found the statements on the best rule proved and asked for a correction of one sentence on the literature; it was made and not reviewed again. That old information about the load can do harm is well known; the search for these formulas was limited, and novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-079-v1",
+    "updated": "2026-12-26T01:59:16Z",
+    "path": "discrete/papers/exact-range-fault-tolerant-locating-dominating/",
+    "title": "AMR-2026-079 version 1: fault-tolerant locating-dominating sets in regular graphs: the exact range of the formula",
+    "summary": "New report, which continues AMR-2026-072 and AMR-2026-077. Those reports give a formula F(d, n) for the least size of an error-detecting or error-correcting locating-dominating set over all d-regular graphs with n vertices, for large n. For every d ≥ 4 the new report determines the exact number from which on the formula holds. It holds whenever nd is even and F(d, n) > 2d − 2. With one exception for each kind, d = 5 and d = 9, it fails at the largest such n with F(d, n) = 2d − 2. For error-detecting and error-correcting identifying codes there is no exact answer, but the constants of AMR-2026-077 are lowered: the formula holds if F(d, n) ≥ 2d + 49 and d ≥ 162, or F(d, n) ≥ 2d + 55 and d ≥ 180, respectively. The results also hold for connected graphs. The proofs use finite computations and theorems of Simpson (1983) and of Colbourn, Hoffman and Rees (1992); Claude has not read these two papers, and the reviewer compared the statements with them. Nothing is in Lean. Four reviews: three of working notes in Japanese, which found the theorems proved, and one of the English text, which found the changed proofs correct and asked for three corrections; they were made and not reviewed again. The searches of the literature were limited, and novelty is not claimed. AI-written (Anthropic Claude); reviewed by OpenAI Codex; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-090-v1",
     "updated": "2026-12-26T01:33:57Z",
     "path": "discrete/papers/nash-welfare-efx-bounded-values/",

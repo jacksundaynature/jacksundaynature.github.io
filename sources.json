@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d73b3a7b9b9abec45cb56cc78a4bc48130de6f5b",
+      "commit": "86366f6ea97e7291bb32ae64656cb1cb21494691",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -676,6 +676,18 @@
           "dir": "nash-welfare-efx-bounded-values",
           "number": "AMR-2026-090",
           "label": "N66",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "exact-range-fault-tolerant-locating-dominating",
+          "number": "AMR-2026-079",
+          "label": "N67",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "loss-servers-stale-snapshots",
+          "number": "AMR-2026-091",
+          "label": "N68",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
