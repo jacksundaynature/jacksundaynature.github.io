@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "6edf582d398e8325580c15864c340cde8a1513ac",
+      "commit": "174d0bc9947468d1869ecfb7118c12fa29f105a9",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -844,7 +844,7 @@
           "dir": "fair-shares-varied-pairs-simple",
           "number": "AMR-2026-118",
           "label": "N94",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollaries 1 and 2. Not formalized: the remark in Section 1 that the graph has cycles, and the computer checks of Section 4."
         },
         {
           "dir": "decomposition-before-gluing",
@@ -892,6 +892,48 @@
           "dir": "bin-packing-per-bin-delay",
           "number": "AMR-2026-133",
           "label": "N102",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "z4z8-additive-hadamard-codes",
+          "number": "AMR-2026-135",
+          "label": "N103",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "randomized-zero-forcing-throttling",
+          "number": "AMR-2026-138",
+          "label": "N104",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "online-ramsey-stars-long-paths",
+          "number": "AMR-2026-140",
+          "label": "N105",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "schur-numbers-single-green-equation",
+          "number": "AMR-2026-142",
+          "label": "N106",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, and for every k ≥ 6 other than 10, 11, 12 a colouring of the numbers from 1 to S_k that passes the test, where S_k is defined by the formula of the source. Not formalized: that this formula gives the Schur number, the cases k = 3, 4, 5, 10, 11, 12, and the counts of colourings."
+        },
+        {
+          "dir": "iterated-round-robin",
+          "number": "AMR-2026-144",
+          "label": "N107",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Conjecture 3.15 of the source. Not formalized: the remark on which items are exchanged, and the programs."
+        },
+        {
+          "dir": "rational-conics-and-polygon-degree",
+          "number": "AMR-2026-145",
+          "label": "N108",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "unit-disk-obstacles-binary-trees",
+          "number": "AMR-2026-149",
+          "label": "N109",
           "formal": "None. Nothing in this report is formalized."
         }
       ]

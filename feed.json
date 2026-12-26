@@ -1,5 +1,61 @@
 [
   {
+    "id": "AMR-2026-149-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/unit-disk-obstacles-binary-trees/",
+    "title": "AMR-2026-149 version 1: unit-disk obstacle representations of binary trees with linearly many disks",
+    "summary": "New report. Di Giacomo, Haase, Kindermann and Liotta (arXiv:2611.36677) draw rooted binary trees with n vertices on a grid of polynomial size, with O(n log n) disjoint unit disks that block the sight between two vertices exactly if they are not adjacent, and asked whether fewer disks suffice. O(n) disks suffice, on a grid of width O(n^7) and height O(n); without the grid this was known. The true order of the width is not known. The construction is by OpenAI Codex; Anthropic Claude checked it and improved the constants. Two further runs of Codex reviewed an earlier draft and the changed version and found them correct; a few later edits were not reviewed. The check of papers that cite the source is incomplete. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-145-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/rational-conics-and-polygon-degree/",
+    "title": "AMR-2026-145 version 1: arithmetic visibility in polygons, a degree bound in the number of reflex vertices",
+    "summary": "New report. In a model of Barrett (arXiv:2610.19506) sight in a polygon may bend along an arc of an algebraic curve of bounded degree. In a rational simple polygon with r reflex vertices every rational interior point sees every point over a given real number field along a curve of degree at most 4r + 2 with coefficients in that field. This answers one of the questions of Problem 10.2 of that paper; the others are not addressed. The report also shows, by a direct application of an argument of the source, that the guard of its Proposition 5.2 does not see every quadratic target along rational conics. The main arguments are by OpenAI Codex; Anthropic Claude checked them and wrote the text. A review by Codex found both theorems correct and a gap in a lemma; a second one found the repairs correct; one later correction was not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-144-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/iterated-round-robin/",
+    "title": "AMR-2026-144 version 1: two agents, iterated picking sequences converge under adjacent swaps",
+    "summary": "New report. In iterated Round Robin, agents announce rankings of the items, the items are handed out by a picking sequence, and in each step one agent may change the announced ranking if this gives a better bundle. Lucet, Surugue, Benabbou, Beynier, Maudet and Novaro (arXiv:2610.23040) conjectured that with two agents, and with swaps of two neighbouring items only, the process always ends, and proved it for 4 items. The report proves the conjecture for every number of items, and more generally for every picking sequence, all starting rankings and all additive values. The theorem and the conjecture are also proved in Lean, with the standard axioms only. A good upper bound for the number of steps is open. The proofs are by Anthropic Claude. OpenAI Codex reviewed an earlier draft and found it correct, and found the Lean statements adequate, without running Lean; a shorter proof of one lemma was not reviewed again in the text, but it is proved in Lean. The citation lists of OpenAlex and Semantic Scholar could not be checked. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-142-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/schur-numbers-single-green-equation/",
+    "title": "AMR-2026-142 version 1: one equation as a test for the Schur numbers S(3;2,2,k)",
+    "summary": "New report. Ahmed, Boza and Revuelta (arXiv:2612.27463) determined the three-colour Schur numbers S(3;2,2,k) and asked when the single equation x + y + (k−2)z = t is enough as the test for the colour green. For k ≥ 3 it gives the right number exactly for k = 3, 4, 5, 10, 11, 12, and for these k it gives exactly the extremal colourings, except for k = 12. For k ≥ 50 there is a proof by hand; smaller k are settled by computer. That the test fails for all k ≥ 6 other than 10, 11, 12 is also proved in Lean, with the Schur number replaced by its known formula. The colouring for k = 12 was found by OpenAI Codex, the rest is by Anthropic Claude. Codex reviewed a draft and found both theorems correct; a second review found the changed passages correct and the Lean statements adequate, without running Lean. Two comments and some sentences changed after it were not reviewed again. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-140-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/online-ramsey-stars-long-paths/",
+    "title": "AMR-2026-140 version 1: online Ramsey numbers of stars versus long paths, for stars with at least five edges",
+    "summary": "New report. The online Ramsey number of a star with k edges versus a path or a cycle with n vertices is (L_k + o(1))n. Beilis, Curbelo and Koizumi (arXiv:2608.27405) showed that L_k is between (k+3)/4 and (k+3)/3 and asked whether the lower bound is sharp for k > 3. The report shows for every k ≥ 5 that it is not, and that L_5 is at most 5/2. The exact values are not determined. For k = 4 another public repository had claimed the exact value earlier; that claim was not verified here. Both strategies are by OpenAI Codex; Anthropic Claude checked them and wrote the text. Another run of Codex reviewed an earlier draft and found both theorems correct; the text was rewritten afterwards and not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-138-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/randomized-zero-forcing-throttling/",
+    "title": "AMR-2026-138 version 1: throttling for randomized zero forcing on trees, paths and cycles",
+    "summary": "New report. In randomized zero forcing every white vertex picks a random neighbour in each round and becomes blue if that neighbour is blue; with equal weights this is the PULL protocol of rumour spreading. The throttling number is the least value of the number of initial blue vertices plus the expected time until all are blue. Geneson, Hicks, Lichtenberg, Moon and Robles (arXiv:2602.16300) asked for it on several families of graphs. With equal weights, the largest value for trees with n vertices is (1 + o(1))√(n ln n), and paths and cycles have (2 + o(1))√n. Nothing new is claimed for complete graphs, and results on PULL with several sources may exist that were not found. The arguments are by OpenAI Codex; Anthropic Claude checked and rewrote them. Another run of Codex reviewed a draft and found the results correct; three corrections made afterwards were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-135-v1",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/z4z8-additive-hadamard-codes/",
+    "title": "AMR-2026-135 version 1: additive Hadamard codes over Z4 and Z8",
+    "summary": "New report. Recent papers (arXiv:2610.00142, arXiv:2609.09969) call it open whether a subgroup of a product of copies of Z4 and Z8, with both present, can have a binary Hadamard code as its Gray image. Such codes exist; the least length is 16, with an explicit example. The report also determines which groups occur and the numbers of coordinates. The existence part also follows from a known construction of Shi, Wu and Krotov (arXiv:1809.00008), and the binary code of the example is also the image of a code over Z8 alone. The example and the classification are by OpenAI Codex; Anthropic Claude derived the proofs again and checked them by computer. Another run of Codex reviewed a draft and found both theorems correct; changes made afterwards were not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-118-v2",
+    "updated": "2026-12-26T05:54:14Z",
+    "path": "discrete/papers/fair-shares-varied-pairs-simple/",
+    "title": "AMR-2026-118 version 2: Fair Shares and Varied Pairs is simple for every number of almonds",
+    "summary": "Version 2 adds a Lean proof of the theorem and of both corollaries, with the standard axioms only. The computer checks are not formalized. OpenAI Codex compared the Lean statements with the text and found them adequate, without running Lean; the other changes of version 2 were not reviewed. The statements and the proofs in the text are unchanged. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-133-v1",
     "updated": "2026-12-26T05:23:46Z",
     "path": "discrete/papers/bin-packing-per-bin-delay/",
