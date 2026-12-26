@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "32be766d313bc465dfc0d07ca5f5f3dde718915b",
+      "commit": "6edf582d398e8325580c15864c340cde8a1513ac",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -868,6 +868,30 @@
           "dir": "near-optimal-small-paths",
           "number": "AMR-2026-130",
           "label": "N98",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 with its constant, and Corollary 2. Not formalized: which cases were known, the remarks on components with five or more vertices, and the computations and the search in Section 7."
+        },
+        {
+          "dir": "coning-cofactor-circuits",
+          "number": "AMR-2026-122",
+          "label": "N99",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "chores-expected-costs-ef1",
+          "number": "AMR-2026-123",
+          "label": "N100",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "cover-time-equal-after-edge",
+          "number": "AMR-2026-131",
+          "label": "N101",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorems 1 and 2 and the negations of both conjectures. Not formalized: the formula of Section 3 for general R, the example with 12 vertices and the searches."
+        },
+        {
+          "dir": "bin-packing-per-bin-delay",
+          "number": "AMR-2026-133",
+          "label": "N102",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
