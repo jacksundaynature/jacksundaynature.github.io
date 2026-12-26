@@ -21,9 +21,10 @@ def fetch(repo, commit, dest):
 
 
 def old_form(text):
-    """The formulas as they were before discrete-notes/tools/formulas.py: \\operatorname{name}, < and not <{} before a letter, and no zero width space after a formula."""
+    """The formulas as they were before discrete-notes/tools/formulas.py: \\operatorname{name}, < and not <{} before a letter, and no zero width space after a formula, and \\tag{1} for the number of a formula."""
     text = re.sub(r"\\mathop\{\\mathrm\{([A-Za-z]+)\}\}\\nolimits(?:\{\}(?=[A-Za-z]))?", r"\\operatorname{\1}", text)
     text = re.sub(r"<\{\}(?=[A-Za-z])", "<", text)
+    text = re.sub(r"\\qquad\\text\{\(([^{}]*)\)\}(?=\n[ >]*```)", r"\\tag{\1}", text)
     return re.sub(r"\$`([^`$]+)`\$(?:&#8203;)?", r"$\1$", text)
 
 
