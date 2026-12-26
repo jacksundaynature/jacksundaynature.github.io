@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-086-v1",
+    "updated": "2026-12-26T00:58:05Z",
+    "path": "discrete/papers/power-law-reversible-reaction-steady-states/",
+    "title": "AMR-2026-086 version 1: how many steady states can one reversible reaction with power-law rates have?",
+    "summary": "New report. Several species flow in and out of a system, and one reversible reaction acts between them, with real kinetic orders. The gap of a species is the difference of its two orders. For given gaps there are at most three positive steady states for all orders and constants if and only if, on each side of the reaction, there is at most one species or every gap is 0 or at least 1 in absolute value. Otherwise five nondegenerate steady states are possible, already for two species. No bound holds for every number of species. For mass action the bound three was known (Correia 2026). The theorems are by Anthropic Claude; nothing is in Lean. One review by Codex, not blind, found the theorems proved in a working note; the English text, a bound for a fixed number of species taken from the literature, and the account of the literature were not reviewed. Most of the related papers were read only in part, and novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-083-v1",
+    "updated": "2026-12-26T00:58:05Z",
+    "path": "discrete/papers/comparator-networks-one-displaced-element/",
+    "title": "AMR-2026-083 version 1: the minimum size of comparator networks that repair one displaced element",
+    "summary": "New report. Take a sorted sequence of n elements and move one element by at most d places. The least number of comparators in a network that sorts every sequence obtained in this way is n−1 for d = 1, n−1+⌊(n−1)/2⌋ for d = 2, and 2n−3 for every d ≥ 3. The same holds if two elements at distance at most d are exchanged instead. The proof is in the text; computations for small n are checks only, and nothing is in Lean. One review by OpenAI Codex, of a working note and not blind, found the theorem proved; the corrections made afterwards and the English text were not reviewed. The full papers of Schimmler and Starke (1989) and of Stachowiak (2000, 2003) could not be read and may contain a part of the theorem, in particular the value 2n−3; novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-082-v1",
     "updated": "2026-12-26T00:50:14Z",
     "path": "discrete/papers/extremal-word-waiting-times/",

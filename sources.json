@@ -170,7 +170,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7012446b7e7f089e76b03446626b4c28f422c4de",
+      "commit": "b027a53be75a34741d82f0ccc3e9bd59ab177f70",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -634,6 +634,18 @@
           "dir": "extremal-word-waiting-times",
           "number": "AMR-2026-082",
           "label": "N59",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "comparator-networks-one-displaced-element",
+          "number": "AMR-2026-083",
+          "label": "N60",
+          "formal": "None. Nothing in this report is formalized."
+        },
+        {
+          "dir": "power-law-reversible-reaction-steady-states",
+          "number": "AMR-2026-086",
+          "label": "N61",
           "formal": "None. Nothing in this report is formalized."
         }
       ]
