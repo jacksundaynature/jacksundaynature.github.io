@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2026-101-v1",
+    "updated": "2026-12-26T03:07:00Z",
+    "path": "discrete/papers/degeneracy-symmetric-difference-not-awesome/",
+    "title": "AMR-2026-101 version 1: degeneracy and symmetric difference of graphs are not weakly awesome",
+    "summary": "New report. For every k there is a graph in which every induced subgraph H has degeneracy at most 2ω(H) and symmetric difference at most 4ω(H), while the independence variants of the two parameters are at least k and k − 2. So neither parameter is weakly awesome or awesome in the sense of Bešter Štorgel, Dallard, Lozin, Milanič and Zamaraev (arXiv:2511.05285). That degeneracy is not awesome was announced in 2023 as a theorem of Girão, McCarty, Steiner and Wiederrecht; no published proof was found. The report also has three artificial basic hyperparameters that are weakly awesome but not awesome. The construction in the text and one of the three examples are by OpenAI Codex, which also reviewed the text and found it correct; two small additions were made afterwards and not reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-097-v1",
+    "updated": "2026-12-26T03:07:00Z",
+    "path": "discrete/papers/graph-order-25-domination-self-centred/",
+    "title": "AMR-2026-097 version 1: a graph of order 25 that contradicts a conjecture on domination",
+    "summary": "New report. A graph with 25 vertices such that it and its complement have radius and diameter 2, and its domination number is 6. This contradicts a conjecture of Arumugam, Hegde and Kulamarva. The conjecture was refuted before, for large graphs, by T. Newton (2026) from a theorem of Al-Yakoob and Tuza (2002). The paper of Meierling and Volkmann (2014) on the subject could not be read and may contain an example of the same kind. The example is also checked in Lean. One review, not blind, found the example and the proofs correct; the changes made afterwards were not reviewed again, and the reviewer did not run Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-096-v1",
+    "updated": "2026-12-26T03:07:00Z",
+    "path": "discrete/papers/grundy-packing-well-covered-trees/",
+    "title": "AMR-2026-096 version 1: packing chromatic and Grundy packing chromatic numbers of well-covered trees",
+    "summary": "New report. Gözüpek and Peterin asked whether the packing chromatic number and the Grundy packing chromatic number are equal for all well-covered graphs. They are not, and the difference is unbounded for well-covered trees. Among the well-covered trees equality holds only for the paths with 1, 2 and 4 vertices. The two numbers also differ for the corona of every connected graph that is not complete and has radius at most 6 or at most 14 vertices. The first counterexample and the case of 14 vertices are by OpenAI Codex. Two reviews by Codex, not blind, found the proofs they covered correct; one further sufficient condition was not reviewed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-100-v1",
     "updated": "2026-12-26T02:44:00Z",
     "path": "discrete/papers/tree-independence-plus-one/",
@@ -11,7 +32,7 @@
     "updated": "2026-12-26T02:44:00Z",
     "path": "discrete/papers/potts-product-image-convexity/",
     "title": "AMR-2026-098 version 1: the product image of belief propagation for the antiferromagnetic Potts model",
-    "summary": "New report. For the antiferromagnetic Potts model with q colours, degree d and parameter β, the outputs of belief propagation on product measures form a convex set for 0 < β < 1 if and only if q ≤ 3, and for β = 0 if and only if q ≤ 3 or d ≥ q − 1. This answers Question 4 of Liu, Mani and Pernice (arXiv:2411.06541). For q ≥ 3 and β < 1 there are no universal fields that are defined for every input, not even random ones. Special cases, among them q = 4 and d = 2, are in two earlier Zenodo records, by Zixuan He and by DannyExperiments. That the set is not convex for q ≥ 4 is also proved in Lean, the rest is not. One review by Codex, not blind, found both theorems and all proofs correct; the corrections made afterwards were not reviewed, except for one replaced proof step. A second review found the Lean statements adequate; the reviewer did not run Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+    "summary": "New report. For the antiferromagnetic Potts model with q colours, degree d and parameter β, the outputs of belief propagation on product measures form a convex set for 0 < β < 1 if and only if q ≤ 3, and for β = 0 if and only if q ≤ 3 or d ≥ q − 1. This answers Question 4 of Liu, Mani and Pernice (arXiv:2411.06541). For q ≥ 3 and β < 1 there are no universal fields that are defined for every input, not even random ones. Special cases, among them q = 4 and d = 2, are in two earlier Zenodo records, by Zixuan He and by DannyExperiments. That the set is not convex for q ≥ 4 (for β = 0 if d ≤ q − 2) is also proved in Lean, the rest is not. One review by Codex, not blind, found both theorems and all proofs correct; the corrections made afterwards were not reviewed, except for one replaced proof step. A second review found the Lean statements adequate; the reviewer did not run Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
   },
   {
     "id": "AMR-2026-080-v1",
