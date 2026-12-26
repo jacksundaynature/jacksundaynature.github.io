@@ -703,6 +703,18 @@
           "formal": "None. Nothing in this report is formalized."
         }
       ]
+    },
+    "baseball": {
+      "repo": "jacksundaynature/baseball-bunt-attempts",
+      "commit": "9386d8a95cc8247716c850838b24b255a723ca3c",
+      "papers": [
+        {
+          "dir": "bunt-attempts",
+          "number": "AMR-2026-080",
+          "label": "B1",
+          "formal": "None. Nothing in this report is formalized."
+        }
+      ]
     }
   }
 }

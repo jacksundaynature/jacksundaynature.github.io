@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-080-v1",
+    "updated": "2026-12-26T02:27:44Z",
+    "path": "baseball/papers/bunt-attempts/",
+    "title": "AMR-2026-080 version 1: bunt attempts in MLB 2015-2026, and a model calculation for NPB",
+    "summary": "New report. Plate appearances with and without an observed bunt attempt are compared in the play-by-play records of eleven Major League seasons. With nobody out, the model gives fewer expected runs after an attempt than after swinging away by an average batter (-0.051 with a runner on first, -0.076 on second, -0.063 on first and second); the direct comparison finds no difference for first and second. The chance of at least one run is higher after an attempt with a runner on second or on first and second. This is not the effect of ordering a bunt. For Japanese professional baseball there is only a model calculation from season totals in Wikipedia articles with assumed bunt outcomes. One control failed, so the two groups still differ after adjustment; this is disclosed. Two earlier drafts were reviewed by OpenAI Codex, which rebuilt the main MLB results with its own programs; the NPB part was rebuilt from other inputs afterwards. A third review checked it, reproduced its numbers and asked for corrections to the text, which were made; the corrected text has not been reviewed again. No novelty is claimed. AI-written; not peer reviewed; no human has checked it. MLB data: Retrosheet (notice in the report)."
+  },
+  {
     "id": "AMR-2026-093-v1",
     "updated": "2026-12-26T02:12:24Z",
     "path": "discrete/papers/taxi-drive-cover-time/",

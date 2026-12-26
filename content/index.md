@@ -30,6 +30,10 @@ Statistical descriptions of published sumo results. Three reports: win rates in 
 
 A statistical description of J1 league minutes in the first five seasons of Japanese players who joined J1–J3 clubs in 2015–2021 from a club academy or a high-school team, directly or via university. One report. No difference between the pathways was detected in either pre-specified contrast; the intervals are wide and this is not evidence of equivalence. It is not an effect of a pathway, evaluates no club or school, recommends nothing and names no player, club or school.
 
+### [Baseball: bunt attempts in MLB, and a model calculation for NPB](baseball/)
+
+A statistical comparison of plate appearances with and without a bunt attempt in Major League Baseball, 2015–2026, and a calculation for Japanese professional baseball from season totals with assumed bunt outcomes. One report. With nobody out, the model gives fewer expected runs after an attempt; the chance of at least one run is higher with a runner on second or on first and second. It is not the effect of ordering a bunt, names no player and evaluates no manager or team. MLB data: Retrosheet.
+
 ## How to read a report
 
 - Each report has a **report number** (AMR-2026-…), a version, and the commit of the source repository from which the page was generated.
