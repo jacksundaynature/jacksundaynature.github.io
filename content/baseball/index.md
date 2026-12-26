@@ -4,7 +4,7 @@ When is a bunt attempt followed by more, or by fewer, runs than swinging away? T
 
 **Status.** AI-produced; earlier drafts reviewed by an AI system of a different model family, which rebuilt the main MLB results from the raw files with its own programs (verdicts: needs fix, needs fix; the second for one mislabelled quantity); the NPB part was rebuilt from other inputs afterwards. A third review checked it, reproduced its numbers and asked for corrections to the text, which were made; the corrected text has not been reviewed again. The report is not peer reviewed; no human has verified any computation. The comparison is between plate appearances with and without an observed bunt offer. It is not the effect of ordering a bunt. The report names no player, evaluates no manager, team or league, and claims no novelty. Source repository: [{{repo:baseball}}]({{repo:baseball}}), pages generated from commit `{{commit:baseball}}`.
 
-> The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at "www.retrosheet.org".
+> The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at "[www.retrosheet.org](https://www.retrosheet.org)".
 
 That notice applies to the MLB data. The NPB inputs are team totals computed from Japanese Wikipedia articles, by their contributors, under CC BY-SA 4.0. The official site npb.jp is not used, because it forbids secondary use of its information. Details are in the [notices of the repository]({{repo:baseball}}/blob/main/THIRD_PARTY_NOTICES.md).
 

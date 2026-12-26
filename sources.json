@@ -736,7 +736,7 @@
     },
     "baseball": {
       "repo": "jacksundaynature/baseball-bunt-attempts",
-      "commit": "9386d8a95cc8247716c850838b24b255a723ca3c",
+      "commit": "6ebb6c9620cea796b9fdd5f5caf2bb29b468b78d",
       "papers": [
         {
           "dir": "bunt-attempts",

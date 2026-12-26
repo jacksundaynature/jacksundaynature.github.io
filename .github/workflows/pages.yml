@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils fonts-stix
+      - run: sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils fonts-stix fonts-noto-cjk
       - run: pandoc --version | head -1
       - run: python3 build.py _site --pdf
       - uses: actions/upload-pages-artifact@v3
