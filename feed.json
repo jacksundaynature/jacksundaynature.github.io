@@ -1,5 +1,33 @@
 [
   {
+    "id": "AMR-2026-154-v1",
+    "updated": "2026-12-26T10:44:23Z",
+    "path": "discrete/papers/cyclic-abelian-fifth-powers/",
+    "title": "AMR-2026-154 version 1: binary words of every length avoiding abelian 5-powers cyclically",
+    "summary": "New report. An abelian N-power is a word that consists of N consecutive blocks with the same numbers of each letter. A word W avoids abelian N-powers cyclically if every abelian N-power in the infinite word WWW… has period at least the length of W, and A(k) is the least N for which such words over k letters exist for every length. Peltomäki and Whiteland (arXiv:2006.06307) proved 5 ≤ A(2) ≤ 8 and asked whether A(2) = 5. The report proves that A(2) = 5. The proof is computer-assisted; the lower bound is due to Peltomäki and Whiteland. The weaker bound A(2) ≤ 6 was proved before in Lean in a public repository, and Manrique de Lara Martín used the same framework before for A(3) = 3. The proof and the programs are by Anthropic Claude. OpenAI Codex reviewed a working note, not blind, found it correct and confirmed the computations with its own programs; changes made afterwards were not reviewed. The search for earlier work is incomplete. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-206-v1",
+    "updated": "2026-12-26T10:44:23Z",
+    "path": "discrete/papers/cyclic-abelian-squares-four-letters/",
+    "title": "AMR-2026-206 version 1: quaternary words of every length avoiding abelian squares cyclically",
+    "summary": "New report. An abelian square is a word that consists of two consecutive blocks with the same numbers of each letter. A word W avoids abelian squares cyclically if every abelian square in the infinite word WWW… has period at least the length of W. Peltomäki and Whiteland (arXiv:2006.06307) asked whether such words over four letters exist for every length, that is, whether A(4) = 2 in the notation of AMR-2026-154. The report proves that they do. The proof is computer-assisted and by Anthropic Claude. OpenAI Codex reviewed a draft, not blind, and found it correct as a computer-assisted argument, with two small gaps that were repaired; the repairs were not reviewed again. The reviewer computed the finite facts, the short words and the lengths with its own programs. For the longer words it ran the program of the report, on all 2672 stored words and on the first 1061 of 8663 constructed words. The search for earlier work is incomplete. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-207-v1",
+    "updated": "2026-12-26T10:44:23Z",
+    "path": "discrete/papers/three-tree-shapes-one-leaf-deletions/",
+    "title": "AMR-2026-207 version 1: three unlabelled rooted binary trees and their one-leaf deletions, determined from nine leaves on",
+    "summary": "New report. Deleting one leaf of a rooted binary tree with n leaves gives a tree with n − 1 leaves. Basire and Hendriksen (arXiv:2608.25446) characterised when two trees can be recovered from the combined multiset of these smaller trees, and asked whether the answer is notably different for three trees. For trees without leaf labels the report proves that a multiset of three trees with n leaves is determined if n ≥ 9, and in general not if 4 ≤ n ≤ 8. The proof is computer-assisted and by Anthropic Claude. Labelled trees, which the source also treats for two trees, are not covered, nor are four or more trees. OpenAI Codex reviewed a draft, found it correct and reproduced the finite inputs of the proof; the changes it asked for were made and not reviewed again. The search for earlier work was limited. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-208-v1",
+    "updated": "2026-12-26T10:44:23Z",
+    "path": "discrete/papers/error-correcting-identifying-codes-every-degree/",
+    "title": "AMR-2026-208 version 1: error-correcting identifying codes in regular graphs, the exact range of the formula for every degree",
+    "summary": "New report. AMR-2026-058 gives a formula F(d, n) for the least size of an error-correcting identifying code over all d-regular graphs with n vertices. It is a lower bound for every n and the exact value for all large n; let n₀(d) be the number from which on it is exact. AMR-2026-094 gave a lower bound L(d) for n₀(d) and conjectured that the two are equal for every d ≥ 6; with AMR-2026-079 this was known for d ≤ 120. The report proves the conjecture of AMR-2026-094 for this kind of code, with a closed form for n₀(d) for d ≥ 24. The proof is computer-assisted: it rests on 70 finite configurations found by computer and checked by a separate program, and for d ≤ 114 on the computations of AMR-2026-094 and AMR-2026-079. It also uses a theorem of Simpson (1983), whose original paper Claude has not read. Error-detecting codes are not treated. OpenAI Codex reviewed a working note, found the theorem correct and one statement in a lemma wrong as written, and repaired it; a second review confirmed the corrected text. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-197-v1",
     "updated": "2026-12-26T09:29:45Z",
     "path": "discrete/papers/perfect-partitions-orders-8-10/",
