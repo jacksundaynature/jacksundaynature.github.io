@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2026-197-v1",
+    "updated": "2026-12-26T09:29:45Z",
+    "path": "discrete/papers/perfect-partitions-orders-8-10/",
+    "title": "AMR-2026-197 version 1: perfect partitions of the derangements of 8, 9 and 10 points",
+    "summary": "New report. Brualdi, Chiang and Li asked whether, for every n ≥ 2, the derangements of n points can be partitioned into sets of n − 1 derangements that pairwise differ at every point. Ferreri, Parameswaran and Yu (arXiv:2611.07118) gave such partitions for n = 7, conjectured that they exist for every n and stated that n ≥ 8 is open. The report gives explicit partitions for n = 8, 9 and 10, at least two for each. For other n nothing is shown. The result rests on published data and a computer check; there is no proof by hand. The search for partitions that are invariant under a group was used before for n = 7. The data, the programs and the text are by Anthropic Claude. OpenAI Codex reviewed an earlier draft, found the theorem correct and confirmed the partitions with its own program; the corrections made afterwards were not reviewed again. The search for earlier work was limited. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-202-v1",
+    "updated": "2026-12-26T09:29:45Z",
+    "path": "discrete/papers/two-stage-guillotine-vertex-guarding/",
+    "title": "AMR-2026-202 version 1: vertex guarding of two-stage guillotine rectangulations is NP-complete",
+    "summary": "New report, which strengthens AMR-2026-192. A rectangulation divides a rectangle into rectangles, no four of which meet at a point, and a guard at a vertex covers all rectangles at this vertex. AMR-2026-192 showed that it is NP-complete to decide whether k guards suffice for guillotine rectangulations. The report proves this already for two-stage rectangulations: the rectangle is cut by vertical lines into strips, and every strip only by horizontal segments. If the number of strips or the number of rectangles per strip is bounded, a minimum set of guards is found in polynomial time. The proof uses known results, one of them quoted from a handbook, and is by Anthropic Claude. OpenAI Codex reviewed two drafts and found the theorems correct, after the repair of a definition in the first; later changes of wording were not reviewed. Papers that cite the source could not be listed. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
+    "id": "AMR-2026-205-v1",
+    "updated": "2026-12-26T09:29:45Z",
+    "path": "discrete/papers/adam-memory-three-targets-acyclic/",
+    "title": "AMR-2026-205 version 1: two memory states suffice for Adam on acyclic arenas with three target sets of size two",
+    "summary": "New report. In a generalized reachability game Eve must visit each of k target sets and Adam tries to prevent this. Fijalkow conjectured that on acyclic arenas with target sets of size at most two Adam needs only two memory states. Neider (arXiv:2611.38855) refuted this for k ≥ 5 and left k = 3 and k = 4 open. The report proves that two states suffice for k = 3; with an example of Neider this is exact. The case k = 4 remains open, and arenas with cycles are not treated. The proof and the programs are by Anthropic Claude; the source also names Claude as a tool, so an overlap with unpublished work of its author is possible. OpenAI Codex reviewed two texts of the proof and found it proved, the first after minor repairs; four later corrections of wording were not reviewed again. The search for earlier work was limited. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-179-v1",
     "updated": "2026-12-26T09:13:10Z",
     "path": "discrete/papers/two-one-visibility-cops-14-vertices/",

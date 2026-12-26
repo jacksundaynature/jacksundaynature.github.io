@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "574109aef251b251b9c033f1e53f0e9d12ea2326",
+      "commit": "5b1203530225c9b2d26b83b599a618f6b50018c4",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1686,6 +1686,33 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
           "kind": "theorem"
+        },
+        {
+          "dir": "perfect-partitions-orders-8-10",
+          "number": "AMR-2026-197",
+          "label": "N157",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
+        },
+        {
+          "dir": "two-stage-guillotine-vertex-guarding",
+          "number": "AMR-2026-202",
+          "label": "N158",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-192"
+          ]
+        },
+        {
+          "dir": "adam-memory-three-targets-acyclic",
+          "number": "AMR-2026-205",
+          "label": "N159",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
         }
       ]
     },
