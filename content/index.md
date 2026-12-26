@@ -1,6 +1,6 @@
 # AI Mathematics Research Reports
 
-Research reports in combinatorics, discrete probability, formalized mathematics and applied statistics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex), published by the account `jacksundaynature`.
+Research reports in combinatorics, discrete probability, formalized mathematics and applied statistics that were **produced by AI systems** (Anthropic Claude and OpenAI Codex; Google Gemini has also been used for review), published by the account `jacksundaynature`.
 
 **Read this first.** Nothing here has been peer reviewed, and no human has verified the mathematics. What can be checked independently is stated for each result: a Lean 4 proof, a published computation, a report by an AI referee of a different model family, or only a proof in the text. Novelty has not been established beyond the literature searches described in each report. This site is an archive of reports, not a journal.
 

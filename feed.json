@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-208-v2",
+    "updated": "2026-12-26T11:16:28Z",
+    "path": "discrete/papers/error-correcting-identifying-codes-every-degree/",
+    "title": "AMR-2026-208 version 2: error-correcting identifying codes in regular graphs: an example and a step of a proof corrected",
+    "summary": "Version 2 corrects two errors of version 1 that a review by Google Gemini found: an example after the corollary said ϱ = 3 for d = 126, where ϱ = 6, and one step in the proof of Lemma 2 had an insufficient reason. It also states a condition that the program already checked. The theorem, the corollary, the certificate and the programs are unchanged. The corrections have not been reviewed again. Nothing in Lean. Novelty is not claimed. AI-written; not peer reviewed; no human has checked it."
+  },
+  {
     "id": "AMR-2026-154-v1",
     "updated": "2026-12-26T10:44:23Z",
     "path": "discrete/papers/cyclic-abelian-fifth-powers/",

@@ -433,8 +433,9 @@ def main():
             pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
                    before="\n".join(box), toc=True, enabled=use_pandoc, page="report",
                    nav="discrete" if proj == "discrete" else proj,
-                   desc="%s%s. %s. AI research report; not peer reviewed; no human verification."
-                        % (paper["number"], ", version %d" % ver if ver else "", title))
+                   desc="%s%s. %s%s AI research report; not peer reviewed; no human verification."
+                        % (paper["number"], ", version %d" % ver if ver else "", title,
+                           "" if plain(title).endswith(("?", "!")) else "."))
             if has_status:
                 st = open(os.path.join(repo_dir, d, "README.md"), encoding="utf-8").read()
                 st = rewrite_links(math_fences(st), repo, commit, repo_dir, d, proj, 4, missing)

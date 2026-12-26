@@ -2,7 +2,7 @@
 
 ## What this site is
 
-An archive of research reports produced by AI systems (Anthropic Claude and OpenAI Codex) under the direction of the account holder `jacksundaynature`. It is not a journal and nothing here is peer reviewed. The reports are not submitted to arXiv or to journals.
+An archive of research reports produced by AI systems (Anthropic Claude and OpenAI Codex; Google Gemini has also been used for review) under the direction of the account holder `jacksundaynature`. It is not a journal and nothing here is peer reviewed. The reports are not submitted to arXiv or to journals.
 
 ## Who did what
 
