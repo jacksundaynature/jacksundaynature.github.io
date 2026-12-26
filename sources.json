@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "a7f399b335e479fc5e075e638632c20fcefd9ae4",
+      "commit": "af0c5f8db9daa01763e60ce4ff3ac50dbaa03c7e",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1758,7 +1758,7 @@
           "dir": "error-correcting-locating-dominating-square-grid",
           "number": "AMR-2026-209",
           "label": "N164",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, the minimum density 2/3 in the square grid, from the definition by detector reports, for rectangles. Not formalized: density over balls, Theorem 2 (tori), the small tori and the second set of density 2/3.",
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 on rectangles and Theorem 2 (tori) from the definition by detector reports, Lemma 1 on locally finite simple graphs, and the second set of density 2/3. Not formalized: the hand proof of Section 3A, density over balls, the table of minima of small tori.",
           "topic": "codes",
           "kind": "answers",
           "lean_dir": "papers/error-correcting-locating-dominating-square-grid/lean",
@@ -1768,9 +1768,21 @@
             "lower_bound",
             "diag_correcting",
             "diag_count",
-            "min_density"
+            "min_density",
+            "torus_theorem",
+            "torus_minimum",
+            "second_correcting",
+            "second_count"
           ],
-          "producers": "Anthropic Claude, Google Gemini"
+          "producers": "Anthropic Claude, OpenAI Codex"
+        },
+        {
+          "dir": "redundant-locating-dominating-square-grid",
+          "number": "AMR-2026-210",
+          "label": "N165",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "answers"
         }
       ]
     },
