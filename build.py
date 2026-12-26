@@ -78,17 +78,76 @@ def rewrite_links(text, repo, commit, repo_dir, file_dir, proj, depth, missing):
     return LINK.sub(sub, text)
 
 
+def esc(x):
+    return html.escape(x, quote=True)
+
+
+def inline(text):
+    """A title as HTML: formulas become the spans that MathJax reads, backticks become code."""
+    out = []
+    for i, part in enumerate(re.split(r"\$`?([^$`]+)`?\$", text)):
+        if i % 2:
+            out.append('<span class="math inline">\\(%s\\)</span>' % html.escape(part, quote=False))
+        else:
+            out.append(re.sub(r"`([^`]+)`", r"<code>\1</code>", html.escape(part, quote=False)))
+    return "".join(out)
+
+
+def plain(text):
+    return re.sub(r"\$`?([^$`]+)`?\$", r"\1", text).replace("`", "")
+
+
+def lean_status(paper):
+    if "lean" in paper:
+        return paper["lean"]
+    f = paper.get("formal", "")
+    if f.startswith("None"):
+        return "none"
+    if f.startswith("The main theorems are proved"):
+        return "main"
+    return "partial"
+
+
 def versions(text):
     v = [int(x) for x in re.findall(r"^(?:20\d\d-\d\d-\d\d) \(version (\d+)", text, re.M)]
     d = re.findall(r"^(20\d\d-\d\d-\d\d)\b", text, re.M)
     return (max(v) if v else None), (max(d) if d else None)
 
 
+# Topics of the Discrete notes, in the order shown.  A report names its topic in sources.json.
+TOPICS = [
+    ("words", "Words, sequences and codes", "Subsequences, patterns, universal cycles, suffixient sets and additive codes."),
+    ("trees", "Trees and phylogenetics", "Balance indices, universal trees, common subtrees and histories of trees."),
+    ("codes", "Identifying codes and domination", "Sets of vertices that locate, separate or dominate."),
+    ("graphs", "Graph theory", "Spectra, colorings, width parameters, tokens and temporal graphs."),
+    ("processes", "Random processes on graphs", "Colonization, rumour spreading, walks and cover times."),
+    ("games", "Games and discrete dynamics", "Subtraction games, pursuit games and rules acting on words and walks."),
+    ("geometry", "Packings and geometry", "Packings of bars, finite planes, visibility and convexity."),
+    ("extremal", "Extremal and additive combinatorics", "Sumsets, matrices, Ramsey, Schur and Zarankiewicz numbers."),
+    ("choice", "Social choice, fair division and matching", "Voting, allocation of goods and chores, and matching."),
+    ("models", "Algorithms, algebra and statistical models", "Sorting and packing, matroids, causal and probabilistic models."),
+]
+TOPIC_NAME = {k: v for k, v, _ in TOPICS}
+# Rough labels given by the site.  "partial" is used in case of doubt.
+KINDS = [
+    ("answers", "answers a question", "a question or conjecture stated elsewhere is decided in full; the report says in which reading"),
+    ("counterexample", "counterexample", "a conjecture or statement made elsewhere is disproved"),
+    ("theorem", "theorem", "a complete result that is not in the form of an answer to a published question"),
+    ("partial", "partial", "part of a question; cases remain open"),
+    ("computation", "computation", "mainly a finite computation"),
+    ("exposition", "exposition", "mainly writes out what follows from known work"),
+]
+KIND_NAME = {k: v for k, v, _ in KINDS}
+LEAN_NAME = {"main": "main theorems", "partial": "partly", "none": "none"}
+LEAN_LONG = {"main": "main theorems in Lean", "partial": "partly in Lean", "none": "not in Lean"}
+
 PDFS = []           # (html file, pdf file, report number)
+CFG_TITLES = {"a369713": "Factorization posets", "scoring": "Scoring", "kneser": "Kneser graphs", "sumo": "Sumo",
+              "soccer": "Soccer", "baseball": "Baseball", "discrete": "Discrete notes"}
 PAGES = []          # (path on the site, title, description) of every page written
 
 
-def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=""):
+def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc="", page="page", nav=""):
     os.makedirs(os.path.dirname(out_file), exist_ok=True)
     path = os.path.relpath(os.path.dirname(out_file), OUT).replace(os.sep, "/")
     path = "" if path == "." else path + "/"
@@ -97,12 +156,16 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=
     if not enabled:
         open(out_file, "w", encoding="utf-8").write(md)
         return
+    if 'class="math ' in md or 'class="math ' in before:      # formulas in generated HTML: make pandoc load MathJax
+        md += '\n\n<span hidden="hidden">$0$</span>\n'
     tmp = out_file + ".before"
     open(tmp, "w", encoding="utf-8").write(before)
     cmd = ["pandoc", "-f", "gfm+tex_math_dollars", "-t", "html5", "--mathjax=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js", "--standalone",
            "--template", os.path.join(HERE, "template.html"), "-M", "pagetitle=" + title,
            "-V", "root=" + ("../" * depth or "./"), "-V", "canonical=" + CFG["site"] + path,
-           "-V", "description=" + desc, "--include-before-body", tmp, "-o", out_file]
+           "-V", "description=" + desc, "-V", "page=" + page, "--include-before-body", tmp, "-o", out_file]
+    if nav:
+        cmd += ["-V", "nav-" + nav + "=true"]
     if toc:
         cmd += ["--toc", "--toc-depth=2"]
     subprocess.run(cmd, input=md.encode("utf-8"), check=True)
@@ -163,40 +226,183 @@ def main():
     os.makedirs(out)
     work = out + ".src"
     problems, index_rows = [], {}
+    meta, texts = {}, {}
 
     for proj, p in CFG["projects"].items():
         repo, commit = p["repo"], p["commit"]
         if src:
-            repo_dir = os.path.join(src, proj)
+            p["_dir"] = os.path.join(src, proj)
         else:
-            repo_dir = os.path.join(work, proj)
-            fetch(repo, commit, repo_dir)
+            p["_dir"] = os.path.join(work, proj)
+            fetch(repo, commit, p["_dir"])
+        for paper in p["papers"]:
+            num = paper["number"]
+            text = open(os.path.join(p["_dir"], "papers", paper["dir"], "paper.md"), encoding="utf-8").read()
+            text = "\n".join(l for l in text.split("\n") if not l.startswith("Rendering note:"))
+            text = old_form(text)
+            texts[num] = text
+            dates = re.findall(r"^(20\d\d-\d\d-\d\d)\b", text, re.M)
+            ver, date = versions(text)
+            meta[num] = {"num": num, "proj": proj, "dir": paper["dir"],
+                         "title": re.search(r"^# (.+)$", text, re.M).group(1).strip(),
+                         "version": ver, "date": date, "first": min(dates) if dates else None,
+                         "topic": paper.get("topic"), "kind": paper.get("kind"),
+                         "lean": lean_status(paper), "follows": paper.get("follows", [])}
+            if proj == "discrete" and (meta[num]["topic"] not in TOPIC_NAME or meta[num]["kind"] not in KIND_NAME):
+                problems.append("%s: missing or unknown topic/kind in sources.json" % num)
+    if problems:
+        sys.exit("\n".join(problems))
+    followed = {}
+    for m in meta.values():
+        for n in m["follows"]:
+            if n not in meta:
+                problems.append("%s follows an unknown report %s" % (m["num"], n))
+            followed.setdefault(n, []).append(m["num"])
+    groups = {}
+    for m in meta.values():
+        groups.setdefault(m["topic"] or m["proj"], []).append(m)
+    for g in groups.values():
+        g.sort(key=lambda m: m["num"])
+    claims = dict((m.group(2), m.group(1)) for m in re.finditer(
+        r"^- (\*\*(AMR-\d{4}-\d+)\.\*\* .*)$",
+        open(os.path.join(HERE, "content", "discrete", "claims.md"), encoding="utf-8").read(), re.M))
+    for m in meta.values():
+        if m["proj"] == "discrete" and m["num"] not in claims:
+            problems.append("%s: no paragraph in content/discrete/claims.md" % m["num"])
+    for n in claims:
+        if n not in meta:
+            problems.append("claims.md has a paragraph for an unknown report " + n)
+
+    def href(n, root):
+        m = meta[n]
+        if root == "../" and m["proj"] == "discrete":      # from discrete/index.html
+            return "papers/%s/" % m["dir"]
+        return "%s%s/papers/%s/" % (root, m["proj"], m["dir"])
+
+    def numlinks(nums, root):
+        return ", ".join('<a href="%s" title="%s">%s</a>' % (href(n, root), esc(plain(meta[n]["title"])), n) for n in nums)
+
+    def tags(m, long=False):
+        out = []
+        if m["kind"]:
+            out.append('<span class="tag kind-%s">%s</span>' % (m["kind"], KIND_NAME[m["kind"]]))
+        if m["lean"] != "none" or long:
+            out.append('<span class="tag lean-%s">%s</span>' % (m["lean"], LEAN_LONG[m["lean"]]))
+        return "".join(out)
+
+    def table(rows, root):
+        out = ['<table class="reports">', "<thead><tr><th><abbr title=\"Report number AMR-2026-nnn\">AMR</abbr></th><th>Title</th><th>Result</th><th>Lean</th><th>Dated</th></tr></thead>", "<tbody>"]
+        for m in rows:
+            fol = '<span class="follows">follows %s</span>' % numlinks(m["follows"], root) if m["follows"] else ""
+            out.append('<tr data-topic="%s" data-kind="%s" data-lean="%s"><td class="num">%s</td>'
+                       '<td class="title"><a href="%s">%s</a>%s</td><td class="res"><span class="tag kind-%s">%s</span></td>'
+                       '<td class="lean lean-%s"><span class="lbl">Lean: </span>%s</td><td class="date">%s%s</td></tr>'
+                       % (m["topic"], m["kind"], m["lean"], m["num"][-3:], href(m["num"], root), inline(m["title"]), fol,
+                          m["kind"], KIND_NAME[m["kind"]], m["lean"], LEAN_NAME[m["lean"]], m["date"] or "",
+                          ' <span class="ver">v%d</span>' % m["version"] if m["version"] and m["version"] > 1 else ""))
+        out += ["</tbody>", "</table>"]
+        return "\n".join(out)
+
+    def discrete_list():
+        def buttons(name, label, items):
+            b = ['<button type="button" data-f="%s" data-v="" aria-pressed="true">all</button>' % name]
+            b += ['<button type="button" data-f="%s" data-v="%s" aria-pressed="false">%s</button>' % (name, k, v) for k, v in items]
+            return '<div class="fgroup" role="group" aria-label="%s"><span class="flabel">%s</span>%s</div>' % (label, label, "".join(b))
+        used = set(m["kind"] for m in meta.values() if m["proj"] == "discrete")
+        out = ['<details class="filters" hidden><summary>Search and filter</summary>',
+               '<p class="search"><label for="q">Search number or title</label> <input id="q" type="search" autocomplete="off"></p>',
+               buttons("topic", "Topic", [(k, v) for k, v, _ in TOPICS]),
+               buttons("kind", "Result", [(k, v) for k, v, _ in KINDS if k in used]),
+               buttons("lean", "Lean", [("partial", "partly"), ("none", "none")]),
+               '<p class="count" role="status" aria-live="polite"></p>', "</details>",
+               '<details class="legend"><summary>What the result labels mean</summary><dl>']
+        out += ["<dt>%s</dt><dd>%s</dd>" % (v, d) for k, v, d in KINDS if k in used]
+        out += ["</dl><p>The labels are a rough guide written by AI systems and were not reviewed. What a report claims is what its text says.</p></details>"]
+        out.append('<ul class="topicnav">' + "".join(
+            '<li><a href="#%s">%s</a> <span class="n">%d</span></li>' % (k, v, len(groups.get(k, []))) for k, v, _ in TOPICS) + "</ul>")
+        for k, v, _ in TOPICS:
+            out += ['<section class="group" data-topic="%s">' % k, '<h2 id="%s">%s</h2>' % (k, v),
+                    '<p class="more"><a href="topics/%s/">What these %d reports claim</a></p>' % (k, len(groups.get(k, []))),
+                    table(groups.get(k, []), "../"), "</section>"]
+        return "\n".join(out)
+
+    feed = json.load(open(os.path.join(HERE, "feed.json"), encoding="utf-8"))
+
+    def recent():
+        out, seen = ['<ol class="recent">'], set()
+        by_path = {"%s/papers/%s/" % (m["proj"], m["dir"]): m for m in meta.values()}
+        for e in feed:
+            m = by_path.get(e["path"])
+            if m is None or e["path"] in seen:
+                continue
+            seen.add(e["path"])
+            where = TOPIC_NAME[m["topic"]] if m["topic"] else CFG_TITLES[m["proj"]]
+            out.append('<li><span class="when">%s</span><a href="%s">%s</a><span class="sub">%s%s · %s</span></li>'
+                       % (e["updated"][:10], e["path"], inline(m["title"]), m["num"],
+                          ", version %d" % m["version"] if m["version"] and m["version"] > 1 else "", where))
+            if len(seen) == 10:
+                break
+        out.append("</ol>")
+        return "\n".join(out)
+
+    def stats():
+        d = sum(1 for m in meta.values() if m["proj"] == "discrete")
+        lean = sum(1 for m in meta.values() if m["lean"] != "none")
+        return ('<dl class="stats"><div><dt>reports</dt><dd>%d</dd></div><div><dt>with some or all of it in Lean 4</dt><dd>%d</dd></div>'
+                '<div><dt>in Discrete notes</dt><dd>%d</dd></div></dl>') % (len(meta), lean, d)
+
+    def topic_index(root):
+        return '<ul class="topics">' + "".join(
+            '<li><a href="%sdiscrete/topics/%s/">%s</a><span class="n">%d</span><span class="sub">%s</span></li>'
+            % (root, k, v, len(groups.get(k, [])), d) for k, v, d in TOPICS) + "</ul>"
+
+    for proj, p in CFG["projects"].items():
+        repo, commit = p["repo"], p["commit"]
+        repo_dir = p["_dir"]
         rows = []
         for paper in p["papers"]:
             d = "papers/" + paper["dir"]
-            text = open(os.path.join(repo_dir, d, "paper.md"), encoding="utf-8").read()
-            text = "\n".join(l for l in text.split("\n") if not l.startswith("Rendering note:"))
-            text = old_form(text)
-            title = re.search(r"^# (.+)$", text, re.M).group(1).strip()
-            ver, date = versions(text)
+            m = meta[paper["number"]]
+            text, title, ver, date = texts[m["num"]], m["title"], m["version"], m["date"]
             missing = []
             depth = 3
             body = rewrite_links(math_fences(text), repo, commit, repo_dir, d, proj, depth, missing)
             has_status = os.path.exists(os.path.join(repo_dir, d, "README.md"))
             gh = "https://github.com/%s/blob/%s/%s" % (repo, commit, d)
-            box = ['<aside class="meta"><dl>',
-                   "<dt>Report</dt><dd>%s</dd>" % paper["number"],
-                   "<dt>Status</dt><dd>AI research report; not peer reviewed; no human has verified it</dd>",
-                   "<dt>Version</dt><dd>%s%s</dd>" % ("version %d" % ver if ver else "see the dates below the title",
-                                                     ", last dated %s" % date if date else ""),
-                   '<dt>Source</dt><dd><a href="%s/paper.md">paper.md</a> at commit <code>%s</code> of <code>%s</code></dd>'
-                   % (gh, commit[:7], repo)]
-            if has_status:
-                box.append('<dt>Evidence</dt><dd><a href="status/">status, reproduction and (where present) the ledger of statements</a></dd>')
             tag = "v%d" % ver if ver else (date or "undated")
             pdf_name = "%s-%s.pdf" % (paper["number"], tag)
-            box.append('<dt>PDF</dt><dd><a href="%s">%s</a> (this version, generated from the same commit)</dd>' % (pdf_name, pdf_name))
+            if m["topic"]:
+                crumb = '<a href="../../">Discrete notes</a> / <a href="../../topics/%s/">%s</a>' % (m["topic"], TOPIC_NAME[m["topic"]])
+                group = groups[m["topic"]]
+            else:
+                crumb = '<a href="../../">%s</a>' % CFG_TITLES[proj]
+                group = groups[proj]
+            box = ['<p class="crumb">%s</p>' % crumb, '<aside class="meta">',
+                   '<p class="head"><span class="num">%s</span>%s</p>' % (paper["number"], tags(m, long=True)),
+                   '<p class="status">AI research report; not peer reviewed; no human has verified it.</p>',
+                   "<dl>",
+                   "<dt>Version</dt><dd>%s%s</dd>" % ("version %d" % ver if ver else "see the dates below the title",
+                                                     ", last dated %s" % date if date else ""),
+                   '<dt>PDF</dt><dd><a href="%s">%s</a> (this version, generated from the same commit)</dd>' % (pdf_name, pdf_name)]
+            if m["follows"]:
+                box.append("<dt>Follows</dt><dd>%s</dd>" % numlinks(m["follows"], "../../../"))
+            if m["num"] in followed:
+                box.append("<dt>Followed by</dt><dd>%s</dd>" % numlinks(sorted(followed[m["num"]]), "../../../"))
+            box.append('<dt>Source</dt><dd><a href="%s/paper.md">paper.md</a> at commit <code>%s</code> of <code>%s</code></dd>'
+                       % (gh, commit[:7], repo))
+            if has_status:
+                box.append('<dt>Evidence</dt><dd><a href="status/">status, reproduction and (where present) the ledger of statements</a></dd>')
             box.append("</dl></aside>")
+            i = group.index(m)
+            near = ['<nav class="near" aria-label="Neighbouring reports">']
+            for cls, label, j in (("prev", "Previous", i - 1), ("next", "Next", i + 1)):
+                if 0 <= j < len(group):
+                    near.append('<a class="%s" href="%s"><span>%s%s</span>%s · %s</a>' % (
+                        cls, href(group[j]["num"], "../../../"), label, " in this topic" if m["topic"] else " report",
+                        group[j]["num"], inline(group[j]["title"])))
+            near.append("</nav>")
+            if len(near) > 2:
+                body = body + "\n\n" + "\n".join(near) + "\n"
             cover = ['<section class="cover">', '<p class="cv-series">AI Mathematics Research Reports</p>',
                      '<p class="cv-num">%s</p>' % paper["number"], '<p class="cv-title">%s</p>' % html.escape(title),
                      "<table>",
@@ -212,7 +418,8 @@ def main():
             box = cover + box
             PDFS.append((os.path.join(out, proj, d, "index.html"), os.path.join(out, proj, d, pdf_name), paper["number"], commit))
             pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
-                   before="\n".join(box), toc=True, enabled=use_pandoc,
+                   before="\n".join(box), toc=True, enabled=use_pandoc, page="report",
+                   nav="discrete" if proj == "discrete" else proj,
                    desc="%s%s. %s. AI research report; not peer reviewed; no human verification."
                         % (paper["number"], ", version %d" % ver if ver else "", title))
             if has_status:
@@ -222,7 +429,7 @@ def main():
                 pandoc(st, os.path.join(out, proj, d, "status", "index.html"),
                        paper["number"] + " status", 4,
                        before='<p class="crumb"><a href="../">&larr; %s: the paper</a></p>' % paper["number"],
-                       enabled=use_pandoc,
+                       enabled=use_pandoc, page="status", nav=proj,
                        desc="%s: status, evidence for each statement, and how to reproduce." % paper["number"])
             for t in missing:
                 problems.append("%s/%s: link target not found: %s" % (proj, d, t))
@@ -248,7 +455,7 @@ def main():
     croot = os.path.join(HERE, "content")
     for dp, _, files in os.walk(croot):
         for f in files:
-            if not f.endswith(".md"):
+            if not f.endswith(".md") or f == "claims.md":
                 continue
             rel = os.path.relpath(os.path.join(dp, f), croot)
             parts = rel.split(os.sep)[:-1]
@@ -257,6 +464,12 @@ def main():
                 md = md.replace("{{papers:%s}}" % proj, index_rows.get(proj, ""))
                 md = md.replace("{{commit:%s}}" % proj, p["commit"][:7])
                 md = md.replace("{{repo:%s}}" % proj, "https://github.com/" + p["repo"])
+            root = "../" * len(parts) or "./"
+            for key, make in (("stats", stats), ("recent", recent), ("discrete-list", discrete_list),
+                              ("topics", lambda: topic_index("" if not parts else root))):
+                if "{{%s}}" % key in md:
+                    md = md.replace("{{%s}}" % key, make())
+            md = md.replace("{{count:discrete}}", str(sum(1 for m in meta.values() if m["proj"] == "discrete")))
             if "{{" in md:
                 problems.append("unfilled placeholder in " + rel)
             title = re.search(r"^# (.+)$", md, re.M).group(1).strip()
@@ -264,21 +477,38 @@ def main():
             if not dm:
                 problems.append("no description in " + rel)
             pandoc(md, os.path.join(out, *parts, "index.html"), title, len(parts), enabled=use_pandoc,
-                   desc=dm.group(1) if dm else "")
+                   desc=dm.group(1) if dm else "", page="home" if not parts else "hub",
+                   nav=parts[0] if parts else "")
 
-    shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "style.css"))
+    for k, v, d in TOPICS:
+        rows = groups.get(k, [])
+        md = ['<p class="crumb"><a href="../../">Discrete notes</a> / topic</p>', "", "# " + v, "",
+              "%s %d reports. Each paragraph says what a report claims and what supports it; these summaries are not statements of theorems, and the exact statements, hypotheses and evidence are in the reports. "
+              "AI-produced; not peer reviewed; no human has verified any proof, computation or formalization. Novelty is not claimed." % (d, len(rows)), "",
+              '<ul class="topicnav">' + "".join(
+                  '<li><a href="../%s/"%s>%s</a></li>' % (a, ' aria-current="page"' if a == k else "", b) for a, b, _ in TOPICS) + "</ul>", ""]
+        for m in rows:
+            para = claims.get(m["num"], "").replace("](papers/", "](../../papers/")
+            fol = ' <span class="follows">follows %s</span>' % numlinks(m["follows"], "../../../") if m["follows"] else ""
+            md += ['<section class="claim" id="%s">' % m["num"].lower(),
+                   '<h2><a href="%s">%s</a></h2>' % (href(m["num"], "../../../"), inline(m["title"])),
+                   '<p class="line">%s<span class="when">%s</span>%s</p>' % (tags(m, long=True), m["date"] or "", fol), "", para, "", "</section>", ""]
+        pandoc("\n".join(md), os.path.join(out, "discrete", "topics", k, "index.html"), v, 3, enabled=use_pandoc,
+               page="topic", nav="discrete",
+               desc="Discrete notes, %s: %d AI-produced reports and what each claims. Not peer reviewed." % (v.lower(), len(rows)))
+
+    for f in ("style.css", "site.js"):
+        shutil.copy(os.path.join(HERE, f), os.path.join(out, f))
     open(os.path.join(out, ".nojekyll"), "w").close()
     if "--pdf" in args:
         problems += make_pdfs(PDFS)
     site = CFG["site"]
-    esc = lambda x: html.escape(x, quote=True)
     # sitemap and robots
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += ["<url><loc>%s</loc></url>" % esc(site + p) for p, _, _ in sorted(PAGES)]
     open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm + ["</urlset>", ""]))
     open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % site)
     # Atom feed: new versions and changes of status only (feed.json, newest first)
-    feed = json.load(open(os.path.join(HERE, "feed.json"), encoding="utf-8"))
     known = set(p for p, _, _ in PAGES)
     at = ['<?xml version="1.0" encoding="UTF-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
           "<title>AI Mathematics Research Reports: versions and changes of status</title>",

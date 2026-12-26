@@ -3,33 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>$pagetitle$ · AI Mathematics Research Reports</title>
 <meta name="description" content="$description$">
 <meta name="google-site-verification" content="MqAyTDjrD9mnvacekxNQk1VAL-HfCX1e7-mNWxzrEas" />
 <link rel="canonical" href="$canonical$">
 <link rel="alternate" type="application/atom+xml" title="Versions and changes of status" href="$root$feed.xml">
 <link rel="stylesheet" href="$root$style.css">
+<script src="$root$site.js" defer></script>
 $if(math)$
 $math$
 $endif$
 </head>
-<body>
+<body class="$page$">
+<a class="skip" href="#main">Skip to content</a>
 <div class="banner">AI-generated research · not peer reviewed · no human has verified the mathematics</div>
 <header class="site">
+<div class="wrap">
 <a class="name" href="$root$">AI Mathematics Research Reports</a>
-<nav><a href="$root$a369713/">Factorization posets</a> <a href="$root$kneser/">Kneser graphs</a> <a href="$root$about/">About and citing</a></nav>
+<nav aria-label="Projects"><a href="$root$discrete/"$if(nav-discrete)$ aria-current="true"$endif$>Discrete notes</a><a href="$root$a369713/"$if(nav-a369713)$ aria-current="true"$endif$>Factorization posets</a><a href="$root$kneser/"$if(nav-kneser)$ aria-current="true"$endif$>Kneser graphs</a><a href="$root$scoring/"$if(nav-scoring)$ aria-current="true"$endif$>Scoring</a><a href="$root$sumo/"$if(nav-sumo)$ aria-current="true"$endif$>Sumo</a><a href="$root$soccer/"$if(nav-soccer)$ aria-current="true"$endif$>Soccer</a><a href="$root$baseball/"$if(nav-baseball)$ aria-current="true"$endif$>Baseball</a><a href="$root$about/"$if(nav-about)$ aria-current="true"$endif$>About and citing</a></nav>
+</div>
 </header>
-<main>
+<div class="layout$if(toc)$ with-toc$endif$">
+$if(toc)$
+<nav class="side" aria-label="Contents"><details class="toc"><summary>Contents</summary>
+$toc$
+</details></nav>
+$endif$
+<main id="main" tabindex="-1">
 $for(include-before)$
 $include-before$
 $endfor$
-$if(toc)$
-<details class="toc"><summary>Contents</summary>
-$toc$
-</details>
-$endif$
 $body$
 </main>
-<footer>These pages are generated from the public repositories at fixed commits; see <a href="$root$about/">About and citing</a>. Not a journal. <a href="$root$feed.xml">Feed of new versions</a>.</footer>
+</div>
+<footer><div class="wrap">These pages are generated from the public repositories at fixed commits; see <a href="$root$about/">About and citing</a>. Not a journal. <a href="$root$feed.xml">Feed of new versions</a>.</div></footer>
 </body>
 </html>

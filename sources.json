@@ -9,29 +9,34 @@
           "dir": "cm-classification",
           "number": "AMR-2026-001",
           "label": "P1",
-          "formal": "Only the order-theoretic facts listed in Section 9 are in Lean 4; no topological theorem is formalized."
+          "formal": "Only the order-theoretic facts listed in Section 9 are in Lean 4; no topological theorem is formalized.",
+          "lean": "partial"
         },
         {
           "dir": "moebius-order",
           "number": "AMR-2026-002",
-          "label": "P2"
+          "label": "P2",
+          "lean": "partial"
         },
         {
           "dir": "rank-numbers",
           "number": "AMR-2026-003",
-          "label": "P3"
+          "label": "P3",
+          "lean": "partial"
         },
         {
           "dir": "automorphisms",
           "number": "AMR-2026-004",
           "label": "P4",
-          "formal": "The main theorems are proved in Lean 4 with Mathlib (standard axioms only)."
+          "formal": "The main theorems are proved in Lean 4 with Mathlib (standard axioms only).",
+          "lean": "main"
         },
         {
           "dir": "intervals",
           "number": "AMR-2026-005",
           "label": "P5",
-          "formal": "The main theorems are proved in Lean 4 with Mathlib; the table in Section 1.3 lists every statement."
+          "formal": "The main theorems are proved in Lean 4 with Mathlib; the table in Section 1.3 lists every statement.",
+          "lean": "main"
         },
         {
           "dir": "general-intervals",
@@ -51,19 +56,22 @@
             "same_lc_nat",
             "separated"
           ],
-          "formal": "All theorems except Theorem 4.1 and the results of Section 9 are proved in Lean 4 with Mathlib. Conjecture 7.1 is open."
+          "formal": "All theorems except Theorem 4.1 and the results of Section 9 are proved in Lean 4 with Mathlib. Conjecture 7.1 is open.",
+          "lean": "partial"
         },
         {
           "dir": "kumiko",
           "number": "AMR-2026-008",
           "label": "P7",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "level-decomposition",
           "number": "AMR-2026-027",
           "label": "P8",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         }
       ]
     },
@@ -81,49 +89,57 @@
             "win_iff",
             "worst_case"
           ],
-          "formal": "Theorems 1 and 2 (the latter for the relaxation L) are proved in Lean 4 with Mathlib; the other results are not."
+          "formal": "Theorems 1 and 2 (the latter for the relaxation L) are proved in Lean 4 with Mathlib; the other results are not.",
+          "lean": "partial"
         },
         {
           "dir": "forecast-2026",
           "number": "AMR-2026-009",
           "label": "S2",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "selection-and-order",
           "number": "AMR-2026-010",
           "label": "S3",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "prereg-2026",
           "number": "AMR-2026-011",
           "label": "S4",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "choice-robustness-ranking",
           "number": "AMR-2026-012",
           "label": "S5",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "order-incentive-limits",
           "number": "AMR-2026-013",
           "label": "S6",
-          "formal": "Partly. Three theorems on the finite model M4 (the four optimal error values in each of three mechanism classes, and the value and sign of the second difference) are checked in Lean 4 with Mathlib, with the standard axioms only. The general theorems, the extended finite model and the simulation are not formalized."
+          "formal": "Partly. Three theorems on the finite model M4 (the four optimal error values in each of three mechanism classes, and the value and sign of the second difference) are checked in Lean 4 with Mathlib, with the standard axioms only. The general theorems, the extended finite model and the simulation are not formalized.",
+          "lean": "partial"
         },
         {
           "dir": "order-incentive-limits-2",
           "number": "AMR-2026-014",
           "label": "S7",
-          "formal": "Partly. Added Lean 4 files check, for the finite models M4 and M4c only: the split of the second difference into belief, robustness and order terms in three mechanism classes, structural lemmas, the values over any linearly ordered field, and two settings of M4c class A (standard axioms only). The general bounds, the binary model, the phase tables, the strategic re-reviewer model, the data analysis and the simulation are not formalized."
+          "formal": "Partly. Added Lean 4 files check, for the finite models M4 and M4c only: the split of the second difference into belief, robustness and order terms in three mechanism classes, structural lemmas, the values over any linearly ordered field, and two settings of M4c class A (standard axioms only). The general bounds, the binary model, the phase tables, the strategic re-reviewer model, the data analysis and the simulation are not formalized.",
+          "lean": "partial"
         },
         {
           "dir": "year-2026",
           "number": "AMR-2026-019",
           "label": "S8",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         }
       ]
     },
@@ -140,19 +156,22 @@
           "dir": "decisive-bouts",
           "number": "AMR-2026-015",
           "label": "D1",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "promotion-criteria",
           "number": "AMR-2026-016",
           "label": "D2",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         },
         {
           "dir": "hometown",
           "number": "AMR-2026-017",
           "label": "D3",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         }
       ]
     },
@@ -164,7 +183,8 @@
           "dir": "youth-pathway",
           "number": "AMR-2026-018",
           "label": "F1",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         }
       ]
     },
@@ -176,7 +196,9 @@
           "dir": "most-frequent-subsequences",
           "number": "AMR-2026-021",
           "label": "N1",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "counterexample"
         },
         {
           "dir": "sparse-determinants",
@@ -190,7 +212,9 @@
             "det_pow_le_of_card",
             "det_pow_eq_iff_of_card"
           ],
-          "formal": "Partly. The bounds of Theorems 1 and 2, and their equality cases for at most kn ones, are proved in Lean 4 with Mathlib (standard axioms only). Theorem 3, the equality case for more than kn ones and Section 5 are not formalized."
+          "formal": "Partly. The bounds of Theorems 1 and 2, and their equality cases for at most kn ones, are proved in Lean 4 with Mathlib (standard axioms only). Theorem 3, the equality case for more than kn ones and Section 5 are not formalized.",
+          "topic": "extremal",
+          "kind": "theorem"
         },
         {
           "dir": "equal-weights-colless",
@@ -211,7 +235,9 @@
             "good_iff",
             "corD"
           ],
-          "formal": "Partly. Theorems A (without the number of optimal trees), B, C and D are proved in Lean 4 with Mathlib (standard axioms only); Section 6 says how the Lean statements correspond to the text."
+          "formal": "Partly. Theorems A (without the number of optimal trees), B, C and D are proved in Lean 4 with Mathlib (standard axioms only); Section 6 says how the Lean statements correspond to the text.",
+          "topic": "trees",
+          "kind": "answers"
         },
         {
           "dir": "colonization-times",
@@ -223,19 +249,28 @@
             "sum_inv_rate_star",
             "le_rate"
           ],
-          "formal": "Partly. The bound for every occupation order of a tree and the rate bound for diameter at most two (Theorem 4.1) are proved in Lean 4 with Mathlib (standard axioms only). The passage to the random process, the uniqueness of the star, the result for large graphs and Section 8 (complete graphs with pendant leaves) are not formalized."
+          "formal": "Partly. The bound for every occupation order of a tree and the rate bound for diameter at most two (Theorem 4.1) are proved in Lean 4 with Mathlib (standard axioms only). The passage to the random process, the uniqueness of the star, the result for large graphs and Section 8 (complete graphs with pendant leaves) are not formalized.",
+          "topic": "processes",
+          "kind": "partial"
         },
         {
           "dir": "min-coalescent-histories",
           "number": "AMR-2026-025",
           "label": "N5",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "theorem"
         },
         {
           "dir": "most-frequent-subsequences-short-periods",
           "number": "AMR-2026-026",
           "label": "N6",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-021"
+          ]
         },
         {
           "dir": "colless-concave-weights",
@@ -252,25 +287,39 @@
             "gfb_iso",
             "GFB_unique"
           ],
-          "formal": "Partly. Theorem E and its corollary are proved in Lean 4 with Mathlib (standard axioms only), except the uniqueness for four leaves. The examples and the comparison with AMR-2026-023 are not formalized."
+          "formal": "Partly. Theorem E and its corollary are proved in Lean 4 with Mathlib (standard axioms only), except the uniqueness for four leaves. The examples and the comparison with AMR-2026-023 are not formalized.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-023"
+          ]
         },
         {
           "dir": "maximal-bar-packings",
           "number": "AMR-2026-020",
           "label": "N8",
-          "formal": "Partly. Theorem 1, the existence of periodic maximal packings of density 24/41 by bars of three cells and of density 8/17 by bars of four cells, Theorem 4 (b), and the lower bound 27/47 of Section 7 for the lower density of every maximal packing by bars of three cells, periodic or not, are proved in Lean 4 with Mathlib (standard axioms only). The lower bounds 24/41 and 8/17 (Theorems 2 and 3), and so the statement that these densities are the least, Theorem 4 (a) and Theorem 5 are not formalized in this report; the lower bound 8/17 is formalized in AMR-2026-037."
+          "formal": "Partly. Theorem 1, the existence of periodic maximal packings of density 24/41 by bars of three cells and of density 8/17 by bars of four cells, Theorem 4 (b), and the lower bound 27/47 of Section 7 for the lower density of every maximal packing by bars of three cells, periodic or not, are proved in Lean 4 with Mathlib (standard axioms only). The lower bounds 24/41 and 8/17 (Theorems 2 and 3), and so the statement that these densities are the least, Theorem 4 (a) and Theorem 5 are not formalized in this report; the lower bound 8/17 is formalized in AMR-2026-037.",
+          "topic": "geometry",
+          "kind": "counterexample"
         },
         {
           "dir": "subtraction-games-three-moves",
           "number": "AMR-2026-028",
           "label": "N9",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
         },
         {
           "dir": "most-frequent-subsequences-length-16",
           "number": "AMR-2026-029",
           "label": "N10",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "computation",
+          "follows": [
+            "AMR-2026-021"
+          ]
         },
         {
           "dir": "colless-monotone-weights",
@@ -282,7 +331,12 @@
             "opt_pow",
             "opt_three"
           ],
-          "formal": "Partly. Theorem 1 is proved in Lean 4 with Mathlib (standard axioms only); the file needs the Lean files of AMR-2026-030. Propositions 2 and 3 and the rest of Section 4 are not formalized."
+          "formal": "Partly. Theorem 1 is proved in Lean 4 with Mathlib (standard axioms only); the file needs the Lean files of AMR-2026-030. Propositions 2 and 3 and the rest of Section 4 are not formalized.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-023"
+          ]
         },
         {
           "dir": "colless-balanced-trees",
@@ -294,7 +348,12 @@
             "thm2",
             "thm2_unique"
           ],
-          "formal": "Partly. Theorems 1 and 2 with the uniqueness are proved in Lean 4 with Mathlib (standard axioms only). Proposition 4, the computation in Section 5 and the examples other than h(d, j) = d² are not formalized."
+          "formal": "Partly. Theorems 1 and 2 with the uniqueness are proved in Lean 4 with Mathlib (standard axioms only). Proposition 4, the computation in Section 5 and the examples other than h(d, j) = d² are not formalized.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-023"
+          ]
         },
         {
           "dir": "mstd-dimension",
@@ -304,7 +363,9 @@
           "lean_names": [
             "infinite_classes"
           ],
-          "formal": "Only Section 8: a theorem of Zhu, that for every k ≥ 11 there are infinitely many affine classes of MSTD sets of k integers, is proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 to 3 and the rest of the report are not formalized."
+          "formal": "Only Section 8: a theorem of Zhu, that for every k ≥ 11 there are infinitely many affine classes of MSTD sets of k integers, is proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 to 3 and the rest of the report are not formalized.",
+          "topic": "extremal",
+          "kind": "partial"
         },
         {
           "dir": "colless-quadratic-weights",
@@ -317,7 +378,12 @@
             "thm2",
             "thm2_unique"
           ],
-          "formal": "Partly. Theorems 1 and 2 with the uniqueness are proved in Lean 4 with Mathlib (standard axioms only). Proposition 3, its corollary, Lemma 5 and the remarks are not formalized."
+          "formal": "Partly. Theorems 1 and 2 with the uniqueness are proved in Lean 4 with Mathlib (standard axioms only). Proposition 3, its corollary, Lemma 5 and the remarks are not formalized.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-023"
+          ]
         },
         {
           "dir": "subtraction-games-a-ka-c",
@@ -327,7 +393,12 @@
           "lean_names": [
             "theorem1"
           ],
-          "formal": "Partly, in Lean 4 with Mathlib (standard axioms only). Theorem 1 is proved, with an argument of AMR-2026-041 in place of Lemma 8. In the folder Subtr041: Corollary 2 for even k ≥ 4 (linear_even), and the formulas of Theorem 3 only under condition (1) of AMR-2026-041 (last_family). Corollary 2 for k = 2 and for odd k, Theorem 3 for the smaller c, Theorem 4 and Lemma 8 are not formalized."
+          "formal": "Partly, in Lean 4 with Mathlib (standard axioms only). Theorem 1 is proved, with an argument of AMR-2026-041 in place of Lemma 8. In the folder Subtr041: Corollary 2 for even k ≥ 4 (linear_even), and the formulas of Theorem 3 only under condition (1) of AMR-2026-041 (last_family). Corollary 2 for k = 2 and for odd k, Theorem 3 for the smaller c, Theorem 4 and Lemma 8 are not formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-028"
+          ]
         },
         {
           "dir": "colless-imbalance-powers",
@@ -341,7 +412,12 @@
             "thm2",
             "thm2_unique"
           ],
-          "formal": "Partly. Theorems 1 and 2 with the uniqueness and Proposition 3 are proved in Lean 4 with Mathlib (standard axioms only). The corollary on the powers of n, the remarks in Section 1 and Section 4 are not formalized."
+          "formal": "Partly. Theorems 1 and 2 with the uniqueness and Proposition 3 are proved in Lean 4 with Mathlib (standard axioms only). The corollary on the powers of n, the remarks in Section 1 and Section 4 are not formalized.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-023"
+          ]
         },
         {
           "dir": "goddard-bar-packings",
@@ -357,13 +433,23 @@
             "lower_bound",
             "lowerDensity_ge"
           ],
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; Corollary 4, the lower bound 2/(m + 1), by another proof; and for m = 4 Proposition 8 and Theorem B, and so the lower bound 8/17 of Theorem A (b). Since version 4 also Theorem A (b) for every m ≥ 5, the lower bound 2m/(m² + 1) with the error term 2864·N, with Propositions 5 and 6 and Lemma 7. So for every m ≥ 4 both bounds of the least density are formalized, in separate files that are not combined into one theorem. Theorem B for m = 5 is not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem A (a); Propositions 1 and 3 and Lemma 2, for the lattices Lℤ × Lℤ; that the conjectured bound holds for a periodic maximal packing exactly if T ≥ 0; Corollary 4, the lower bound 2/(m + 1), by another proof; and for m = 4 Proposition 8 and Theorem B, and so the lower bound 8/17 of Theorem A (b). Since version 4 also Theorem A (b) for every m ≥ 5, the lower bound 2m/(m² + 1) with the error term 2864·N, with Propositions 5 and 6 and Lemma 7. So for every m ≥ 4 both bounds of the least density are formalized, in separate files that are not combined into one theorem. Theorem B for m = 5 is not formalized.",
+          "topic": "geometry",
+          "kind": "answers",
+          "follows": [
+            "AMR-2026-020"
+          ]
         },
         {
           "dir": "colonization-complete-graphs-leaves",
           "number": "AMR-2026-038",
           "label": "N18",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-024"
+          ]
         },
         {
           "dir": "colless-k-ary-trees",
@@ -377,13 +463,20 @@
             "bal_iso",
             "ineq"
           ],
-          "formal": "Partly. Theorem 1 and Proposition 4 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 2 and 3, the derivation from Lev's results and Section 5 are not formalized."
+          "formal": "Partly. Theorem 1 and Proposition 4 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 2 and 3, the derivation from Lev's results and Section 5 are not formalized.",
+          "topic": "trees",
+          "kind": "theorem"
         },
         {
           "dir": "colonization-complete-bipartite-leaves",
           "number": "AMR-2026-042",
           "label": "N20",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-024"
+          ]
         },
         {
           "dir": "subtraction-games-a-ka-c-preperiod",
@@ -396,7 +489,12 @@
             "lastTurn_le_odd",
             "slope_family"
           ],
-          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): Theorem 1 (the explicit preperiod) under condition (1); Theorem 2, that is, E ≤ k − 1, E ≤ k − 3 for odd j, the bound (k + 2)c for the preperiod under condition (1), and the family with E = k − 1, its formula for the preperiod under condition (1); that the class that survives decides the period; a reformulation of Lemma 4; and the table for the class that survives. Lemmas 5 and 6 are there only in the forms that Theorem 1 needs. Corollary 3 and Lemma 5 (1) for γ ≥ 2 are not formalized."
+          "formal": "Partly, in the Lean files of AMR-2026-035 (Lean 4 with Mathlib, standard axioms only): Theorem 1 (the explicit preperiod) under condition (1); Theorem 2, that is, E ≤ k − 1, E ≤ k − 3 for odd j, the bound (k + 2)c for the preperiod under condition (1), and the family with E = k − 1, its formula for the preperiod under condition (1); that the class that survives decides the period; a reformulation of Lemma 4; and the table for the class that survives. Lemmas 5 and 6 are there only in the forms that Theorem 1 needs. Corollary 3 and Lemma 5 (1) for γ ≥ 2 are not formalized.",
+          "topic": "games",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-035"
+          ]
         },
         {
           "dir": "sound-colless-like-indices",
@@ -412,751 +510,1095 @@
             "Tree.sound_of_squares",
             "Tree.sound_rank_three"
           ],
-          "formal": "Partly. Theorems 2, 4 and 7, Corollary 3 and Lemma 9 are proved in Lean 4 with Mathlib (standard axioms only), Theorem 7 without the upper bound for f(d). Corollary 5, Theorems 6 and 8 and Section 6 are not formalized."
+          "formal": "Partly. Theorems 2, 4 and 7, Corollary 3 and Lemma 9 are proved in Lean 4 with Mathlib (standard axioms only), Theorem 7 without the upper bound for f(d). Corollary 5, Theorems 6 and 8 and Section 6 are not formalized.",
+          "topic": "trees",
+          "kind": "exposition"
         },
         {
           "dir": "colonization-balanced-bipartite-core-by-core",
           "number": "AMR-2026-043",
           "label": "N23",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-024"
+          ]
         },
         {
           "dir": "universal-binary-trees",
           "number": "AMR-2026-045",
           "label": "N24",
-          "formal": "Partly. Theorem 1, that is, the recursive lower bound and u(n) ≥ F(n), and Lemma 2 are proved in Lean 4 with Mathlib (standard axioms only), with the definition of induced binary subtrees of Section 1. F is given by its recursion; that the recursion counts the ordered factorizations is not formalized. The other lemmas, theorems, propositions and corollaries and the computations are not formalized."
+          "formal": "Partly. Theorem 1, that is, the recursive lower bound and u(n) ≥ F(n), and Lemma 2 are proved in Lean 4 with Mathlib (standard axioms only), with the definition of induced binary subtrees of Section 1. F is given by its recursion; that the recursion counts the ordered factorizations is not formalized. The other lemmas, theorems, propositions and corollaries and the computations are not formalized.",
+          "topic": "trees",
+          "kind": "partial"
         },
         {
           "dir": "subtraction-games-near-odd-multiple",
           "number": "AMR-2026-046",
           "label": "N25",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
         },
         {
           "dir": "cubic-lattice-bar-packings",
           "number": "AMR-2026-044",
           "label": "N26",
-          "formal": "Partly. Proposition 6, the periodic maximal packings for m = 3, 4, 5, 6 with their densities, the statement of Section 5 that the least density for bars of 2 cells is 2/3, in three dimensions only, Proposition 1 in three dimensions, and the bound 2m/(m²+1) of Section 2 for every m ≥ 2 are proved in Lean 4 with Mathlib (standard axioms only). Proposition 1 in other dimensions, the general Proposition 2, Theorem 3 with the bound c₃ > 1.5003, and Sections 6 to 8 are not formalized."
+          "formal": "Partly. Proposition 6, the periodic maximal packings for m = 3, 4, 5, 6 with their densities, the statement of Section 5 that the least density for bars of 2 cells is 2/3, in three dimensions only, Proposition 1 in three dimensions, and the bound 2m/(m²+1) of Section 2 for every m ≥ 2 are proved in Lean 4 with Mathlib (standard axioms only). Proposition 1 in other dimensions, the general Proposition 2, Theorem 3 with the bound c₃ > 1.5003, and Sections 6 to 8 are not formalized.",
+          "topic": "geometry",
+          "kind": "partial"
         },
         {
           "dir": "universal-tanglegrams",
           "number": "AMR-2026-047",
           "label": "N27",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "partial"
         },
         {
           "dir": "common-subtrees-of-several-trees",
           "number": "AMR-2026-052",
           "label": "N28",
-          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and Theorem 3, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text; the last sentences of Theorems 2 and 3, in Lean since version 6, are inequalities with explicit constants. The four cases of the upper bound in Section 7, for which the file has another proof, are not formalized. The results quoted from AMR-2026-053 are proved in the Lean files of that report. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
+          "formal": "Partly. Theorem 1, for one caterpillar and r trees, Theorem 2, for k trees, and Theorem 3, Lemmas 1, 2 and 4, Propositions 3, 5, 6 and 7 and most of Section 7 are proved in Lean 4 with Mathlib (standard axioms only). Theorems 1 and 2 are stated as inequalities for all large n, with constants that exist, and with common subtrees and the numbers defined as in the text; the last sentences of Theorems 2 and 3, in Lean since version 6, are inequalities with explicit constants. The four cases of the upper bound in Section 7, for which the file has another proof, are not formalized. The results quoted from AMR-2026-053 are proved in the Lean files of that report. The Erdős–Szekeres theorem used in the proof is a copy from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license).",
+          "topic": "trees",
+          "kind": "theorem"
         },
         {
           "dir": "two-length-bar-packings",
           "number": "AMR-2026-050",
           "label": "N29",
-          "formal": "Partly. Theorems 1 and 2 and the lower bounds of Theorem 4 for (3,4) and (4,5) are proved in Lean 4 with Mathlib (standard axioms only), as inequalities for the number of covered cells in every square of N × N cells; the density itself is not defined there. The certificates for Theorem 4 are checked in the Lean kernel. Theorems 3, 10, 13 and 15 and the lemmas and propositions of Sections 4, 5, 13 and 14 are not formalized."
+          "formal": "Partly. Theorems 1 and 2 and the lower bounds of Theorem 4 for (3,4) and (4,5) are proved in Lean 4 with Mathlib (standard axioms only), as inequalities for the number of covered cells in every square of N × N cells; the density itself is not defined there. The certificates for Theorem 4 are checked in the Lean kernel. Theorems 3, 10, 13 and 15 and the lemmas and propositions of Sections 4, 5, 13 and 14 are not formalized.",
+          "topic": "geometry",
+          "kind": "partial"
         },
         {
           "dir": "common-subtrees-number-of-trees",
           "number": "AMR-2026-053",
           "label": "N30",
-          "formal": "Partly. Theorem 1, the lower bound, is proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves, by another route than in the text. It is stated with agreement as defined in the text and, since version 5, for the number M_k(m) itself. The form of agreement with quartets that the proofs use is proved equivalent. Lemma 6, Proposition 7, Theorem 2 and Corollary 3(b), with the constants 1/8 and 8, are proved there as well. Part (D) of Lemma 6 is stated in a weaker form than in the text, without saying that the sets are intervals; this is enough for Proposition 7. Lemmas 4 and 5, the asymptotic statements of Corollary 3(a) and part (c), which is quoted from the literature, are not formalized. The Lean files were not reviewed by another AI system; they were compiled twice by Claude. They contain a copy of the Lean file of AMR-2026-052, with the Erdős–Szekeres theorem from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license)."
+          "formal": "Partly. Theorem 1, the lower bound, is proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves, by another route than in the text. It is stated with agreement as defined in the text and, since version 5, for the number M_k(m) itself. The form of agreement with quartets that the proofs use is proved equivalent. Lemma 6, Proposition 7, Theorem 2 and Corollary 3(b), with the constants 1/8 and 8, are proved there as well. Part (D) of Lemma 6 is stated in a weaker form than in the text, without saying that the sets are intervals; this is enough for Proposition 7. Lemmas 4 and 5, the asymptotic statements of Corollary 3(a) and part (c), which is quoted from the literature, are not formalized. The Lean files were not reviewed by another AI system; they were compiled twice by Claude. They contain a copy of the Lean file of AMR-2026-052, with the Erdős–Szekeres theorem from the Archive of Mathlib (Copyright (c) 2020 Bhavik Mehta, Apache 2.0 license).",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-052"
+          ]
         },
         {
           "dir": "error-detecting-identifying-codes",
           "number": "AMR-2026-051",
           "label": "N31",
-          "formal": "Partly. Theorem 1, on cubic graphs, is proved in Lean 4 with Mathlib (standard axioms only), partly by another route than in the text. Theorem 2, on the four grids, and Proposition 3 are not formalized."
+          "formal": "Partly. Theorem 1, on cubic graphs, is proved in Lean 4 with Mathlib (standard axioms only), partly by another route than in the text. Theorem 2, on the four grids, and Proposition 3 are not formalized.",
+          "topic": "codes",
+          "kind": "answers"
         },
         {
           "dir": "subtraction-games-near-odd-multiple-odd-band",
           "number": "AMR-2026-048",
           "label": "N32",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-046"
+          ]
         },
         {
           "dir": "push-pull-slowest-graph",
           "number": "AMR-2026-049",
           "label": "N33",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial"
         },
         {
           "dir": "common-subtrees-of-caterpillars",
           "number": "AMR-2026-055",
           "label": "N34",
-          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement as defined in the text. The form of agreement with quartets that the proofs use is proved equivalent. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value in another way and derives Theorems 1 to 3, Corollary 4 and the limit stated at the end of Section 1 from it. The proof of the upper bound of Theorem 1 in the text, with Greene's theorem, is not formalized."
+          "formal": "Partly. Lemma 5, Theorems 2 and 3 and Proposition 8, the lower bound of Theorem 1, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves and with agreement as defined in the text. The form of agreement with quartets that the proofs use is proved equivalent. The recursion behind Corollary 4(b) is also proved there, but not the corollary itself. The upper bound of Theorem 1 and Corollary 4(a) are not formalized in this file; the Lean file of AMR-2026-060 proves the exact value in another way and derives Theorems 1 to 3, Corollary 4 and the limit stated at the end of Section 1 from it. The proof of the upper bound of Theorem 1 in the text, with Greene's theorem, is not formalized.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-052"
+          ]
         },
         {
           "dir": "fault-tolerant-identifying-codes-degree",
           "number": "AMR-2026-054",
           "label": "N35",
-          "formal": "Partly. Theorem 1, the three lower bounds, is proved in Lean 4 with Mathlib (standard axioms only), for the definitions of Section 1; their equivalence with the original definitions of the codes is not formalized. Theorems 2 and 3, Corollary 4, Lemma 5 and Section 7.1 are not formalized."
+          "formal": "Partly. Theorem 1, the three lower bounds, is proved in Lean 4 with Mathlib (standard axioms only), for the definitions of Section 1; their equivalence with the original definitions of the codes is not formalized. Theorems 2 and 3, Corollary 4, Lemma 5 and Section 7.1 are not formalized.",
+          "topic": "codes",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-051"
+          ]
         },
         {
           "dir": "fault-tolerant-identifying-codes-orders",
           "number": "AMR-2026-058",
           "label": "N36",
-          "formal": "Partly. Theorem 1 (a), the lower bounds, Lemma 5, Theorem 2, the values for cubic graphs (of its column for small n only the cases n = 4 and 6), and the first table of Theorem 3, the values for d = 4 and 5 where the lower bound is attained, are proved in Lean 4 with Mathlib (standard axioms only), for the definitions of Section 1; their equivalence with the original definitions of the codes is not formalized. Theorem 1 (b), the value for n = 8 in the column for small n, the second table of Theorem 3, and Theorems 7 and 8 are not formalized."
+          "formal": "Partly. Theorem 1 (a), the lower bounds, Lemma 5, Theorem 2, the values for cubic graphs (of its column for small n only the cases n = 4 and 6), and the first table of Theorem 3, the values for d = 4 and 5 where the lower bound is attained, are proved in Lean 4 with Mathlib (standard axioms only), for the definitions of Section 1; their equivalence with the original definitions of the codes is not formalized. Theorem 1 (b), the value for n = 8 in the column for small n, the second table of Theorem 3, and Theorems 7 and 8 are not formalized.",
+          "topic": "codes",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-054"
+          ]
         },
         {
           "dir": "subtraction-games-near-odd-multiple-preperiods",
           "number": "AMR-2026-056",
           "label": "N37",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-048"
+          ]
         },
         {
           "dir": "push-pull-minimum-degree",
           "number": "AMR-2026-057",
           "label": "N38",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-049"
+          ]
         },
         {
           "dir": "subtraction-games-near-odd-multiple-supplement",
           "number": "AMR-2026-059",
           "label": "N39",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-046"
+          ]
         },
         {
           "dir": "common-subtrees-of-caterpillars-exact",
           "number": "AMR-2026-060",
           "label": "N40",
-          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves. Theorem 1 is stated with agreement as defined in the text. The form of agreement with quartets that the proofs and the other statements use is proved equivalent; for this it is proved, as in the Lean file of AMR-2026-062, that a binary tree is determined by its quartets."
+          "formal": "Partly. Theorem 1 for all k ≥ 2 and m ≥ 4, with both bounds, Lemma 2, Proposition 3 and the two consequences stated after Theorem 1, for m → ∞ and for k → ∞, are proved in Lean 4 with Mathlib (standard axioms only), for caterpillars given by the orders of their leaves. Theorem 1 is stated with agreement as defined in the text. The form of agreement with quartets that the proofs and the other statements use is proved equivalent; for this it is proved, as in the Lean file of AMR-2026-062, that a binary tree is determined by its quartets.",
+          "topic": "trees",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-055"
+          ]
         },
         {
           "dir": "subtraction-games-large-third-move",
           "number": "AMR-2026-061",
           "label": "N41",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
         },
         {
           "dir": "common-subtrees-caterpillars-and-a-tree",
           "number": "AMR-2026-062",
           "label": "N42",
-          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only). The numbers in them that depend on agreement sets are defined as in Sections 1 and 5; the form with quartets that the proofs use is proved equivalent. The description (1) of agreement sets by a path, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized."
+          "formal": "Partly. Theorem 1, that is, P(m) = p_(m−1) + 1 with the Pell numbers, Corollary 2 with explicit constants, Theorems 3 and 10 on rooted trees, and Theorem 7, Corollary 8 and Theorem 9 for several caterpillars are proved in Lean 4 with Mathlib (standard axioms only). The numbers in them that depend on agreement sets are defined as in Sections 1 and 5; the form with quartets that the proofs use is proved equivalent. The description (1) of agreement sets by a path, the direct proof of the upper bound of Theorem 3 (it is derived from Theorem 10) and Remarks 1, 2 and 4 are not formalized.",
+          "topic": "trees",
+          "kind": "partial"
         },
         {
           "dir": "push-pull-fastest-graph",
           "number": "AMR-2026-065",
           "label": "N43",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "theorem"
         },
         {
           "dir": "identifying-codes-regular-graphs",
           "number": "AMR-2026-064",
           "label": "N44",
-          "formal": "Partly. The lower bounds of Theorem 1, with the values that parity excludes, and the lower bounds of Corollary 2 are proved in Lean 4 with Mathlib (standard axioms only). The upper bounds, that is, the constructions of Sections 3 to 5, and the computation of Section 4.2 are not formalized."
+          "formal": "Partly. The lower bounds of Theorem 1, with the values that parity excludes, and the lower bounds of Corollary 2 are proved in Lean 4 with Mathlib (standard axioms only). The upper bounds, that is, the constructions of Sections 3 to 5, and the computation of Section 4.2 are not formalized.",
+          "topic": "codes",
+          "kind": "theorem"
         },
         {
           "dir": "subtraction-games-large-third-move-gcd",
           "number": "AMR-2026-063",
           "label": "N45",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-061"
+          ]
         },
         {
           "dir": "push-pull-guaranteed-time",
           "number": "AMR-2026-066",
           "label": "N46",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-049",
+            "AMR-2026-065"
+          ]
         },
         {
           "dir": "signed-cyclic-words",
           "number": "AMR-2026-067",
           "label": "N47",
-          "formal": "Partly. Theorem 3.1, the bound for the time of the last conversion and its sharpness, and Lemma 2.1, with part (b), that all entries are ±1 after it, are proved in Lean 4 with Mathlib (standard axioms only). The other results, among them all statements on the numbers of start words, are not formalized."
+          "formal": "Partly. Theorem 3.1, the bound for the time of the last conversion and its sharpness, and Lemma 2.1, with part (b), that all entries are ±1 after it, are proved in Lean 4 with Mathlib (standard axioms only). The other results, among them all statements on the numbers of start words, are not formalized.",
+          "topic": "games",
+          "kind": "theorem"
         },
         {
           "dir": "common-quartets-caterpillars-and-a-tree",
           "number": "AMR-2026-068",
           "label": "N48",
-          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorems 3 and 5, on P_4(4) and P_5(4), and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorems 3 and 5 were verified by our own checker, which is not formally verified, and since version 5 also by the LRAT checker of the Lean standard library, whose soundness is proved in Lean; it was run as a compiled program."
+          "formal": "Partly. Theorem 1, the upper bound for P_k(4), the lower bound for P_k(4) stated after it, and Theorem 2, the lower bound for P_k(m) for m ≥ 4, all for all k ≥ 2, are proved in Lean 4 with Mathlib (standard axioms only), with common subtrees defined as in the text. Theorems 3 and 5, on P_4(4) and P_5(4), and the closed form after Theorem 2 are not formalized. The proofs of the SAT solver behind Theorems 3 and 5 were verified by our own checker, which is not formally verified, and since version 5 also by the LRAT checker of the Lean standard library, whose soundness is proved in Lean; it was run as a compiled program.",
+          "topic": "trees",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-060",
+            "AMR-2026-062"
+          ]
         },
         {
           "dir": "push-pull-synchronous-average",
           "number": "AMR-2026-069",
           "label": "N49",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-066"
+          ]
         },
         {
           "dir": "triangular-lattice-bar-packings",
           "number": "AMR-2026-070",
           "label": "N50",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1(a), the bounds 3k/(2k² + 1) ≤ t(k) ≤ 2k/(k² + 1) for every k ≥ 2 and t(2) = 2/3; t(3) ≥ 1/2 (Corollary 4); Proposition 9; and the upper bounds of Theorem 1(c) for k = 3, 4, 5, 6. The two lower bounds are proved there for every maximal packing, periodic or not. Theorem 1(b) and (d), the certificates and all lower bounds in the table of Theorem 1(c), so also the better bounds for k = 3, 4, 5, Corollary 7, Section 8 and Proposition 15 are not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1(a), the bounds 3k/(2k² + 1) ≤ t(k) ≤ 2k/(k² + 1) for every k ≥ 2 and t(2) = 2/3; t(3) ≥ 1/2 (Corollary 4); Proposition 9; and the upper bounds of Theorem 1(c) for k = 3, 4, 5, 6. The two lower bounds are proved there for every maximal packing, periodic or not. Theorem 1(b) and (d), the certificates and all lower bounds in the table of Theorem 1(c), so also the better bounds for k = 3, 4, 5, Corollary 7, Section 8 and Proposition 15 are not formalized.",
+          "topic": "geometry",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-044"
+          ]
         },
         {
           "dir": "signed-cyclic-words-trace-proof",
           "number": "AMR-2026-071",
           "label": "N51",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-067"
+          ]
         },
         {
           "dir": "fault-tolerant-locating-dominating-sets",
           "number": "AMR-2026-072",
           "label": "N53",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-058"
+          ]
         },
         {
           "dir": "signed-cyclic-words-density",
           "number": "AMR-2026-073",
           "label": "N52",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-071"
+          ]
         },
         {
           "dir": "signed-cyclic-words-one-minus-sign",
           "number": "AMR-2026-074",
           "label": "N54",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-071"
+          ]
         },
         {
           "dir": "connected-codes-regular-graphs",
           "number": "AMR-2026-075",
           "label": "N55",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "theorem",
+          "follows": [
+            "AMR-2026-058",
+            "AMR-2026-064",
+            "AMR-2026-072"
+          ]
         },
         {
           "dir": "subtraction-games-large-third-move-bound",
           "number": "AMR-2026-076",
           "label": "N56",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-061"
+          ]
         },
         {
           "dir": "explicit-range-fault-tolerant-codes",
           "number": "AMR-2026-077",
           "label": "N57",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-058",
+            "AMR-2026-072",
+            "AMR-2026-075"
+          ]
         },
         {
           "dir": "subtraction-games-kink-overlaps",
           "number": "AMR-2026-078",
           "label": "N58",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-076"
+          ]
         },
         {
           "dir": "extremal-word-waiting-times",
           "number": "AMR-2026-082",
           "label": "N59",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "theorem"
         },
         {
           "dir": "comparator-networks-one-displaced-element",
           "number": "AMR-2026-083",
           "label": "N60",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the Theorem, with standard comparators and with comparators in either direction, and the Corollary, for permutations of finitely many wires. Sequences with ties or with values in another ordered set, the remark on 1-correction networks, the depth of networks and the computations are not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the Theorem, with standard comparators and with comparators in either direction, and the Corollary, for permutations of finitely many wires. Sequences with ties or with values in another ordered set, the remark on 1-correction networks, the depth of networks and the computations are not formalized.",
+          "topic": "models",
+          "kind": "theorem"
         },
         {
           "dir": "power-law-reversible-reaction-steady-states",
           "number": "AMR-2026-086",
           "label": "N61",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial"
         },
         {
           "dir": "max-permanent-circulants-three-ones",
           "number": "AMR-2026-085",
           "label": "N62",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "theorem"
         },
         {
           "dir": "cut-games-middle-odd-cut",
           "number": "AMR-2026-087",
           "label": "N63",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
         },
         {
           "dir": "heraclitus-walks-steps-one-two",
           "number": "AMR-2026-088",
           "label": "N64",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial"
         },
         {
           "dir": "bethe-trees-algebraic-connectivity",
           "number": "AMR-2026-089",
           "label": "N65",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "nash-welfare-efx-bounded-values",
           "number": "AMR-2026-090",
           "label": "N66",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "theorem"
         },
         {
           "dir": "exact-range-fault-tolerant-locating-dominating",
           "number": "AMR-2026-079",
           "label": "N67",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-072",
+            "AMR-2026-077"
+          ]
         },
         {
           "dir": "loss-servers-stale-snapshots",
           "number": "AMR-2026-091",
           "label": "N68",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "theorem"
         },
         {
           "dir": "reversing-environments-fixation",
           "number": "AMR-2026-092",
           "label": "N69",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "theorem"
         },
         {
           "dir": "taxi-drive-cover-time",
           "number": "AMR-2026-093",
           "label": "N70",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial"
         },
         {
           "dir": "potts-product-image-convexity",
           "number": "AMR-2026-098",
           "label": "N71",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the classification of convexity in Theorem 1, for all q, d ≥ 2 and 0 ≤ β ≤ 1; Propositions 3.1 and 4.1; the description of the set by inequalities for three colours (Proposition 2.3); and the negative answer to Question 4 of Liu, Mani and Pernice read as a statement for all its parameters. Not formalized: the equality of the set with the set for all measures, the statement that it is one point for β = 1, Theorem 2 and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the classification of convexity in Theorem 1, for all q, d ≥ 2 and 0 ≤ β ≤ 1; Propositions 3.1 and 4.1; the description of the set by inequalities for three colours (Proposition 2.3); and the negative answer to Question 4 of Liu, Mani and Pernice read as a statement for all its parameters. Not formalized: the equality of the set with the set for all measures, the statement that it is one point for β = 1, Theorem 2 and the computations.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "tree-independence-plus-one",
           "number": "AMR-2026-100",
           "label": "N72",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Lemma 3 and Theorem 1, for the α-treewidth, the α-pathwidth and the α-treedepth. Theorem 2, the number of edges, the running time and the remarks of Section 5 are not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Lemma 3 and Theorem 1, for the α-treewidth, the α-pathwidth and the α-treedepth. Theorem 2, the number of edges, the running time and the remarks of Section 5 are not formalized.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "grundy-packing-well-covered-trees",
           "number": "AMR-2026-096",
           "label": "N73",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 (b), Theorem 2, the part of Corollary 3 on trees, Proposition 4, Lemma 7, Theorem 8 and the negative answer to the question on well-covered graphs. Not formalized: the part of Corollary 3 on forests, Lemma 9 as a separate statement, Propositions 10 and 11 (with the case of 14 vertices), the diameter 4 in the abstract, and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 (b), Theorem 2, the part of Corollary 3 on trees, Proposition 4, Lemma 7, Theorem 8 and the negative answer to the question on well-covered graphs. Not formalized: the part of Corollary 3 on forests, Lemma 9 as a separate statement, Propositions 10 and 11 (with the case of 14 vertices), the diameter 4 in the abstract, and the computations.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "graph-order-25-domination-self-centred",
           "number": "AMR-2026-097",
           "label": "N74",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, that the graph and its complement have radius and diameter 2 and that its domination number is 6, and that the conjecture is false. Section 4, on small orders, is not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, that the graph and its complement have radius and diameter 2 and that its domination number is 6, and that the conjecture is false. Section 4, on small orders, is not formalized.",
+          "topic": "codes",
+          "kind": "counterexample"
         },
         {
           "dir": "degeneracy-symmetric-difference-not-awesome",
           "number": "AMR-2026-101",
           "label": "N75",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, Corollary 2, the formula of Lemma 3, Theorems 4 and 5, and the two conclusions of Section 4.3. Not formalized: the remark that σ is not inheritable, the monotonicity of σ as a separate statement, the formulas for κ and α-κ and their monotonicity, the results quoted from [1], and the first, random construction."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, Corollary 2, the formula of Lemma 3, Theorems 4 and 5, and the two conclusions of Section 4.3. Not formalized: the remark that σ is not inheritable, the monotonicity of σ as a separate statement, the formulas for κ and α-κ and their monotonicity, the results quoted from [1], and the first, random construction.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "right-angle-free-plane-sets",
           "number": "AMR-2026-095",
           "label": "N76",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial"
         },
         {
           "dir": "temporal-voting-core",
           "number": "AMR-2026-099",
           "label": "N77",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, that every stable outcome provides Core for non-empty groups of voters and that such outcomes exist. Propositions 3 to 9, the algorithm and the case of weights are not formalized."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, that every stable outcome provides Core for non-empty groups of voters and that such outcomes exist. Propositions 3 to 9, the algorithm and the case of weights are not formalized.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "outer-mutual-visibility-vertex-removal",
           "number": "AMR-2026-103",
           "label": "N78",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, that no function of the number is a bound after the removal of a vertex, and the negative answer to Problem 6.1 of the source. Not formalized: the ratio in terms of the number of vertices, that the graph after the removal is a tree, Theorems 2 and 3, Lemma 4, Proposition 5 and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, that no function of the number is a bound after the removal of a vertex, and the negative answer to Problem 6.1 of the source. Not formalized: the ratio in terms of the number of vertices, that the graph after the removal is a tree, Theorems 2 and 3, Lemma 4, Proposition 5 and the computations.",
+          "topic": "codes",
+          "kind": "answers"
         },
         {
           "dir": "cyclic-sieving-packed-tree-labelings",
           "number": "AMR-2026-104",
           "label": "N79",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial"
         },
         {
           "dir": "universal-fields-two-row-classes",
           "number": "AMR-2026-107",
           "label": "N80",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial"
         },
         {
           "dir": "skating-system-manipulation",
           "number": "AMR-2026-111",
           "label": "N81",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "collaborating-walks-odd-time",
           "number": "AMR-2026-112",
           "label": "N82",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "answers"
         },
         {
           "dir": "chromatic-number-not-weakly-awesome",
           "number": "AMR-2026-114",
           "label": "N83",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, and that the chromatic number has a basic hyperparameterisation. Not formalized: the remarks of Section 3, the equalities ω(W_k) = α(W_k) = 2^k, and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, and that the chromatic number has a basic hyperparameterisation. Not formalized: the remarks of Section 3, the equalities ω(W_k) = α(W_k) = 2^k, and the computations.",
+          "topic": "graphs",
+          "kind": "answers",
+          "follows": [
+            "AMR-2026-101"
+          ]
         },
         {
           "dir": "temporal-droop-pav",
           "number": "AMR-2026-113",
           "label": "N84",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-099"
+          ]
         },
         {
           "dir": "kravitz-sets-window-126",
           "number": "AMR-2026-106",
           "label": "N85",
-          "formal": "Partly, with compiled code. In Lean 4 with Mathlib: both values of Theorem 1, and parts 1 and 2 of Corollary 2. Except for the example for p = 11, these theorems use native_decide, so they depend on the compilers of Lean and C and not only on the kernel and the standard axioms. The example for p = 11 and the soundness of the search program are proved with the standard axioms only. Not formalized: part 3 of Corollary 2, and the other values of the table as separate theorems."
+          "formal": "Partly, with compiled code. In Lean 4 with Mathlib: both values of Theorem 1, and parts 1 and 2 of Corollary 2. Except for the example for p = 11, these theorems use native_decide, so they depend on the compilers of Lean and C and not only on the kernel and the standard axioms. The example for p = 11 and the soundness of the search program are proved with the standard axioms only. Not formalized: part 3 of Corollary 2, and the other values of the table as separate theorems.",
+          "topic": "extremal",
+          "kind": "answers"
         },
         {
           "dir": "proportionality-axioms-any-quota",
           "number": "AMR-2026-102",
           "label": "N86",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "online-efx-prediction-accuracy",
           "number": "AMR-2026-116",
           "label": "N87",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "near-optimal-matchings",
           "number": "AMR-2026-117",
           "label": "N88",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 with its constant, and Corollary 2. Not formalized: Proposition 6 as stated, Proposition 7 and the lower bound for the constant, the remark in Section 4, which cases were known, and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 with its constant, and Corollary 2. Not formalized: Proposition 6 as stated, Proposition 7 and the lower bound for the constant, the remark in Section 4, which cases were known, and the computations.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "run-lengths-all-one-patterns",
           "number": "AMR-2026-125",
           "label": "N89",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers"
         },
         {
           "dir": "gaussian-distance-to-convexity",
           "number": "AMR-2026-126",
           "label": "N90",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial"
         },
         {
           "dir": "compositional-graphoids-count",
           "number": "AMR-2026-127",
           "label": "N91",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "phylogenetic-diversity-orchard-networks",
           "number": "AMR-2026-105",
           "label": "N92",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "answers"
         },
         {
           "dir": "simultaneous-histories-huffman-trees",
           "number": "AMR-2026-115",
           "label": "N93",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "answers"
         },
         {
           "dir": "fair-shares-varied-pairs-simple",
           "number": "AMR-2026-118",
           "label": "N94",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollaries 1 and 2. Not formalized: the remark in Section 1 that the graph has cycles, and the computer checks of Section 4."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollaries 1 and 2. Not formalized: the remark in Section 1 that the graph has cycles, and the computer checks of Section 4.",
+          "topic": "games",
+          "kind": "answers"
         },
         {
           "dir": "decomposition-before-gluing",
           "number": "AMR-2026-121",
           "label": "N95",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial"
         },
         {
           "dir": "local-words-odd-wheels",
           "number": "AMR-2026-124",
           "label": "N96",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "frequent-sumset-sizes-threshold",
           "number": "AMR-2026-128",
           "label": "N97",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial"
         },
         {
           "dir": "near-optimal-small-paths",
           "number": "AMR-2026-130",
           "label": "N98",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 with its constant, and Corollary 2. Not formalized: which cases were known, the remarks on components with five or more vertices, and the computations and the search in Section 7."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 with its constant, and Corollary 2. Not formalized: which cases were known, the remarks on components with five or more vertices, and the computations and the search in Section 7.",
+          "topic": "graphs",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-117"
+          ]
         },
         {
           "dir": "coning-cofactor-circuits",
           "number": "AMR-2026-122",
           "label": "N99",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "chores-expected-costs-ef1",
           "number": "AMR-2026-123",
           "label": "N100",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial"
         },
         {
           "dir": "cover-time-equal-after-edge",
           "number": "AMR-2026-131",
           "label": "N101",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorems 1 and 2 and the negations of both conjectures. Not formalized: the formula of Section 3 for general R, the example with 12 vertices and the searches."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorems 1 and 2 and the negations of both conjectures. Not formalized: the formula of Section 3 for general R, the example with 12 vertices and the searches.",
+          "topic": "processes",
+          "kind": "counterexample"
         },
         {
           "dir": "bin-packing-per-bin-delay",
           "number": "AMR-2026-133",
           "label": "N102",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "z4z8-additive-hadamard-codes",
           "number": "AMR-2026-135",
           "label": "N103",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers"
         },
         {
           "dir": "randomized-zero-forcing-throttling",
           "number": "AMR-2026-138",
           "label": "N104",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial"
         },
         {
           "dir": "online-ramsey-stars-long-paths",
           "number": "AMR-2026-140",
           "label": "N105",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial"
         },
         {
           "dir": "schur-numbers-single-green-equation",
           "number": "AMR-2026-142",
           "label": "N106",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, and for every k ≥ 6 other than 10, 11, 12 a colouring of the numbers from 1 to S_k that passes the test, where S_k is defined by the formula of the source. Not formalized: that this formula gives the Schur number, the cases k = 3, 4, 5, 10, 11, 12, and the counts of colourings."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, and for every k ≥ 6 other than 10, 11, 12 a colouring of the numbers from 1 to S_k that passes the test, where S_k is defined by the formula of the source. Not formalized: that this formula gives the Schur number, the cases k = 3, 4, 5, 10, 11, 12, and the counts of colourings.",
+          "topic": "extremal",
+          "kind": "answers"
         },
         {
           "dir": "iterated-round-robin",
           "number": "AMR-2026-144",
           "label": "N107",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Conjecture 3.15 of the source. Not formalized: the remark on which items are exchanged, and the programs."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Conjecture 3.15 of the source. Not formalized: the remark on which items are exchanged, and the programs.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "rational-conics-and-polygon-degree",
           "number": "AMR-2026-145",
           "label": "N108",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial"
         },
         {
           "dir": "unit-disk-obstacles-binary-trees",
           "number": "AMR-2026-149",
           "label": "N109",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers"
         },
         {
           "dir": "untouchable-sets-2q-plus-1",
           "number": "AMR-2026-132",
           "label": "N110",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial"
         },
         {
           "dir": "two-token-sliding-grids-tori",
           "number": "AMR-2026-147",
           "label": "N111",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "mostar-equality-cores-exponential",
           "number": "AMR-2026-148",
           "label": "N112",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "no-exact-pq-hyperplane-splitting",
           "number": "AMR-2026-150",
           "label": "N113",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 for finite sets, Theorem 2 for finite sets and for measures, and the main theorem for α = 1/2, for finite sets in general position and for measures. Not formalized: Theorems 3 and 4, the main theorem for α below 1/2, the explicit construction in the plane, the remarks and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 for finite sets, Theorem 2 for finite sets and for measures, and the main theorem for α = 1/2, for finite sets in general position and for measures. Not formalized: Theorems 3 and 4, the main theorem for α below 1/2, the explicit construction in the plane, the remarks and the computations.",
+          "topic": "geometry",
+          "kind": "answers"
         },
         {
           "dir": "shortened-universal-cycles",
           "number": "AMR-2026-151",
           "label": "N114",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the theorem, for all n ≥ 3 and d ≥ 2 and the whole range of lengths. Not formalized: the program and its computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): the theorem, for all n ≥ 3 and d ≥ 2 and the whole range of lengths. Not formalized: the program and its computations.",
+          "topic": "words",
+          "kind": "answers"
         },
         {
           "dir": "seeing-the-robber-hamming-graphs",
           "number": "AMR-2026-152",
           "label": "N115",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, the exact value for d = 3, both bounds, for every n ≥ 1. Not formalized: Theorems 2 and 3 on general d, and the computations."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, the exact value for d = 3, both bounds, for every n ≥ 1. Not formalized: Theorems 2 and 3 on general d, and the computations.",
+          "topic": "games",
+          "kind": "counterexample"
         },
         {
           "dir": "acyclic-cuts-tournaments",
           "number": "AMR-2026-153",
           "label": "N116",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "temporal-path-cover-stars",
           "number": "AMR-2026-155",
           "label": "N117",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "zarankiewicz-below-design-threshold",
           "number": "AMR-2026-157",
           "label": "N118",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "counterexample"
         },
         {
           "dir": "doubly-prime-stable-marriage",
           "number": "AMR-2026-158",
           "label": "N119",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "roommate-swapping-not-strategy-proof",
           "number": "AMR-2026-159",
           "label": "N120",
-          "formal": "Partly. In Lean 4 (core only, no Mathlib; axiom propext only): the instance with six agents, under every selection rule, also one that depends on the reports and on the history. Not formalized: the extension to more agents, and the program."
+          "formal": "Partly. In Lean 4 (core only, no Mathlib; axiom propext only): the instance with six agents, under every selection rule, also one that depends on the reports and on the history. Not formalized: the extension to more agents, and the program.",
+          "topic": "choice",
+          "kind": "answers"
         },
         {
           "dir": "suffixient-set-sensitivity",
           "number": "AMR-2026-161",
           "label": "N121",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers"
         },
         {
           "dir": "z8-hadamard-codes-length-16",
           "number": "AMR-2026-146",
           "label": "N122",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "counterexample"
         },
         {
           "dir": "pareto-equilibria-reachability",
           "number": "AMR-2026-160",
           "label": "N123",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers"
         },
         {
           "dir": "resistance-curvature-products",
           "number": "AMR-2026-163",
           "label": "N124",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "gap-free-graphs-matching-bound",
           "number": "AMR-2026-165",
           "label": "N125",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "biseparable-bases-spans-distinguishable",
           "number": "AMR-2026-166",
           "label": "N126",
-          "formal": "Partly. In Lean 4 (core only, no Mathlib; axiom propext only): the finite statements on integer vectors behind Theorem 1, for three qubits. Not formalized: measurements, protocols, the property of being an unextendible biseparable basis, and the three-qutrit computation."
+          "formal": "Partly. In Lean 4 (core only, no Mathlib; axiom propext only): the finite statements on integer vectors behind Theorem 1, for three qubits. Not formalized: measurements, protocols, the property of being an unextendible biseparable basis, and the three-qutrit computation.",
+          "topic": "models",
+          "kind": "counterexample"
         },
         {
           "dir": "hitting-set-bounded-piercing-ptas",
           "number": "AMR-2026-167",
           "label": "N127",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial"
         },
         {
           "dir": "approval-ranking-turns",
           "number": "AMR-2026-168",
           "label": "N128",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial"
         },
         {
           "dir": "s-club-cluster-edge-deletion-fvs",
           "number": "AMR-2026-169",
           "label": "N129",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "two-stage-stateful-traversals",
           "number": "AMR-2026-172",
           "label": "N130",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "frank-wolfe-adaptive-steps-distance-rate",
           "number": "AMR-2026-174",
           "label": "N131",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "quad-array-transposes",
           "number": "AMR-2026-175",
           "label": "N132",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, Corollary 2, Remarks 3 and 4, and the statement that the array of Figure 1 of the source is a quad array. Not formalized: the other computations of Section 4."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1, Corollary 2, Remarks 3 and 4, and the statement that the array of Figure 1 of the source is a quad array. Not formalized: the other computations of Section 4.",
+          "topic": "extremal",
+          "kind": "answers"
         },
         {
           "dir": "broadcast-graphs-without-universal-vertex",
           "number": "AMR-2026-182",
           "label": "N133",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers"
         },
         {
           "dir": "identifying-codes-range-lower-bound",
           "number": "AMR-2026-094",
           "label": "N134",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-058"
+          ]
         },
         {
           "dir": "acceptable-graphs-rigidity-matroid",
           "number": "AMR-2026-108",
           "label": "N135",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "transparent-rectangle-visibility-14-edges",
           "number": "AMR-2026-162",
           "label": "N136",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers"
         },
         {
           "dir": "tars-graphs-pancyclic",
           "number": "AMR-2026-171",
           "label": "N137",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial"
         },
         {
           "dir": "crown-free-linear-hypergraphs",
           "number": "AMR-2026-176",
           "label": "N138",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial"
         },
         {
           "dir": "nash-welfare-friends-hardness",
           "number": "AMR-2026-181",
           "label": "N139",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "theorem"
         },
         {
           "dir": "triple-arrays-affine-planes",
           "number": "AMR-2026-183",
           "label": "N140",
-          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, for all prime powers q > 2. Not formalized: Remark 3, the second table of Section 3, the identification of the odd case with the array of Bagchi and Bagchi, and the computations of Section 6."
+          "formal": "Partly. In Lean 4 with Mathlib (standard axioms only): Theorem 1 and Corollary 2, for all prime powers q > 2. Not formalized: Remark 3, the second table of Section 3, the identification of the odd case with the array of Bagchi and Bagchi, and the computations of Section 6.",
+          "topic": "extremal",
+          "kind": "answers"
         },
         {
           "dir": "sharp-ternary-bwt-images",
           "number": "AMR-2026-185",
           "label": "N141",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial"
         },
         {
           "dir": "coalition-announcements-four-states",
           "number": "AMR-2026-186",
           "label": "N142",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers"
         },
         {
           "dir": "envy-cycle-best-responses-ef1",
           "number": "AMR-2026-188",
           "label": "N143",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial"
         },
         {
           "dir": "acyclic-cuts-fixed-bounds",
           "number": "AMR-2026-189",
           "label": "N144",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
+          "follows": [
+            "AMR-2026-153"
+          ]
         },
         {
           "dir": "guillotine-rectangulations-vertex-guarding",
           "number": "AMR-2026-192",
           "label": "N145",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers"
         },
         {
           "dir": "colex-ranking-necklaces",
           "number": "AMR-2026-196",
           "label": "N146",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial"
         }
       ]
     },
@@ -1168,7 +1610,8 @@
           "dir": "bunt-attempts",
           "number": "AMR-2026-080",
           "label": "B1",
-          "formal": "None. Nothing in this report is formalized."
+          "formal": "None. Nothing in this report is formalized.",
+          "lean": "none"
         }
       ]
     }
