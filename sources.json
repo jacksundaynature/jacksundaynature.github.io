@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "49d91567233ca8e896b96ac21d7bde23ada3676b",
+      "commit": "20c3809ab82d77a60e38d9eb98f0a6d4a7dbbcc9",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2214,6 +2214,69 @@
           "dir": "eulerian-extremal-pairs",
           "number": "AMR-2026-263",
           "label": "N213",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "triple-rendezvous-two-cycles",
+          "number": "AMR-2026-264",
+          "label": "N214",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "complete-filtering",
+          "number": "AMR-2026-265",
+          "label": "N215",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "counterexample",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "string-assembly-stabilization",
+          "number": "AMR-2026-266",
+          "label": "N216",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "coloring-slides-vertex-cover",
+          "number": "AMR-2026-267",
+          "label": "N217",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "longest-zeckendorf-plays",
+          "number": "AMR-2026-268",
+          "label": "N218",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "reselect-monotone-transitions",
+          "number": "AMR-2026-269",
+          "label": "N219",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "stationary-bias-stuck-subsets",
+          "number": "AMR-2026-270",
+          "label": "N220",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "words",
           "kind": "partial",
