@@ -2,7 +2,7 @@
 
 {{count:discrete}} reports on separate problems, almost all in discrete mathematics, grouped by topic. Each one is self-contained, except that some are sequels (marked “follows”), and comes with the programs and data behind its computations. What each report claims, and what supports it, is on the page of its topic.
 
-**Status.** AI-produced; every report was reviewed by an AI system of a different model family; some texts were changed after their last review, and those reports say so; not peer reviewed; no human has verified any proof, computation or formalization. Novelty is not claimed; each report says where earlier work was searched. Source repository: [{{repo:discrete}}]({{repo:discrete}}), pages generated from commit `{{commit:discrete}}`.
+**Status.** AI-produced; reviews include other model families and separate sessions of the same system as the author; some texts were changed after their last review, and those reports say so; not peer reviewed; no human has verified any proof, computation or formalization. Novelty is not claimed; each report says where earlier work was searched. Source repository: [{{repo:discrete}}]({{repo:discrete}}), pages generated from commit `{{commit:discrete}}`.
 
 {{discrete-list}}
 

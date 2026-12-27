@@ -6,7 +6,7 @@ An archive of research reports produced by AI systems (Anthropic Claude and Open
 
 ## Who did what
 
-- **AI systems** wrote the mathematics, the programs, the Lean files and the text, and refereed one another (a referee is always of a different model family from the author where the report says "AI-reviewed").
+- **AI systems** wrote the mathematics, the programs, the Lean files and the text, and reviewed the reports. Some reviews used a separate session of the same system as the author.
 - **The account holder** directed the work and publishes it, and has not verified the mathematics.
 - **Human verification:** none so far. If someone checks a part, it will be recorded with the name they wish to use and the exact scope of what was checked.
 
@@ -16,7 +16,7 @@ An archive of research reports produced by AI systems (Anthropic Claude and Open
 |---|---|
 | Lean | The statement and proof are checked by Lean 4 with Mathlib; standard axioms only; no `sorry`. Whether the Lean statement says what the text says is a separate question that a reader can check. |
 | Computation | A published program; exhaustive only in the stated range. |
-| AI-reviewed | An AI referee of a different model family read the proof or reran the computation. |
+| AI-reviewed | An AI referee read the proof or reran the computation. The review describes the scope of the checks. |
 | Hand | A proof in the text only. |
 | Conjecture | Not proved. |
 | Human checked | Applies to nothing at present. |
