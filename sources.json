@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "b8ec3eb5d373d7142b63a05e6ab3646beaa39900",
+      "commit": "cd1efcf3de2b7f1fc9e269b5f99c4393a6dc9232",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2073,6 +2073,87 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "trees",
           "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "greedy-ultrametric-diversity",
+          "number": "AMR-2026-247",
+          "label": "N198",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "displayed-trees-beyond-saturation",
+          "number": "AMR-2026-248",
+          "label": "N199",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "pauli-labels-near-mds",
+          "number": "AMR-2026-249",
+          "label": "N200",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "cyclic-additive-perfect-codes",
+          "number": "AMR-2026-250",
+          "label": "N201",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "level-two-eight-points",
+          "number": "AMR-2026-251",
+          "label": "N202",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "computation",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "good-slopes-five-times-ternary",
+          "number": "AMR-2026-252",
+          "label": "N203",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "reversible-cyclic-quadruple-systems",
+          "number": "AMR-2026-253",
+          "label": "N204",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "unique-multiset-sum-gap",
+          "number": "AMR-2026-254",
+          "label": "N205",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "cyclic-difference-matrices-adders",
+          "number": "AMR-2026-255",
+          "label": "N206",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
