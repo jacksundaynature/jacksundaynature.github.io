@@ -45,6 +45,6 @@ The source repositories carry their own licence files (Apache-2.0 for the factor
 
 ## Visit statistics
 
-Since 27 December 2026 this site has used Google Tag Manager and Google Analytics to count visits. Storage is denied by default through Google's consent mode, so these tools set no cookies here, and advertising features are off. Each page view still sends a request to Google, which contains technical data such as the page address, the browser type and the IP address. A browser extension that blocks trackers stops this, and the site works in the same way without it.
+Since 27 December 2026 this site has used Google Tag Manager and Google Analytics to count visits. Google Analytics sets cookies here (their names begin with `_ga`) to tell visits apart. For visitors in the European Economic Area, the United Kingdom and Switzerland, storage is denied through Google's consent mode, and no analytics cookies are set. Advertising storage and advertising personalization are denied everywhere. In all cases each page view sends a request to Google, which contains technical data such as the page address, the browser type and the IP address. Blocking cookies or using a browser extension that blocks trackers stops the cookies or the counting, and the site works in the same way without them.
 
 <!-- description: Who did what, the levels of evidence, how the pages are generated, how to cite a report, and how corrections are handled. -->

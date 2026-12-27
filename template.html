@@ -3,11 +3,13 @@
 <head>
 <script>
 /* Google Tag Manager, only on the public site (not in local builds or when the PDF files are printed).
-   All storage is denied by default, so no cookies are set. */
+   Advertising storage is always denied.  Analytics cookies are allowed, except in the EEA, the UK and Switzerland. */
 if (location.hostname === "jacksundaynature.github.io") {
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag("consent", "default", {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied"});
+  gtag("consent", "default", {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied",
+    region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"]});
+  gtag("consent", "default", {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted"});
   gtag("set", "ads_data_redaction", true);
   gtag("js", new Date());
   var g = document.createElement("script");
@@ -52,6 +54,6 @@ $endfor$
 $body$
 </main>
 </div>
-<footer><div class="wrap">These pages are generated from the public repositories at fixed commits; see <a href="$root$about/">About and citing</a>. Not a journal. Visits are counted without cookies; see <a href="$root$about/#visit-statistics">Visit statistics</a>. <a href="$root$feed.xml">Feed of new versions</a>.</div></footer>
+<footer><div class="wrap">These pages are generated from the public repositories at fixed commits; see <a href="$root$about/">About and citing</a>. Not a journal. Visits are counted with Google Analytics; see <a href="$root$about/#visit-statistics">Visit statistics</a>. <a href="$root$feed.xml">Feed of new versions</a>.</div></footer>
 </body>
 </html>
