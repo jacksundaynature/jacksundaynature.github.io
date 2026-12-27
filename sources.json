@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "9a01be4210a393ea69632e810a8571243812242d",
+      "commit": "d95579187e389d3bf395350bd87d7216667fdd04",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1837,6 +1837,45 @@
           "topic": "trees",
           "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "identifying-open-codes-degree-no-four-cycles",
+          "number": "AMR-2026-217",
+          "label": "N172",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "visible-robber-hamming-dimension-four",
+          "number": "AMR-2026-218",
+          "label": "N173",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "follows": [
+            "AMR-2026-152"
+          ],
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (draft review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "locating-dominating-sets-cubic-graphs",
+          "number": "AMR-2026-219",
+          "label": "N174",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "mixed-updating-complete-bipartite-graphs",
+          "number": "AMR-2026-222",
+          "label": "N175",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini and a separate OpenAI Codex session (reviews), Anthropic Claude (commission)"
         }
       ]
     },
