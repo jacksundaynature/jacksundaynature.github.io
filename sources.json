@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "cd1efcf3de2b7f1fc9e269b5f99c4393a6dc9232",
+      "commit": "49d91567233ca8e896b96ac21d7bde23ada3676b",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2153,6 +2153,69 @@
           "label": "N206",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "binary-distance-gaps",
+          "number": "AMR-2026-256",
+          "label": "N207",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "principal-latin-isotopes",
+          "number": "AMR-2026-257",
+          "label": "N208",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "figure-three-reset-threshold",
+          "number": "AMR-2026-258",
+          "label": "N209",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "pure-threshold-words",
+          "number": "AMR-2026-259",
+          "label": "N210",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "word-subtraction-dfa-size",
+          "number": "AMR-2026-261",
+          "label": "N211",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "two-codeword-lengths",
+          "number": "AMR-2026-262",
+          "label": "N212",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "eulerian-extremal-pairs",
+          "number": "AMR-2026-263",
+          "label": "N213",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
