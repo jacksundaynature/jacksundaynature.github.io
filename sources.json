@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "8f2cf9b6fa389ffa8f7771bbde50b9cf0a5396d8",
+      "commit": "9a01be4210a393ea69632e810a8571243812242d",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1801,6 +1801,42 @@
           "topic": "codes",
           "kind": "partial",
           "producers": "Google Gemini, Anthropic Claude"
+        },
+        {
+          "dir": "sol-s5-semiproduct-finite-model",
+          "number": "AMR-2026-213",
+          "label": "N168",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "binary-rank-metric-intersecting-codes",
+          "number": "AMR-2026-214",
+          "label": "N169",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "tree-best-mixing-time-order-diameter",
+          "number": "AMR-2026-215",
+          "label": "N170",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "partial",
+          "producers": "OpenAI Codex (results, proofs, programs and text), Google Gemini (partial draft review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "level-four-networks-quinnets",
+          "number": "AMR-2026-216",
+          "label": "N171",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
         }
       ]
     },
