@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "90b52d29c779f80765eb28fdb7d254e1b19f8015",
+      "commit": "f936795699b178a1397b06bcc5b7e6ed7b56989d",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -1937,6 +1937,69 @@
           "label": "N182",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "choice",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (draft review and further check of repairs), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "fractional-arc-colorings-square-grids",
+          "number": "AMR-2026-232",
+          "label": "N183",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (draft review and further check of repairs), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "neumaier-coherent-rank-five",
+          "number": "AMR-2026-233",
+          "label": "N184",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "total-acquisition-hexagonal-10-by-22",
+          "number": "AMR-2026-234",
+          "label": "N185",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "vertex-orders-excedance-polynomials",
+          "number": "AMR-2026-235",
+          "label": "N186",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "symmetric-oriented-path-deletion",
+          "number": "AMR-2026-236",
+          "label": "N187",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "king-strips-height-nine",
+          "number": "AMR-2026-237",
+          "label": "N188",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "producers": "OpenAI Codex (report, certificates and verification programs), OpenAI Codex in separate sessions (draft review and earlier-work comparison), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "graphical-descents-log-concavity",
+          "number": "AMR-2026-238",
+          "label": "N189",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (draft review and further check of repairs), Anthropic Claude (commission)"
         }
