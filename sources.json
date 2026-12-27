@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "de95dad07379f030450bd837f9c808197c5379fa",
+      "commit": "cc395fd12029663d6b27dcbf342c618da030489a",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2279,6 +2279,51 @@
           "label": "N220",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "words",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "two-forces",
+          "number": "AMR-2026-271",
+          "label": "N221",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "directional-localization-rounds",
+          "number": "AMR-2026-272",
+          "label": "N222",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "zero-forcing-joins",
+          "number": "AMR-2026-273",
+          "label": "N223",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "boolean-interval-packing",
+          "number": "AMR-2026-274",
+          "label": "N224",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "stationary-visit-minors",
+          "number": "AMR-2026-275",
+          "label": "N225",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
