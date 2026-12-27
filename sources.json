@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "cc395fd12029663d6b27dcbf342c618da030489a",
+      "commit": "55ae693e3c0c7376577ed7a50ba1776b46bafc72",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2324,6 +2324,51 @@
           "label": "N225",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "models",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "seven-unequal-boxes",
+          "number": "AMR-2026-276",
+          "label": "N226",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "quandle-maximal-paths",
+          "number": "AMR-2026-277",
+          "label": "N227",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "cograph-diamond-closure",
+          "number": "AMR-2026-278",
+          "label": "N228",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "corona-linearity",
+          "number": "AMR-2026-279",
+          "label": "N229",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "rack-quandle-counts",
+          "number": "AMR-2026-280",
+          "label": "N230",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
