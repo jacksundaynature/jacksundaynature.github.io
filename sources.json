@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "f936795699b178a1397b06bcc5b7e6ed7b56989d",
+      "commit": "b8ec3eb5d373d7142b63a05e6ab3646beaa39900",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2002,6 +2002,78 @@
           "topic": "words",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (draft review and further check of repairs), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "four-colour-caterpillars",
+          "number": "AMR-2026-239",
+          "label": "N190",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "backgammon-parking-fibres",
+          "number": "AMR-2026-240",
+          "label": "N191",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "toric-matchings-width-five",
+          "number": "AMR-2026-241",
+          "label": "N192",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "connected-rank-pjr-selection",
+          "number": "AMR-2026-242",
+          "label": "N193",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "catalan-functions-length-bound",
+          "number": "AMR-2026-243",
+          "label": "N194",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "semi-connectedness-ascent-symmetry",
+          "number": "AMR-2026-244",
+          "label": "N195",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "pairwise-ranking-compression",
+          "number": "AMR-2026-245",
+          "label": "N196",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "extinction-cascade-diversity",
+          "number": "AMR-2026-246",
+          "label": "N197",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
     },
