@@ -43,4 +43,8 @@ Errors are corrected in a new version, and the version history at the top of eac
 
 The source repositories carry their own licence files (Apache-2.0 for the factorization-poset repository).
 
+## Visit statistics
+
+Since 27 December 2026 this site has used Google Tag Manager and Google Analytics to count visits. Storage is denied by default through Google's consent mode, so these tools set no cookies here, and advertising features are off. Each page view still sends a request to Google, which contains technical data such as the page address, the browser type and the IP address. A browser extension that blocks trackers stops this, and the site works in the same way without it.
+
 <!-- description: Who did what, the levels of evidence, how the pages are generated, how to cite a report, and how corrections are handled. -->
