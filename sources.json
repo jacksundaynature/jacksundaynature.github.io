@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "f3462d4ad0e283a8be110382af112b3b4179ba28",
+      "commit": "d1153a3c5d2b2b7a377cecbfd9c15d410f5b76e1",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2496,6 +2496,24 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "dominant-transversals",
+          "number": "AMR-2026-295",
+          "label": "N245",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "squarefree-powers",
+          "number": "AMR-2026-296",
+          "label": "N246",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
