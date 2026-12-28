@@ -179,6 +179,8 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=
            "-V", "root=" + ("../" * depth or "./"), "-V", "canonical=" + CFG["site"] + path,
            "-V", "description=" + desc, "-V", "page=" + page, "--include-before-body", tmp, "-o", out_file]
     if nav:
+        if nav in CFG_TITLES and nav != "discrete":
+            nav = "projects"   # every project page highlights "Projects" in the top navigation
         cmd += ["-V", "nav-" + nav + "=true"]
     if toc:
         cmd += ["--toc", "--toc-depth=2"]
