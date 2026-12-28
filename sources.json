@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "ef14147a268c41cf4e05eed671efacf48dc44450",
+      "commit": "1bc4cbc28d8beac431be70b70ef907c0d598369d",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2865,6 +2865,15 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",
           "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "berger-lens-intervals",
+          "number": "AMR-2026-336",
+          "label": "N286",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
