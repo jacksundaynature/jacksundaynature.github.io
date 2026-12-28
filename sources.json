@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "efc18625fef300fc77f2744295e41a668f788935",
+      "commit": "cd943aee11cdcba6f812225fd4ecf87daea6a921",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2403,6 +2403,24 @@
           "dir": "ramanujan-zero-thresholds",
           "number": "AMR-2026-284",
           "label": "N234",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "polygonal-curve-normals",
+          "number": "AMR-2026-285",
+          "label": "N235",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "rademacher-third-moment",
+          "number": "AMR-2026-286",
+          "label": "N236",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
