@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "17e78ced736a9ad7a600f2b2c6d0187b03360077",
+      "commit": "dbe88fa9899a97e6a009689975a17d68693d6b31",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2817,6 +2817,24 @@
           "dir": "steklov-local-volume",
           "number": "AMR-2026-330",
           "label": "N280",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "magnetic-neumann-crossings",
+          "number": "AMR-2026-331",
+          "label": "N281",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "maxwell-first-cluster",
+          "number": "AMR-2026-332",
+          "label": "N282",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
