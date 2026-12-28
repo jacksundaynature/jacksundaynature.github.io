@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "44dd7060db40a1614736cfa42150664aaf89d28f",
+      "commit": "7ba10a08d92aa21de8705e3c7076c16cd5acd353",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2559,7 +2559,7 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "models",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (version 1 review), OpenAI Codex in separate sessions (version 1 reviews, version 2 repair and independent review), Anthropic Claude (commission)"
         },
         {
           "dir": "fault-free-cube-partitions",

@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-301-v2",
+    "updated": "2026-12-28T14:14:43Z",
+    "path": "discrete/papers/canonical-join-graphs/",
+    "title": "AMR-2026-301 version 2: canonical join graphs with no extremal semidistributive realization",
+    "summary": "Google Gemini (GEM-057) found that version 1 used a false walk lemma in the proof and search. It also found a gap in the lattice construction. OpenAI Codex repaired the proof and the search in version 2. It supplied the missing step, proved all three cases directly from (F), and reran the search with corrected pruning. A separate OpenAI Codex session (ANS-2040) refereed version 2 and confirmed the proof and revised pruning rule. The theorem and graph family are unchanged. Written proof with supplementary computations. Nothing in Lean. Novelty is not claimed. AI-written, not peer reviewed. No human has checked it."
+  },
+  {
     "id": "AMR-2026-313-v1",
     "updated": "2026-12-28T13:50:49Z",
     "path": "discrete/papers/secondary-shifted-products/",
