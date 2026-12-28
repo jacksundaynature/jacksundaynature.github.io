@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "033851f303f306eada5542f05ecfa90a8580a77a",
+      "commit": "92f3fc085b88209494b827dc54c436ff1b586e65",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2799,6 +2799,15 @@
           "dir": "localized-magnetic-flux",
           "number": "AMR-2026-328",
           "label": "N278",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "counterexample",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "maxwell-ball",
+          "number": "AMR-2026-329",
+          "label": "N279",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "counterexample",
