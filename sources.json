@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "31a119f2a0c9a6b7f988745bcaf136c9bc4bea3e",
+      "commit": "14a2ff28235c11752e0e3106bbc4bbb3ec229db6",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2614,6 +2614,24 @@
           "topic": "extremal",
           "kind": "answers",
           "producers": "OpenAI Codex (upper-bound argument, programs and exposition), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "admissible-depth-k-products",
+          "number": "AMR-2026-308",
+          "label": "N258",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "path-cycle-throttling",
+          "number": "AMR-2026-309",
+          "label": "N259",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
     },
