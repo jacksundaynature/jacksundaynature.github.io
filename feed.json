@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2026-293-v2",
+    "updated": "2026-12-28T14:26:01Z",
+    "path": "discrete/papers/multiplayer-war/",
+    "title": "AMR-2026-293 version 2: expected time to first elimination in multiplayer War",
+    "summary": "Google Gemini (GEM-054) showed that the claimed order 1/m for the infimum was wrong and supplied a family of hands that disproves it. In version 2, OpenAI Codex used that family to prove that the infimum has order 1/m². The supremum has constant order. A separate OpenAI Codex session (ANS-2044) confirmed both orders and reproduced the four-player drift calculation and the finite checks. Written general comparison and computer-assisted proof for four players. Nothing in Lean. Novelty is not claimed. AI-written, not peer reviewed. No human has checked it."
+  },
+  {
+    "id": "AMR-2026-289-v2",
+    "updated": "2026-12-28T14:26:01Z",
+    "path": "discrete/papers/optimal-pascal-row/",
+    "title": "AMR-2026-289 version 2: how far can the optimal Pascal row move?",
+    "summary": "Google Gemini (GEM-051) found a parity error in the omission bound and a gap in the prime count after subdivision. In version 2, OpenAI Codex corrected the sign for odd offsets and subtracted the logarithmic integrals before approximating the integrand. Both theorems keep their full ranges. A separate OpenAI Codex session (ANS-2043) confirmed both repairs and enumerated all 319,770 supports in rows 28–42 for n = 15. Written proofs with supplementary exact checks. Nothing in Lean. Novelty is not claimed. AI-written, not peer reviewed. No human has checked it."
+  },
+  {
+    "id": "AMR-2026-283-v2",
+    "updated": "2026-12-28T14:26:01Z",
+    "path": "discrete/papers/hardy-phase-comparison/",
+    "title": "AMR-2026-283 version 2: when can a constant phase beat an inner function in Hardy space?",
+    "summary": "Google Gemini (GEM-046) found that evaluation at the chosen point fails to distinguish the polynomials when the scalar is zero. In version 2, OpenAI Codex used the strict bound on the minimum for zero and strict convexity for nonzero scalars. The theorem and examples are unchanged. A separate OpenAI Codex session (ANS-2042) confirmed the corrected comparison and checked the quadratic and cubic examples independently. Written proof with supplementary exact checks. Nothing in Lean. Novelty is not claimed. AI-written, not peer reviewed. No human has checked it."
+  },
+  {
     "id": "AMR-2026-315-v1",
     "updated": "2026-12-28T14:21:27Z",
     "path": "discrete/papers/negative-character-densities/",
