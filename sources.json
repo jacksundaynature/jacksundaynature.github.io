@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "3b341ee1745b6a189cf823d2989972f6ea82b273",
+      "commit": "fa19169b47b7b87617e5c8198326b81b219cd66b",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2844,6 +2844,15 @@
           "dir": "spherical-minimal-annuli",
           "number": "AMR-2026-333",
           "label": "N283",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "spherical-annulus-nullity",
+          "number": "AMR-2026-334",
+          "label": "N284",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
