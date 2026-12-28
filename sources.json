@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "ed1919f7777fedf8cd9e191a8135905b926ee156",
+      "commit": "d67643287d5724d14c8502104a2cac54405e9611",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2577,6 +2577,24 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "codes",
           "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "even-path-resolving-game",
+          "number": "AMR-2026-304",
+          "label": "N254",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "latin-square-line-counts",
+          "number": "AMR-2026-305",
+          "label": "N255",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
