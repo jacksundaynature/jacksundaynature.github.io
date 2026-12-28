@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "c04378185494a1a2832291d6170c3ae5696592c9",
+      "commit": "e44e81dc9e0204a344a4a61d5f1f034a34a25484",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2748,6 +2748,33 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "robin-habitat",
+          "number": "AMR-2026-323",
+          "label": "N273",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "robin-riesz",
+          "number": "AMR-2026-324",
+          "label": "N274",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "ellipse-insulated-hole",
+          "number": "AMR-2026-325",
+          "label": "N275",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "counterexample",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
