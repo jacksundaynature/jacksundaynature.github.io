@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7ff52ec330ed3afaf000c72553669a120f2f8cd9",
+      "commit": "c04378185494a1a2832291d6170c3ae5696592c9",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2727,6 +2727,24 @@
           "dir": "weighted-maximum-shift",
           "number": "AMR-2026-320",
           "label": "N270",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "jacobi-endpoint-norm",
+          "number": "AMR-2026-321",
+          "label": "N271",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "hardy-approximant-zeros",
+          "number": "AMR-2026-322",
+          "label": "N272",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
