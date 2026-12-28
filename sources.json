@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "cf5958bd111c14cf5df6db7b65efbc984ae79c6d",
+      "commit": "fe073ec58193b73a57fb364ecee02b2ff95c58c2",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2442,6 +2442,24 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",
           "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "optimal-pascal-row",
+          "number": "AMR-2026-289",
+          "label": "N239",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "quadridoku-tilings",
+          "number": "AMR-2026-290",
+          "label": "N240",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
