@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "55ae693e3c0c7376577ed7a50ba1776b46bafc72",
+      "commit": "7b56870c14d22a0fc1ed3fc79bcc4793d0c73fa0",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2367,6 +2367,24 @@
           "dir": "rack-quandle-counts",
           "number": "AMR-2026-280",
           "label": "N230",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "transversal-matroid-joins",
+          "number": "AMR-2026-281",
+          "label": "N231",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "commuting-class-zagreb",
+          "number": "AMR-2026-282",
+          "label": "N232",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
           "kind": "partial",
