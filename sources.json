@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d67643287d5724d14c8502104a2cac54405e9611",
+      "commit": "31a119f2a0c9a6b7f988745bcaf136c9bc4bea3e",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2596,6 +2596,24 @@
           "topic": "graphs",
           "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "andrasfai-betti-support",
+          "number": "AMR-2026-306",
+          "label": "N256",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "fibonacci-three-wildcards",
+          "number": "AMR-2026-307",
+          "label": "N257",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "answers",
+          "producers": "OpenAI Codex (upper-bound argument, programs and exposition), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
     },
