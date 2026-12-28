@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "fe073ec58193b73a57fb364ecee02b2ff95c58c2",
+      "commit": "33323e918feed7f8aeb07c103998bd133a370009",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2460,6 +2460,24 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",
           "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "erdos-sums-excluded-primes",
+          "number": "AMR-2026-291",
+          "label": "N241",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "greedy-saturating-matching",
+          "number": "AMR-2026-292",
+          "label": "N242",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "choice",
+          "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
