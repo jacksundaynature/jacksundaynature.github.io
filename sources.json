@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "1a003b0d087a38cf0626e84568007af95d8b5ddd",
+      "commit": "44dd7060db40a1614736cfa42150664aaf89d28f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2650,6 +2650,24 @@
           "topic": "analysis",
           "kind": "partial",
           "producers": "Google Gemini (model gemini-4-neon-high, first result in an attack run), OpenAI Codex (proof checked and rewritten, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "coprime-polynomial-floors",
+          "number": "AMR-2026-312",
+          "label": "N262",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "secondary-shifted-products",
+          "number": "AMR-2026-313",
+          "label": "N263",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
     },
