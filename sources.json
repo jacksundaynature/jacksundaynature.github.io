@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "fa19169b47b7b87617e5c8198326b81b219cd66b",
+      "commit": "ef14147a268c41cf4e05eed671efacf48dc44450",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2856,6 +2856,15 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "affine-reflection-hexagons",
+          "number": "AMR-2026-335",
+          "label": "N285",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
