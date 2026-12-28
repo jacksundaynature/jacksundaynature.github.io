@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "33323e918feed7f8aeb07c103998bd133a370009",
+      "commit": "f3462d4ad0e283a8be110382af112b3b4179ba28",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2478,6 +2478,24 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "choice",
           "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "multiplayer-war",
+          "number": "AMR-2026-293",
+          "label": "N243",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "double-centred-matrix",
+          "number": "AMR-2026-294",
+          "label": "N244",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
