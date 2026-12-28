@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7ba10a08d92aa21de8705e3c7076c16cd5acd353",
+      "commit": "0609787f8c91e032cc6b761196e83b49b394cfdf",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2664,6 +2664,24 @@
           "dir": "secondary-shifted-products",
           "number": "AMR-2026-313",
           "label": "N263",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "crank-parity-cutoffs",
+          "number": "AMR-2026-314",
+          "label": "N264",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "negative-character-densities",
+          "number": "AMR-2026-315",
+          "label": "N265",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
