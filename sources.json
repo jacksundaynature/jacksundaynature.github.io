@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "3b2ac3590d399a5816773e5017396b1cfecceb4c",
+      "commit": "f6849063b9238e72ec2fc76f5cdc0904e23a9281",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2682,6 +2682,15 @@
           "dir": "negative-character-densities",
           "number": "AMR-2026-315",
           "label": "N265",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "bessel-uniform-approximation",
+          "number": "AMR-2026-316",
+          "label": "N266",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
