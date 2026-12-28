@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "ee17d0560c091184311db5ab1fe4ac9b828c41aa",
+      "commit": "d40a377059a7ff55e3ec911bab1143a28e82d762",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2532,6 +2532,33 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "extremal",
           "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "pinned-entries",
+          "number": "AMR-2026-299",
+          "label": "N249",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "minimum-fleet-margin",
+          "number": "AMR-2026-300",
+          "label": "N250",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "canonical-join-graphs",
+          "number": "AMR-2026-301",
+          "label": "N251",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
