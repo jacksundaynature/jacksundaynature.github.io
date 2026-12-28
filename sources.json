@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d1153a3c5d2b2b7a377cecbfd9c15d410f5b76e1",
+      "commit": "ee17d0560c091184311db5ab1fe4ac9b828c41aa",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2513,6 +2513,24 @@
           "label": "N246",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "integer-laplacian-trees",
+          "number": "AMR-2026-297",
+          "label": "N247",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "identity-forcing-matrices",
+          "number": "AMR-2026-298",
+          "label": "N248",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
