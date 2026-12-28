@@ -139,6 +139,7 @@ TOPICS = [
     ("extremal", "Extremal and additive combinatorics", "Sumsets, matrices, Ramsey, Schur and Zarankiewicz numbers."),
     ("choice", "Social choice, fair division and matching", "Voting, allocation of goods and chores, and matching."),
     ("models", "Algorithms, algebra and statistical models", "Sorting and packing, matroids, causal and probabilistic models."),
+    ("analysis", "Analysis and number theory", "Hardy spaces, sharp inequalities, Dirichlet L-functions and explicit constants."),
 ]
 TOPIC_NAME = {k: v for k, v, _ in TOPICS}
 # Rough labels given by the site.  "partial" is used in case of doubt.

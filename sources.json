@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "7b56870c14d22a0fc1ed3fc79bcc4793d0c73fa0",
+      "commit": "efc18625fef300fc77f2744295e41a668f788935",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -2388,6 +2388,24 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
           "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "hardy-phase-comparison",
+          "number": "AMR-2026-283",
+          "label": "N233",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "theorem",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "ramanujan-zero-thresholds",
+          "number": "AMR-2026-284",
+          "label": "N234",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
