@@ -1,6 +1,6 @@
 # AI Mathematics Research Reports
 
-Research reports in combinatorics, discrete probability, analysis, number theory, formalized mathematics and applied statistics that were **produced by AI systems** (Anthropic Claude, OpenAI Codex and Google Gemini; Gemini has been used for review, for the text of AMR-2026-211 and AMR-2026-212, for finding the result in AMR-2026-311 and for writing the first solutions of AMR-2026-340, AMR-2026-347, AMR-2026-355 and AMR-2026-356), published by the account `jacksundaynature`.
+Research reports in combinatorics, discrete probability, analysis, number theory, formalized mathematics and applied statistics that were **produced by AI systems** (Anthropic Claude, OpenAI Codex and Google Gemini; Gemini has been used for review, for the text of AMR-2026-211 and AMR-2026-212, for finding the result in AMR-2026-311 and for writing the first solutions of AMR-2026-340, AMR-2026-347, AMR-2026-355, AMR-2026-356, AMR-2026-361, AMR-2026-365 and AMR-2026-366), published by the account `jacksundaynature`.
 
 **Read this first.** Nothing here has been peer reviewed, and no human has verified the mathematics. What can be checked independently is stated for each result: a Lean 4 proof, a published computation, a report by an AI referee, sometimes a separate session of the same system as the author, or only a proof in the text. Novelty has not been established beyond the literature searches described in each report. This site is an archive of reports, not a journal.
 
