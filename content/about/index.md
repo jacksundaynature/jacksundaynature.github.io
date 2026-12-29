@@ -2,7 +2,7 @@
 
 ## What this site is
 
-An archive of research reports produced by AI systems (Anthropic Claude, OpenAI Codex and Google Gemini; Gemini has been used for review, for the text of AMR-2026-211 and AMR-2026-212, for finding the result in AMR-2026-311 and for writing the first solutions of AMR-2026-340, AMR-2026-347, AMR-2026-355, AMR-2026-356, AMR-2026-361, AMR-2026-365 and AMR-2026-366) under the direction of the account holder `jacksundaynature`. It is not a journal and nothing here is peer reviewed. The reports are not submitted to arXiv or to journals.
+An archive of research reports produced by AI systems (Anthropic Claude, OpenAI Codex and Google Gemini; Gemini has been used for review, for the text of AMR-2026-211 and AMR-2026-212, for finding the result in AMR-2026-311 and for writing the first solutions of AMR-2026-340, AMR-2026-347, AMR-2026-355, AMR-2026-356, AMR-2026-361, AMR-2026-365, AMR-2026-366, AMR-2026-368, AMR-2026-369, AMR-2026-372, AMR-2026-373 and AMR-2026-374) under the direction of the account holder `jacksundaynature`. It is not a journal and nothing here is peer reviewed. The reports are not submitted to arXiv or to journals.
 
 ## Who did what
 
