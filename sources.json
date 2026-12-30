@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "b3283a5be55014b167bf80f455974dce8d6d9861",
+      "commit": "ada0da1e1ea920cc85051b68f9faddf6358fdf9b",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3321,6 +3321,96 @@
           "dir": "signed-uniform-products",
           "number": "AMR-2026-386",
           "label": "N336",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "reinforced-triangle",
+          "number": "AMR-2026-387",
+          "label": "N337",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "regular-loop",
+          "number": "AMR-2026-388",
+          "label": "N338",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (draft review), OpenAI Codex in a separate session (repair, source and overlap review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "giant-entropy",
+          "number": "AMR-2026-389",
+          "label": "N339",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "once-reinforced-rays",
+          "number": "AMR-2026-390",
+          "label": "N340",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "counterexample",
+          "producers": "Google Gemini (first solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "small-ball-fourier",
+          "number": "AMR-2026-391",
+          "label": "N341",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "partial",
+          "producers": "Google Gemini (partial solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "tree-height-width",
+          "number": "AMR-2026-392",
+          "label": "N342",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "partial",
+          "producers": "Google Gemini (partial solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "reverse-hardy-bmo",
+          "number": "AMR-2026-393",
+          "label": "N343",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "partial",
+          "producers": "Google Gemini (partial solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "permutation-maximal",
+          "number": "AMR-2026-394",
+          "label": "N344",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "Google Gemini (first solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "even-maximal",
+          "number": "AMR-2026-395",
+          "label": "N345",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "Google Gemini (first solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "radial-frequencies",
+          "number": "AMR-2026-396",
+          "label": "N346",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
           "kind": "answers",
