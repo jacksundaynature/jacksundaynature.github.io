@@ -1,5 +1,89 @@
 [
   {
+    "id": "AMR-2026-292-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/greedy-saturating-matching/",
+    "title": "AMR-2026-292 version 2: sub-additivity of the greedy saturating matching number under free combination",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1. Under the local support condition on B involving samples of size exactly e, the greedy saturating matching number of the free combination of A and B is at most g(A) + e for every A. The other theorems and the finite comparisons are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-264-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/triple-rendezvous-two-cycles/",
+    "title": "AMR-2026-264 version 2: triple rendezvous in binary automata with two permutation cycles or a letter of minimum rank",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks all three cases of Theorem 1. For the synchronizing binary automata with two cycles and separate injectivity specified there, it proves a triple rendezvous within ⌊4n/3⌋ steps under each stated hypothesis, including the bound 2m + 1 for equal cycles. The extremal corollary and Theorems 2 and 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-229-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/pinned-graceful-full-binary-trees/",
+    "title": "AMR-2026-229 version 2: pinned graceful labelings beyond full binary combs",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1 for all four tree families and every integer t ≥ 1. It proves bijectivity of the labels, the prescribed alternating labels along the path and the full set of edge differences. The finite search through order 31 is outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-224-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/affine-plane-minimum-arc-colorings/",
+    "title": "AMR-2026-224 version 2: two inequivalent minimum arc colorings of the affine plane in even order",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the theorem in Section 1 for every power of two q ≥ 8. Marking the fixed hyperoval at different points gives exactly two classes of minimum arc-proper colorings, each with one color class of size q + 2 and q − 2 of size q + 1. They remain inequivalent under affine semilinear maps. Lean takes a field element e outside the image of t ↦ t² + t as input. Such an element exists because this additive map has kernel {0, 1}. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-195-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/binary-chores-lotteries/",
+    "title": "AMR-2026-195 version 2: fair lotteries for binary chores, at most five agents and other cases",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 2 for normalized binary chores. If there are at most n chores or the union of any two distinct agents’ disliked sets has size at most n − 1, there is a lottery with ex-ante EF and EQ and ex-post EFX and EQX. Lean also checks the sufficient condition 2K − r ≤ n − 1. Theorems 3 and 4 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-172-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/two-stage-stateful-traversals/",
+    "title": "AMR-2026-172 version 2: uniform safety of two-stage stateful traversals is NL-complete",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the construction in Theorem 2. For every p, q ≥ 1 it gives a binary two-stage pipeline with p + q + 3 states whose shortest counterexample over all initial states and words has length 1 + lcm(p, q). The worst-case Θ(m²) conclusion for m states relies on the paper’s quadratic lower-bound argument and the cited upper bound 2m² − 1. The Lean file omits both bounds and Theorem 1. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-123-v3",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/chores-expected-costs-ef1/",
+    "title": "AMR-2026-123 version 3: ex-ante envy-freeness in expected bundle costs and ex-post EF1 can conflict for four chores",
+    "summary": "Version 3 adds a Lean 4 proof. Lean checks the theorem in Section 2 for the three-agent, four-chore instance. Over lotteries supported on EF1 allocations, the minimum of the largest expected pairwise envy in bundle costs is exactly 1/3. The file proves the lower bound and gives an attaining lottery. This rules out ex-ante envy-freeness in expected bundle costs. The two-agent result in Section 5 is outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-116-v3",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/online-efx-prediction-accuracy/",
+    "title": "AMR-2026-116 version 3: accuracy of predictions for online approximate EFX with two agents",
+    "summary": "Version 3 adds a Lean 4 proof. Lean checks Theorem 1. For 0 < a ≤ 1 and 0 ≤ η < 1/2 + a/(1+a), there is a fixed horizon and a common prediction such that every deterministic online algorithm fails to achieve a-EFX on some valuations with accuracy η for both agents. The bound in Theorem 2 for a > 1/2 is outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-102-v3",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/proportionality-axioms-any-quota/",
+    "title": "AMR-2026-102 version 3: axioms for PJR+ and EJR+ with every monotone quota",
+    "summary": "Version 3 adds a Lean 4 proof. Lean checks Theorem 1, parts 1 and 2. For every monotone quota, PJR+ satisfies LQ, IL, R and M and contains every rule satisfying those axioms. EJR+ has the corresponding property with S added. Parts 3–6 of Theorem 1 and Theorems 2 and 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-092-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/reversing-environments-fixation/",
+    "title": "AMR-2026-092 version 2: when does reversing the order of environments change the fixation probability?",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 2. Under the matrix and absorption hypotheses in the paper, the difference in phase-averaged fixation probabilities between a periodic sequence and its reversal is O(s³). Lean takes solutions of the forward and reversed cyclic fixation equations as inputs. Theorems 1 and 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-091-v2",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/loss-servers-stale-snapshots/",
+    "title": "AMR-2026-091 version 2: routing to two loss servers by a stale snapshot: when it hurts and the best bias",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 2. It proves the optimal bias among all snapshot rules, including asymmetric rules. It also proves the threshold for always choosing the server shown idle in a mixed snapshot and the minimum loss formula in the stated range. Theorem 1 and Corollary 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-028-v4",
+    "updated": "2026-12-30T10:49:55Z",
+    "path": "discrete/papers/subtraction-games-three-moves/",
+    "title": "AMR-2026-028 version 4: subtraction games with two fixed moves and one varying move",
+    "summary": "Version 4 adds a Lean 4 proof. Lean checks the table in Theorem 1 for the subtraction game {3, 8, c} for every c > 8. It proves the least eventual period and least preperiod in all eleven residue classes modulo 11, including the exceptions at 11, 12, 17 and 22. The separate computation for c ≤ 8 and Theorems 2 and 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and checked its statement against the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
     "id": "AMR-2026-418-v1",
     "updated": "2026-12-30T10:08:23Z",
     "path": "discrete/papers/prime-power-differences/",
