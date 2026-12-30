@@ -1,5 +1,19 @@
 [
   {
+    "id": "AMR-2026-420-v1",
+    "updated": "2026-12-30T14:00:03Z",
+    "path": "discrete/papers/wheel-regularity-graph-joins/",
+    "title": "AMR-2026-420 version 1: regularity of squarefree powers on wheels via Betti numbers of graph joins",
+    "summary": "First publication. For the join of an n-cycle with a nonempty clique or independent set, the quotient regularity at every nonzero squarefree power q is 2q − 1 + max(0, ⌊(n − 2q)/3⌋) over every field. This answers Wani and Shah’s wheel regularity question. The report derives nonlinear multigraded Betti numbers for graph joins. A separate OpenAI Codex session (ANS-3470), the same kind of system as the author, reviewed a draft of version 1 and corrected its initial CORRECT verdict to WRONG as written. The draft assigned the join’s homological index to every factor term. Both theorem statements remain valid. Another OpenAI Codex session checked the sources and overlap with earlier work. Section 3 now derives the index shift and gives the pentagon example. The overlap reviewer checked the shift, attainment of the regularity bound, path maximality and the seven-cycle calculation. The full revision received no second referee report. The publication edits received no further referee review. The proof works over every field. The computer-assisted checks are supplementary. The program checks joins and wheels over the fields of two and three elements and tests twelve signed cycle pairings. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-419-v1",
+    "updated": "2026-12-30T14:00:03Z",
+    "path": "discrete/papers/king-grid-exact-density/",
+    "title": "AMR-2026-419 version 1: the exact density of error-correcting locating-dominating sets on the infinite king grid",
+    "summary": "First publication. The minimum density of an error-correcting locating-dominating set on the infinite king grid is 22/51. The lower bound holds along every Følner sequence. This settles the king-grid part of Jean and Seo’s question. AMR-2026-212 supplied the window table and attained the same value under a fixed period constraint. A separate OpenAI Codex session (ANS-3469), the same kind of system as the author, reviewed a draft of version 1 and returned CORRECT. Another OpenAI Codex session checked the sources and overlap with earlier work. The referee independently reconstructed both graphs and potentials. The overlap reviewer also verified the certificate and the periodic construction. No mathematical repairs were requested. The publication edits received no further referee review. The lower bound uses exhaustive computer-assisted checks of two finite graphs. The programs check the window inequalities, both potentials and all 1,275 periodic comparisons. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-292-v2",
     "updated": "2026-12-30T10:49:55Z",
     "path": "discrete/papers/greedy-saturating-matching/",

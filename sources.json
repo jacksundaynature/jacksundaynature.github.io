@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "22a1f15543cb1e28957fe5c107d1f8b0d869b6b1",
+      "commit": "293276ad960c453d1c9241285b678196cef40d21",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3611,6 +3611,27 @@
           "label": "N368",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "king-grid-exact-density",
+          "number": "AMR-2026-419",
+          "label": "N369",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "codes",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)",
+          "follows": [
+            "AMR-2026-212"
+          ]
+        },
+        {
+          "dir": "wheel-regularity-graph-joins",
+          "number": "AMR-2026-420",
+          "label": "N370",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
           "kind": "answers",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
