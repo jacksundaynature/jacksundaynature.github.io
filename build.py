@@ -329,7 +329,7 @@ def main():
                '<p class="search"><label for="q">Search number or title</label> <input id="q" type="search" autocomplete="off"></p>',
                buttons("topic", "Topic", [(k, v) for k, v, _ in TOPICS]),
                buttons("kind", "Result", [(k, v) for k, v, _ in KINDS if k in used]),
-               buttons("lean", "Lean", [("partial", "partly"), ("none", "none")]),
+               buttons("lean", "Lean", [("main", "main theorems"), ("partial", "partly"), ("none", "none")]),
                '<p class="count" role="status" aria-live="polite"></p>', "</details>",
                '<details class="legend"><summary>What the result labels mean</summary><dl>']
         out += ["<dt>%s</dt><dd>%s</dd>" % (v, d) for k, v, d in KINDS if k in used]

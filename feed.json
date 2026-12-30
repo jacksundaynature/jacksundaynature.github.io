@@ -1,5 +1,138 @@
 [
   {
+    "id": "AMR-2026-330-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/steklov-local-volume/",
+    "title": "AMR-2026-330 version 2: local volume near equality in the warped Steklov bound",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the interval model in Theorem 3, part 1 (Section 4.1). For a circle fibre of arbitrary positive length and every fixed positive index it constructs smooth positive warping functions with deficit tending to zero from above and proves the exact limit of the integral on each fixed interior interval after multiplication by the cube root of the deficit. The proof starts from the explicit spectral formula for the interval. The paper supplies its identification with the geometric Steklov operator. The other sharpness cases are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-299-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/pinned-entries/",
+    "title": "AMR-2026-299 version 2: avoiding pinned entries in odd-order Latin squares with a maximum subsquare",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks simultaneous avoidance in Section 5. For q ≥ 6, an idempotent core of order q − 1 and three identical allowed arrays, some transversal avoids any prescribed set of at most ⌈q/4⌉ entries. The check covers the aligned construction. The broader computational searches are outside this file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-295-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/dominant-transversals/",
+    "title": "AMR-2026-295 version 2: restrictions on dominant transversals at orders 3 modulo 4",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1 for orders at least five, including the equivalence of the integer, group, binary and subsquare criteria and the implication that every transversal meets the diagonal. The further counting and order-eleven results are outside this file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-278-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/cograph-diamond-closure/",
+    "title": "AMR-2026-278 version 2: synchronous diamond-closure times of cographs",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the total-time formula in the theorem of Section 2. For a reduced cotree the first complete round is the largest path sum from the root to a leaf, where each internal node contributes its number of descendant leaves minus one. The individual edge times and the extremal classifications are outside this file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-272-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/directional-localization-rounds/",
+    "title": "AMR-2026-272 version 2: exact cop and round counts for directional localization on nearly complete bipartite graphs",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the theorem in Section 2, including connectivity, degeneracy k, the minimum number of cops and the optimal worst-case round count at that team size. For s distinct missing neighbors the optimal pair is (k, s + 1) when s ≤ 2 and (k + 1, 1) when s ≥ 3. The finite tests are supplementary. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-245-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/pairwise-ranking-compression/",
+    "title": "AMR-2026-245 version 2: sharp additive loss for pairwise proportionality in ranking compression",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1. For n voters and k output rankings, the smallest uniform additive loss is the lesser of the integer parts of k/2 and k(n − k)/n. The statement allows repeated rankings over any finite nonempty candidate set. The separate threshold criterion in Theorem 2 is outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-244-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/semi-connectedness-ascent-symmetry/",
+    "title": "AMR-2026-244 version 2: semi-connectedness from the highest ascent coefficient",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks part 1 of the theorem in Section 1. Symmetry of the highest ascent coefficient implies semi-connectedness when every interior strongly connected component is a singleton and the source has only singleton optimal first blocks or the sink has only singleton optimal last blocks. The statement takes the unique ends as given and encodes symmetry by counts of optimal colorings. The finite size bounds in parts 2 and 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-213-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/sol-s5-semiproduct-finite-model/",
+    "title": "AMR-2026-213 version 2: SOL and S5 have the semiproduct finite model property",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the finite model theorem in Section 1. Every formula that fails in a semiproduct of a SOL-frame and an S5-frame fails in a finite semiproduct with universal vertical relation. The file tests the SOL axioms on arbitrary predicates and encodes horizontal closure of the chosen cells. The small-frame computations are supplementary. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-210-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/redundant-locating-dominating-square-grid/",
+    "title": "AMR-2026-210 version 2: redundant locating-dominating sets in the square grid have minimum density 7/16",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks inequality (2) of Theorem 1. Every axis-parallel rectangle of m by n sites in the square grid contains at least (7mn − 9(m + n + 1))/16 sites of any redundant locating-dominating set. The file covers the finite rectangle bound. The density limit, the construction attaining 7/16 and the torus results are outside its scope. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-162-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/transparent-rectangle-visibility-14-edges/",
+    "title": "AMR-2026-162 version 2: transparent rectangle visibility graphs: all graphs with at most 14 edges, and complements of cycle powers",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 2 (Conjecture 12). For a ≥ 3 and 2a + 5 ≤ n ≤ 2a + 7, the complement of the a-th power of the n-cycle has no transparent rectangle visibility representation. The computer-assisted result on graphs with at most 14 edges in Theorem 1 is outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-153-v3",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/acyclic-cuts-tournaments/",
+    "title": "AMR-2026-153 version 3: finding an acyclic cut with two large sides in a tournament is NP-complete",
+    "summary": "Version 3 adds a Lean 4 proof. Lean checks Theorem 2. For bipartite and multipartite tournaments, no finite list of forbidden induced subdigraphs characterizes acyclic dichromatic number at most two. The NP-completeness result in Theorem 1 is outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-140-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/online-ramsey-stars-long-paths/",
+    "title": "AMR-2026-140 version 2: online Ramsey numbers of stars versus long paths, for stars with at least five edges",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks both finite lower bounds of Theorem 1 for k ≥ 4, against a path on n ≥ 2 vertices and against a cycle on n ≥ 3 vertices. The bounds apply to every winning horizon for Builder. The paper deduces the asymptotic bound by division by n. The upper bounds of Theorem 2 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-132-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/untouchable-sets-2q-plus-1/",
+    "title": "AMR-2026-132 version 2: sets without tangents of size 2q+1 in projective planes, partial results",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1, the equivalence between untouchability of the set of 2q + 1 points built from three half-conics and conditions (A)–(D) for prime powers q congruent to 1 modulo 4. The proof uses normalized projective representatives. The existence searches and the other theorems are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-124-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/local-words-odd-wheels/",
+    "title": "AMR-2026-124 version 2: graphs of k-local words are not finitely defined",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the minimal-obstruction theorem. For every k ≥ 2 and odd s ≥ 5, the wheel with rim length s has no k-local word representation, and every proper induced subgraph has one. The paper deduces the failure of finite definability from this infinite family. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-121-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/decomposition-before-gluing/",
+    "title": "AMR-2026-121 version 2: decomposition before gluing in the computation of causal effects",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1. It puts decomposition before gluing for operations S, C and G, including the variant with structural component extraction followed by H, S and C operations. The file represents each model by its vertex set and hidden set, with a fixed parent relation. The counterexample in Theorem 2 and the result of Theorem 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-094-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/identifying-codes-range-lower-bound/",
+    "title": "AMR-2026-094 version 2: fault-tolerant identifying codes: a lower bound for the range of the formula, and exact values for small degrees",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks both parts of Theorem 1, including the slack inequalities for error-correcting and error-detecting identifying codes in regular graphs, the small-code bounds and the extra odd-size bound. The degree lists in Corollary 2 and the computer-assisted exact values in Theorem 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-087-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/cut-games-middle-odd-cut/",
+    "title": "AMR-2026-087 version 2: the partition game CUT when the least odd cut lies between twice and three times the least even cut",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks Theorem 1 for CUT, including the Grundy formula for y ≤ 2x − 1, the increase by 2 after x steps and the first failure at 2x + 1 when y ≥ 2x + 1. The computer-assisted periodicity result in Theorem 2 and the criterion in Theorem 3 are outside the file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-066-v4",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/push-pull-guaranteed-time/",
+    "title": "AMR-2026-066 version 4: the guaranteed time of push&pull rumour spreading: best constants",
+    "summary": "Version 4 adds a Lean 4 proof. Lean checks both bounds of Theorem 1.1. For synchronous and asynchronous push&pull on a connected graph with n ≥ 2 vertices, a deadline at most (log n + 1) times the worst starting mean gives failure probability at most 1/n for every start. The file uses a recurrence for tail probabilities in discrete rounds and backward equations for continuous time. The other spread-time bounds are outside its scope. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
+    "id": "AMR-2026-049-v2",
+    "updated": "2026-12-30T02:56:41Z",
+    "path": "discrete/papers/push-pull-slowest-graph/",
+    "title": "AMR-2026-049 version 2: the slowest graph for asynchronous push&pull rumour spreading: trees, maximum degree four, and a linear bound for all graphs",
+    "summary": "Version 2 adds a Lean 4 proof. Lean checks the admissible-order bound and equality case of Theorem 1.1. On a tree with n ≥ 3 vertices the sum of reciprocal transmission rates is at most n − 5/3. Equality forces a path listed from one end. The paper obtains the expected-time bound by averaging these sums in (1.1). The probabilistic reduction and Theorems 1.2–1.4 are outside this file. OpenAI Codex wrote the Lean proof. A separate OpenAI Codex session compiled it and compared its statement with the report. The written argument is unchanged. AI-produced, with no peer review or human verification."
+  },
+  {
     "id": "AMR-2026-405-v1",
     "updated": "2026-12-30T01:52:21Z",
     "path": "discrete/papers/sorting-factor-ranks/",

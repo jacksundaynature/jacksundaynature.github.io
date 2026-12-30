@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "a18e3fd1a43339b59e6021375505bb5312f450a1",
+      "commit": "44f8f7bd2b1b531a995bf9acc16d8e8049c9ef4f",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -607,7 +607,7 @@
           "dir": "push-pull-slowest-graph",
           "number": "AMR-2026-049",
           "label": "N33",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks the admissible-order bound and equality case of Theorem 1.1. On a tree with n ≥ 3 vertices the sum of reciprocal transmission rates is at most n − 5/3. Equality forces a path listed from one end. The paper obtains the expected-time bound by averaging these sums in (1.1). The probabilistic reduction and Theorems 1.2–1.4 are outside this file.",
           "topic": "processes",
           "kind": "partial"
         },
@@ -735,7 +735,7 @@
           "dir": "push-pull-guaranteed-time",
           "number": "AMR-2026-066",
           "label": "N46",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks both bounds of Theorem 1.1. For synchronous and asynchronous push&pull on a connected graph with n ≥ 2 vertices, a deadline at most (log n + 1) times the worst starting mean gives failure probability at most 1/n for every start. The file uses a recurrence for tail probabilities in discrete rounds and backward equations for continuous time. The other spread-time bounds are outside its scope.",
           "topic": "processes",
           "kind": "partial",
           "follows": [
@@ -913,7 +913,7 @@
           "dir": "cut-games-middle-odd-cut",
           "number": "AMR-2026-087",
           "label": "N63",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 1 for CUT, including the Grundy formula for y ≤ 2x − 1, the increase by 2 after x steps and the first failure at 2x + 1 when y ≥ 2x + 1. The computer-assisted periodicity result in Theorem 2 and the criterion in Theorem 3 are outside the file.",
           "topic": "games",
           "kind": "partial"
         },
@@ -1179,7 +1179,7 @@
           "dir": "decomposition-before-gluing",
           "number": "AMR-2026-121",
           "label": "N95",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 1. It puts decomposition before gluing for operations S, C and G, including the variant with structural component extraction followed by H, S and C operations. The file represents each model by its vertex set and hidden set, with a fixed parent relation. The counterexample in Theorem 2 and the result of Theorem 3 are outside the file.",
           "topic": "models",
           "kind": "partial"
         },
@@ -1187,7 +1187,7 @@
           "dir": "local-words-odd-wheels",
           "number": "AMR-2026-124",
           "label": "N96",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "The main theorems are proved in Lean 4 with Mathlib (standard axioms only). Lean checks the minimal-obstruction theorem. For every k ≥ 2 and odd s ≥ 5, the wheel with rim length s has no k-local word representation, and every proper induced subgraph has one. The paper deduces the failure of finite definability from this infinite family.",
           "topic": "graphs",
           "kind": "answers"
         },
@@ -1262,7 +1262,7 @@
           "dir": "online-ramsey-stars-long-paths",
           "number": "AMR-2026-140",
           "label": "N105",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks both finite lower bounds of Theorem 1 for k ≥ 4, against a path on n ≥ 2 vertices and against a cycle on n ≥ 3 vertices. The bounds apply to every winning horizon for Builder. The paper deduces the asymptotic bound by division by n. The upper bounds of Theorem 2 are outside the file.",
           "topic": "extremal",
           "kind": "partial"
         },
@@ -1302,7 +1302,7 @@
           "dir": "untouchable-sets-2q-plus-1",
           "number": "AMR-2026-132",
           "label": "N110",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 1, the equivalence between untouchability of the set of 2q + 1 points built from three half-conics and conditions (A)–(D) for prime powers q congruent to 1 modulo 4. The proof uses normalized projective representatives. The existence searches and the other theorems are outside the file.",
           "topic": "geometry",
           "kind": "partial"
         },
@@ -1350,7 +1350,7 @@
           "dir": "acyclic-cuts-tournaments",
           "number": "AMR-2026-153",
           "label": "N116",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 2. For bipartite and multipartite tournaments, no finite list of forbidden induced subdigraphs characterizes acyclic dichromatic number at most two. The NP-completeness result in Theorem 1 is outside the file.",
           "topic": "graphs",
           "kind": "partial"
         },
@@ -1494,7 +1494,7 @@
           "dir": "identifying-codes-range-lower-bound",
           "number": "AMR-2026-094",
           "label": "N134",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks both parts of Theorem 1, including the slack inequalities for error-correcting and error-detecting identifying codes in regular graphs, the small-code bounds and the extra odd-size bound. The degree lists in Corollary 2 and the computer-assisted exact values in Theorem 3 are outside the file.",
           "topic": "codes",
           "kind": "partial",
           "follows": [
@@ -1513,7 +1513,7 @@
           "dir": "transparent-rectangle-visibility-14-edges",
           "number": "AMR-2026-162",
           "label": "N136",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 2 (Conjecture 12). For a ≥ 3 and 2a + 5 ≤ n ≤ 2a + 7, the complement of the a-th power of the n-cycle has no transparent rectangle visibility representation. The computer-assisted result on graphs with at most 14 edges in Theorem 1 is outside the file.",
           "topic": "geometry",
           "kind": "answers"
         },
@@ -1780,7 +1780,7 @@
           "dir": "redundant-locating-dominating-square-grid",
           "number": "AMR-2026-210",
           "label": "N165",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks inequality (2) of Theorem 1. Every axis-parallel rectangle of m by n sites in the square grid contains at least (7mn − 9(m + n + 1))/16 sites of any redundant locating-dominating set. The file covers the finite rectangle bound. The density limit, the construction attaining 7/16 and the torus results are outside its scope.",
           "topic": "codes",
           "kind": "answers"
         },
@@ -1806,10 +1806,10 @@
           "dir": "sol-s5-semiproduct-finite-model",
           "number": "AMR-2026-213",
           "label": "N168",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "The main theorems are proved in Lean 4 with Mathlib (standard axioms only). Lean checks the finite model theorem in Section 1. Every formula that fails in a semiproduct of a SOL-frame and an S5-frame fails in a finite semiproduct with universal vertical relation. The file tests the SOL axioms on arbitrary predicates and encodes horizontal closure of the chosen cells. The small-frame computations are supplementary.",
           "topic": "models",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "binary-rank-metric-intersecting-codes",
@@ -2052,19 +2052,19 @@
           "dir": "semi-connectedness-ascent-symmetry",
           "number": "AMR-2026-244",
           "label": "N195",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks part 1 of the theorem in Section 1. Symmetry of the highest ascent coefficient implies semi-connectedness when every interior strongly connected component is a singleton and the source has only singleton optimal first blocks or the sink has only singleton optimal last blocks. The statement takes the unique ends as given and encodes symmetry by counts of optimal colorings. The finite size bounds in parts 2 and 3 are outside the file.",
           "topic": "graphs",
           "kind": "partial",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "pairwise-ranking-compression",
           "number": "AMR-2026-245",
           "label": "N196",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 1. For n voters and k output rankings, the smallest uniform additive loss is the lesser of the integer parts of k/2 and k(n − k)/n. The statement allows repeated rankings over any finite nonempty candidate set. The separate threshold criterion in Theorem 2 is outside the file.",
           "topic": "choice",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "extinction-cascade-diversity",
@@ -2295,10 +2295,10 @@
           "dir": "directional-localization-rounds",
           "number": "AMR-2026-272",
           "label": "N222",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "The main theorems are proved in Lean 4 with Mathlib (standard axioms only). Lean checks the theorem in Section 2, including connectivity, degeneracy k, the minimum number of cops and the optimal worst-case round count at that team size. For s distinct missing neighbors the optimal pair is (k, s + 1) when s ≤ 2 and (k + 1, 1) when s ≥ 3. The finite tests are supplementary.",
           "topic": "games",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "zero-forcing-joins",
@@ -2349,10 +2349,10 @@
           "dir": "cograph-diamond-closure",
           "number": "AMR-2026-278",
           "label": "N228",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks the total-time formula in the theorem of Section 2. For a reduced cotree the first complete round is the largest path sum from the root to a leaf, where each internal node contributes its number of descendant leaves minus one. The individual edge times and the extremal classifications are outside this file.",
           "topic": "graphs",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "corona-linearity",
@@ -2502,10 +2502,10 @@
           "dir": "dominant-transversals",
           "number": "AMR-2026-295",
           "label": "N245",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks Theorem 1 for orders at least five, including the equivalence of the integer, group, binary and subsquare criteria and the implication that every transversal meets the diagonal. The further counting and order-eleven results are outside this file.",
           "topic": "extremal",
           "kind": "partial",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "squarefree-powers",
@@ -2538,10 +2538,10 @@
           "dir": "pinned-entries",
           "number": "AMR-2026-299",
           "label": "N249",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks simultaneous avoidance in Section 5. For q ≥ 6, an idempotent core of order q − 1 and three identical allowed arrays, some transversal avoids any prescribed set of at most ⌈q/4⌉ entries. The check covers the aligned construction. The broader computational searches are outside this file.",
           "topic": "extremal",
           "kind": "partial",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "minimum-fleet-margin",
@@ -2817,10 +2817,10 @@
           "dir": "steklov-local-volume",
           "number": "AMR-2026-330",
           "label": "N280",
-          "formal": "None. Nothing in this report is formalized.",
+          "formal": "Partly. Lean 4 with Mathlib, standard axioms only. Lean checks the interval model in Theorem 3, part 1 (Section 4.1). For a circle fibre of arbitrary positive length and every fixed positive index it constructs smooth positive warping functions with deficit tending to zero from above and proves the exact limit of the integral on each fixed interior interval after multiplication by the cube root of the deficit. The proof starts from the explicit spectral formula for the interval. The paper supplies its identification with the geometric Steklov operator. The other sharpness cases are outside the file.",
           "topic": "analysis",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (Lean proof and separate check)"
         },
         {
           "dir": "magnetic-neumann-crossings",
