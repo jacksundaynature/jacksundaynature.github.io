@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "44f8f7bd2b1b531a995bf9acc16d8e8049c9ef4f",
+      "commit": "9eb5862da2fe5846e333d3a0f637dff69a0dbbd0",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3496,6 +3496,123 @@
           "topic": "models",
           "kind": "answers",
           "producers": "Google Gemini (first solution, gemini-4-neon-high via Antigravity CLI), OpenAI Codex (verification, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "kurtosis-tail-system",
+          "number": "AMR-2026-406",
+          "label": "N356",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (draft review, gemini-4-neon-high via Antigravity CLI), OpenAI Codex in a separate session (proof and overlap review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "shared-quiver-inputs",
+          "number": "AMR-2026-407",
+          "label": "N357",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), Google Gemini (draft review, gemini-4-neon-high via Antigravity CLI), OpenAI Codex in a separate session (proof and overlap review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "bond-deletion-cost",
+          "number": "AMR-2026-408",
+          "label": "N358",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "bond-deletion-facets",
+          "number": "AMR-2026-409",
+          "label": "N359",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "modular-tensor-obstruction",
+          "number": "AMR-2026-410",
+          "label": "N360",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "counterexample",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "bose-burton-bases",
+          "number": "AMR-2026-411",
+          "label": "N361",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "marked-stirling-gaps",
+          "number": "AMR-2026-412",
+          "label": "N362",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "valuated-exchange",
+          "number": "AMR-2026-413",
+          "label": "N363",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "sorting-network-lifts",
+          "number": "AMR-2026-414",
+          "label": "N364",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "riordan-differences",
+          "number": "AMR-2026-415",
+          "label": "N365",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "words",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "uprooted-tree-code",
+          "number": "AMR-2026-416",
+          "label": "N366",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "trees",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "five-line-cover",
+          "number": "AMR-2026-417",
+          "label": "N367",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+        },
+        {
+          "dir": "prime-power-differences",
+          "number": "AMR-2026-418",
+          "label": "N368",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
         }
       ]
     },
