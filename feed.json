@@ -1,5 +1,61 @@
 [
   {
+    "id": "AMR-2026-428-v2",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/most-biased-three-way-races/",
+    "title": "AMR-2026-428 version 2: explicit cutoffs for the 100 most biased three-way prime number races",
+    "summary": "First publication. Under GRH and the linear independence hypothesis, the 100 most biased three-way prime number races, counted as ordered triples, occur at reduced moduli at most 420, with only 41 reduced moduli above 120 remaining possible. The 100 largest distinct densities occur only at reduced moduli below 7,000,000,000. This is a partial answer to a question of Nathan Ng. The global list and its order remain open. A separate OpenAI Codex session (ANS-3512), the same kind of system as the author, reviewed a draft of version 1 and returned GAP. Anthropic Claude made corrections, giving version 2. A second separate OpenAI Codex session (ANS-2171), the same kind of system as the author, reviewed version 2 and returned GAP: the theorem statements survived, with repairs to one strip coefficient and three roundings. Anthropic Claude made these repairs. They were checked only by the commissioning Anthropic Claude session (the check script and exact fractions) and were not reviewed again. Another OpenAI Codex session checked the sources and overlap with earlier work. It reported the same two estimate errors. The publication edits received no further referee review. Conditional on GRH and LI. Finite certificates in integers and rationals; some analytic tables are checked in double precision only. Nothing in Lean. The programs certify variance bounds, witness intervals and rank orders and confirm the analytic tables with explicit margins. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-427-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/minimum-multiplicity-few-distances/",
+    "title": "AMR-2026-427 version 1: minimum distance multiplicity in maximum planar sets with few distances",
+    "summary": "First publication. Bao and Yu conjecture that every distance in a maximum planar m-distance set occurs at least three times. The report proves this for 3 ≤ m ≤ 8 from published classifications, and for infinitely many m without them. Assuming the eight-distance classification of a later manuscript it also holds for m = 9. A sharp deletion bound is proved inside regular lattice hexagons. The general planar conjecture remains open. A separate OpenAI Codex session (ANS-3477), the same kind of system as the author, reviewed a draft of version 1 and returned CORRECT. It asked for an integer condition in Corollary 6, which Anthropic Claude added. Another OpenAI Codex session checked the sources and overlap with earlier work. The overlap reviewer checked the corrected passages, found one extra entry in a table row and proposed a conditional nine-distance corollary with its proof. Anthropic Claude made both changes; the edited text was not reviewed again. The publication edits received no further referee review. Written proofs that use external classifications. The computations are supplementary. Nothing in Lean. The programs check pair counts, row intersections and small deletion patterns. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-426-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/ternary-maximal-sum-free-counts/",
+    "title": "AMR-2026-426 version 1: comparing maximal sum-free counts in ternary spaces with a fixed elementary 7-factor",
+    "summary": "First publication. For G = 𝔽₃ᵏ ⊕ 𝔽₇ʳ with fixed r, the report finds the asymptotic numbers of maximal sum-free sets under the ordinary and the distinct-entry definitions. Their ratio tends to 3/2 as k grows. This gives a strict comparison in these families, part of a question of Hassler and Treglown. The question for general finite abelian groups remains open here. A separate OpenAI Codex session (ANS-3536), the same kind of system as the author, reviewed a draft of version 1 and returned WRONG. It found the asymptotic theorem correct and reported two finite construction counts as wrong (4,008 and 5,016 in place of 3,720 and 4,632). OpenAI Codex revised the draft and kept the counts after a second enumeration, explaining why the referee’s divisibility test does not apply. Another OpenAI Codex session checked the sources and overlap with earlier work. The overlap reviewer independently reproduced 3,720 and 4,632 and found one wrong entry in a list of value sets in Section 2, which is corrected here. No second referee report was written and that last correction was not reviewed again. The publication edits received no further referee review. The proof is analytic. It gives no explicit threshold. Nothing in Lean. The programs enumerate maximal sets through order 40 and test constructions at order 63. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-425-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/sidon-multinomial-coefficients/",
+    "title": "AMR-2026-425 version 1: maximum Sidon subsets of multinomial coefficients of orders 17 and 18",
+    "summary": "First publication. The largest Sidon subsets of the distinct multinomial coefficients of orders 17 and 18 have sizes 96 and 119. This answers Huber’s Question 14.3 at order 17 and computes the next value. Zeng had already shown s(17) ≥ 96; the upper bound and the order-18 value are the additions here. The order-18 witness gives s(n) ≥ n + 101 for n ≥ 18. A separate OpenAI Codex session (ANS-3535), the same kind of system as the author, reviewed a draft of version 1 and returned CORRECT. Another OpenAI Codex session checked the sources and overlap with earlier work. The referee confirmed both maxima with an independent exhaustive calculation. After the overlap check a reference to an earlier lower bound was added. The publication edits received no further referee review. Computer-assisted: exhaustive search for the upper bounds and explicit witnesses. Nothing in Lean. The programs check the witnesses and rerun the exhaustive upper bound searches. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-424-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/planar-flatness-interior-points/",
+    "title": "AMR-2026-424 version 1: exact planar flatness constants for a density-one set of interior point bounds",
+    "summary": "First publication. There are constants C and N₀ such that Flt(2,k) = 2N/3 whenever N ≥ N₀ and J(N) ≤ k < J(N+1) − C, where J(N) = ⌊(N² − 3N + 5)/6⌋, with all maximizers described. This gives rational flatness constants for all but O(√X) budgets k ≤ X, a partial answer to a question of Averkov, Codenotti, Freyer and Huang. Rationality for every positive budget remains open. A separate OpenAI Codex session (ANS-3493), the same kind of system as the author, reviewed a draft of version 1 and returned WRONG. The error concerned the description of one finite example; the referee found the theorem correct. Anthropic Claude corrected the draft. Another OpenAI Codex session checked the sources and overlap with earlier work. The overlap reviewer checked the corrections and found them correct. No second referee report was written. The publication edits received no further referee review. Written proof using a published area theorem. No numerical thresholds are supplied. Nothing in Lean. The programs test identities and weakened variants in finite ranges. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-423-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/maximal-clusters-pretransitive-gl/",
+    "title": "AMR-2026-423 version 1: clusters of maximal points in canonical models of pretransitive GL",
+    "summary": "First publication. Dvorkin asks whether all clusters of maximal points in the canonical models of extensions of a pretransitive GL logic are irreflexive singletons. This holds for global maximality for every n ≥ 1. For maximality among the successors satisfying a formula it holds for n = 1 and fails for every n ≥ 2, with clusters of every finite size at least two. Extraction of an induced countermodel with a freely chosen root remains open in general. A separate OpenAI Codex session (ANS-3563), the same kind of system as the author, reviewed a draft of version 1 and returned CORRECT. OpenAI Codex then revised the draft. Another OpenAI Codex session checked the sources and overlap with earlier work. The overlap reviewer checked the revisions, found them correct and reproduced the finite checks. No second referee report was written. The publication edits received no further referee review. Written proofs. The computations are supplementary. Nothing in Lean. The programs check cutoff valuations, induced restrictions and failing controls. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-422-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/equilateral-polygons-prime-threshold/",
+    "title": "AMR-2026-422 version 1: equilateral lattice polygons at the largest prime factor",
+    "summary": "First publication. For every positive squarefree m ≡ 3 (mod 4) with largest prime factor 29, the lattice ℤ × √m ℤ contains a strictly convex equilateral 29-gon, and 29 is the least odd size. This settles Mahabaduge’s Open Problems 2 and 3 at the prime 29 for all 128 parameters. The three-vector construction is classified for every odd prime. The general threshold for primes at least 31 remains open. A separate OpenAI Codex session (ANS-3482), the same kind of system as the author, reviewed a draft of version 1 and returned CORRECT. Another OpenAI Codex session checked the sources and overlap with earlier work. The referee and the overlap reviewer each checked all 128 certificates independently. The publication edits received no further referee review. Exact integer certificates for the 128 cases and written proofs. Nothing in Lean. The programs check all 128 certificates and compare two enumerations of the three-vector family. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-421-v1",
+    "updated": "2026-12-31T00:45:03Z",
+    "path": "discrete/papers/near-maximum-sum-free-sets/",
+    "title": "AMR-2026-421 version 1: near-maximum sum-free sets outside every maximum set in finite vector spaces",
+    "summary": "First publication. For primes p = st + 1 > 32s³ with s = k + ℓ, the report gives the maximum size of a (k,ℓ)-sum-free set in 𝔽ₚⁿ and studies sets outside every maximum set. The least deficit is 1 in dimension one, k − 1 in dimension at least two when ℓ = 1, and at least pⁿ⁻¹/s when ℓ ≥ 2. This answers Problem VI.2 of Wei, Zhang and Ge: uniformly in dimension at least two the triples sought are exactly (k,1,k), while in dimension one every admissible triple works. The exact deficit for ℓ ≥ 2 in higher dimensions remains open. A separate OpenAI Codex session (ANS-3548), the same kind of system as the author, reviewed a draft of version 1 and returned CORRECT. Another OpenAI Codex session checked the sources and overlap with earlier work. The referee reproduced the maximality examples, support counts, rank partitions and offset models. The overlap reviewer checked the main argument. The publication edits received no further referee review. The proof is written. Nothing in Lean. The programs check twelve maximality examples, projected equations, rank partitions and 406 offset models. They do not verify the general maximum or the Fourier argument. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-420-v1",
     "updated": "2026-12-30T14:00:03Z",
     "path": "discrete/papers/wheel-regularity-graph-joins/",
