@@ -177,7 +177,12 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=
     cmd = ["pandoc", "-f", "gfm+tex_math_dollars", "-t", "html5", "--mathjax=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js", "--standalone",
            "--template", os.path.join(HERE, "template.html"), "-M", "pagetitle=" + title,
            "-V", "root=" + ("../" * depth or "./"), "-V", "canonical=" + CFG["site"] + path,
-           "-V", "description=" + desc, "-V", "page=" + page, "--include-before-body", tmp, "-o", out_file]
+           "-V", "description=" + esc(desc), "-V", "page=" + page,      # pandoc does not escape -V
+           "-V", "og-title=" + esc(title),      # pagetitle can get line breaks and keeps its quotation marks
+           "-V", "site=" + CFG["site"], "-V", "og-type=" + ("article" if page == "report" else "website"),
+           "--include-before-body", tmp, "-o", out_file]
+    if page == "home":
+        cmd += ["-V", "home=true"]      # its title is the name of the site
     if nav:
         if nav in CFG_TITLES and nav != "discrete":
             nav = "projects"   # every project page highlights "Projects" in the top navigation
@@ -515,7 +520,7 @@ def main():
                page="topic", nav="discrete",
                desc="Discrete notes, %s: %d AI-produced reports and what each claims. Not peer reviewed." % (v.lower(), len(rows)))
 
-    for f in ("style.css", "site.js"):
+    for f in ("style.css", "site.js", "og.png"):
         shutil.copy(os.path.join(HERE, f), os.path.join(out, f))
     open(os.path.join(out, ".nojekyll"), "w").close()
     if "--pdf" in args:
