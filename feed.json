@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2027-021-v1",
+    "updated": "2027-01-02T14:24:04Z",
+    "path": "discrete/papers/weighted-simplex-mu2/",
+    "title": "AMR-2027-021: The second covering minimum of weighted simplices: the projection formula fails",
+    "summary": "First publication. For d+1 positive weights ω₀ ≤ ω₁ ≤ ω₂ ≤ … let S(ω) be the simplex with vertices −ω₀(1,…,1) and ωᵢeᵢ for i = 1, …, d. Its second covering minimum μ₂ is the least factor μ for which the integer translates of μS(ω) meet every affine subspace of dimension d−2. Codenotti, Santos and Schymura conjectured that the j-th covering minimum is given, for every j, by the projection to the first j coordinates, and proved this for j = 1 and j = d. The report disproves the conjecture for j = 2 in every dimension d ≥ 3. A projection that merges two vertices gives a larger value on an explicit set of weights with interior points. For the weights (1,1,2,2) the conjecture predicts 4/5, but μ₂ is at least 5/6; for (1,1,c,c) it is at least (c+3)/(2c+2), more than the predicted (c+2)/(2c+1), for every c > 1. In this family the proved excess is at most about 5%. For ω₀ = ω₁ the covering radius of the new projection is determined exactly. The exact value of μ₂ is not proved; a corrected formula for d = 3 is stated as a conjecture. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read every proof and found no error in a theorem, and its own programs agreed for the weights and triangles that it checked. It reported one wrong count, claims that went too far, a wrong factor and missing sentences in the exposition. These were corrected, and the corrected text was not reviewed again. The conjecture was read through a text-extraction tool, other literature in part through summaries, and one record with a nearby title was not opened. Written proofs; the disproof uses only the definitions. The exact covering radius for ω₀ = ω₁ uses a cited planar bound of Codenotti, Santos and Schymura, whose statement was read through a text-extraction tool. Nothing in Lean. Programs agree with the corrected formula for 66 weight vectors over finitely many directions; the values are exact rational numbers, but a floating-point step selects the candidates for the maximum. No proof depends on a computation. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-090-v2",
     "updated": "2027-01-02T14:17:04Z",
     "path": "discrete/papers/nash-welfare-efx-bounded-values/",
