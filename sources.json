@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "80e80ca2073f1f9ed721102f50a890b9c5e6727a",
+      "commit": "910707b4a07e7ac596876144b72c73690fee9dcc",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3715,6 +3715,24 @@
           "topic": "analysis",
           "kind": "theorem",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in separate sessions (review)"
+        },
+        {
+          "dir": "complete-intersection-least-frobenius",
+          "number": "AMR-2026-430",
+          "label": "N380",
+          "formal": "Partly. Theorems 1 and 2 (the bound, the case of equality and the uniqueness of the extremal semigroup) are proved in Lean 4 with Mathlib (standard axioms only) for the semigroups obtained from ℕ by gluing; that these are the complete intersections (Delorme's theorem) is quoted, not formalized. The list of generators of the extremal semigroup, Theorem 3 and Proposition 4 are not formalized.",
+          "topic": "extremal",
+          "kind": "partial",
+          "producers": "Anthropic Claude (result, proof, programs, Lean proof and text), Anthropic Claude in a separate session (review)",
+          "lean_dir": "papers/complete-intersection-least-frobenius/lean",
+          "lean_names": [
+            "conductor_bound",
+            "equality_iff",
+            "T_attains",
+            "unique_extremal",
+            "isMult_glue",
+            "isCond_glue"
+          ]
         }
       ]
     },
