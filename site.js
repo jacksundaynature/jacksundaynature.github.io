@@ -18,13 +18,41 @@
   var q = box.querySelector("input"), count = box.querySelector(".count");
   var rows = Array.prototype.slice.call(document.querySelectorAll("table.reports tbody tr"));
   var groups = document.querySelectorAll("section.group"), on = { topic: "", kind: "", lean: "" };
-  var text = rows.map(function (r) { return ("amr-2026-" + r.cells[0].textContent + " " + r.cells[1].textContent).toLowerCase(); });
+  function fold(t) { return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }      // Erdős is found by erdos
+  var text = rows.map(function (r) { return fold("amr-2026-" + r.cells[0].textContent + " " + r.cells[1].textContent); });
+  // The summaries are loaded when the search box is first used.  Until then, or without them, number and title are searched.
+  var summaries = [], folded = [], loading = false;
+  function load() {
+    if (loading) return;
+    loading = true;
+    fetch("summaries.json").then(function (a) { if (!a.ok) throw a.status; return a.json(); }).then(function (all) {
+      summaries = rows.map(function (r) { return all[r.cells[0].textContent] || ""; });
+      folded = summaries.map(fold);
+      apply();
+    }).catch(function () { loading = false; });
+  }
+  // The place in the summary where a word was found that the number and the title do not have.
+  function excerpt(r, i, words) {
+    var old = r.querySelector(".found"); if (old) old.remove();
+    var w = words.filter(function (w) { return text[i].indexOf(w) < 0; })[0];
+    if (r.hidden || !w) return;
+    var at = folded[i].indexOf(w), s = summaries[i], p = document.createElement("span"), b = document.createElement("mark");
+    if (folded[i].length !== s.length) return;
+    var from = at > 50 ? s.indexOf(" ", at - 50) + 1 : 0, to = s.lastIndexOf(" ", at + w.length + 70);
+    if (from > at) from = at;
+    if (to < at + w.length || s.length - at - w.length < 70) to = s.length;
+    b.textContent = s.slice(at, at + w.length);
+    p.className = "found";
+    p.append((from ? "… " : "") + s.slice(from, at), b, s.slice(at + w.length, to) + (to < s.length ? " …" : ""));
+    r.cells[1].append(p);
+  }
   function apply() {
-    var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
+    var words = fold(q.value).split(/\s+/).filter(Boolean), n = 0;
     rows.forEach(function (r, i) {
-      var show = words.every(function (w) { return text[i].indexOf(w) >= 0; }) &&
+      var show = words.every(function (w) { return text[i].indexOf(w) >= 0 || (folded[i] || "").indexOf(w) >= 0; }) &&
         Object.keys(on).every(function (k) { return !on[k] || r.getAttribute("data-" + k) === on[k]; });
       r.hidden = !show; if (show) n++;
+      excerpt(r, i, words);
     });
     groups.forEach(function (g) { g.hidden = !g.querySelector("tbody tr:not([hidden])"); });
     count.textContent = n + " of " + rows.length + " reports shown";
@@ -35,6 +63,7 @@
     box.querySelectorAll('button[data-f="' + b.dataset.f + '"]').forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
     apply();
   });
-  q.addEventListener("input", apply);
+  q.addEventListener("focus", load);
+  q.addEventListener("input", function () { load(); apply(); });
   box.hidden = false; apply();
 })();

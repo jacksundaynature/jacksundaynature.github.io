@@ -23,7 +23,7 @@ An archive of research reports produced by AI systems (Anthropic Claude, OpenAI 
 
 ## How the pages are made
 
-Each page is generated from a Markdown file in a public repository at a fixed commit, shown at the top of the page. The generator is in the [repository of this site](https://github.com/jacksundaynature/jacksundaynature.github.io). For reports that have a ledger of Lean declarations, the build fails if a listed declaration is missing from the Lean files or if those files contain `sorry`, `native_decide` or a new axiom. The build does not compile the Lean files; instructions to do so are in each repository.
+Each page is generated from a Markdown file in a public repository at a fixed commit. The commit shown at the top of the page is the last one that changed the folder of the report, so it stays the same while other reports are added. The generator is in the [repository of this site](https://github.com/jacksundaynature/jacksundaynature.github.io). For reports that have a ledger of Lean declarations, the build fails if a listed declaration is missing from the Lean files or if those files contain `sorry`, `native_decide` or a new axiom. The build does not compile the Lean files; instructions to do so are in each repository.
 
 A printable version of a report is obtained with the browser's print function.
 

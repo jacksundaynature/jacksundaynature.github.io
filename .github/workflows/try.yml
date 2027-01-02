@@ -1,0 +1,30 @@
+# Temporary: builds this branch without publishing anything.  To be removed before the merge.
+name: Try the build (does not publish)
+on:
+  push:
+    branches: [claude/summaries-search-pdf-cache-5abszi]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils fonts-stix fonts-noto-cjk
+      - uses: actions/cache/restore@v4
+        with:
+          path: .pdf-cache
+          key: try-pdf-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: try-pdf-
+      # the version before AMR-2026-421 to 428 first, then this one, as if these reports were added
+      - run: git worktree add -q ../prev HEAD && cd ../prev && git checkout -q 9ea87fc -- sources.json feed.json content/discrete/claims.md
+      - run: time python3 ../prev/build.py _site0 --pdf --pdf-cache .pdf-cache
+      - run: time python3 build.py _site --pdf --pdf-cache .pdf-cache
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .pdf-cache
+          key: try-pdf-${{ github.run_id }}-${{ github.run_attempt }}
+      - run: du -sh _site .pdf-cache; pdffonts _site/discrete/papers/common-subtrees-of-caterpillars/*.pdf

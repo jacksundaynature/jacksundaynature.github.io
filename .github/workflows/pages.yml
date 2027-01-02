@@ -17,7 +17,18 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils fonts-stix fonts-noto-cjk
       - run: pandoc --version | head -1
-      - run: python3 build.py _site --pdf
+      # The PDF files of earlier runs.  Every run saves its own copy, and the newest one is used.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .pdf-cache
+          key: pdf-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: pdf-
+      - run: python3 build.py _site --pdf --pdf-cache .pdf-cache
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .pdf-cache
+          key: pdf-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

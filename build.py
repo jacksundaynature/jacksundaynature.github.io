@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Build the site: fetch each source repository at the commit pinned in sources.json,
 turn the Markdown papers into HTML pages with pandoc, and render the hand-written pages
-in content/.  Standard library only.  Usage: python3 build.py OUT [--src DIR] [--no-pandoc]
+in content/.  Standard library only.
+Usage: python3 build.py OUT [--src DIR] [--no-pandoc] [--pdf [--pdf-cache DIR]]
 
---src DIR     use DIR/<project> as an existing checkout instead of fetching
---no-pandoc   run every step except pandoc (checks links and the ledger names)
+--src DIR         use DIR/<project> as an existing clone (with its history) instead of fetching
+--no-pandoc       run every step except pandoc (checks links and the ledger names)
+--pdf             also print every report to a PDF file (needs google-chrome and pdftotext)
+--pdf-cache DIR   keep the PDF files in DIR and print only the reports whose printed page has changed
 """
-import html, json, os, re, shutil, subprocess, sys, time, unicodedata
+import hashlib, html, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urljoin
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
@@ -16,8 +21,24 @@ def fetch(repo, commit, dest):
     os.makedirs(dest)
     run = lambda *a: subprocess.run(["git", "-C", dest] + list(a), check=True)
     run("init", "-q")
-    run("fetch", "-q", "--depth", "1", "https://github.com/%s.git" % repo, commit)
+    run("remote", "add", "origin", "https://github.com/%s.git" % repo)
+    run("fetch", "-q", "--filter=blob:none", "origin", commit)      # the history, for last_changes(); files only as needed
     run("checkout", "-q", "FETCH_HEAD")
+
+
+def last_changes(repo_dir, commit):
+    """{file or directory: the last commit, up to the pinned one, that changed it}.  The file or directory is the same at
+    both commits, so a page can name the older one, and it stays as it is when other reports are added."""
+    log = subprocess.run(["git", "-C", repo_dir, "-c", "core.quotePath=false", "log", "-m", "--first-parent", "--no-renames",
+                          "--format=commit %H", "--name-only", commit], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8")
+    found, now = {}, None
+    for line in log.split("\n"):
+        if re.fullmatch(r"commit [0-9a-f]{40}", line):
+            now = line[7:]
+        while line and line != "commit " + now and line not in found:
+            found[line] = now
+            line = os.path.dirname(line)
+    return found
 
 
 def old_form(text):
@@ -52,9 +73,9 @@ def math_fences(text):
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 
 
-def rewrite_links(text, repo, commit, repo_dir, file_dir, proj, depth, missing):
+def rewrite_links(text, repo, commit_of, repo_dir, file_dir, proj, depth, missing):
     """Relative links: to another paper -> its page on this site; anything else -> the
-    file on GitHub at the pinned commit."""
+    file on GitHub at the commit that commit_of gives."""
     root = "../" * depth
 
     def sub(m):
@@ -77,7 +98,7 @@ def rewrite_links(text, repo, commit, repo_dir, file_dir, proj, depth, missing):
         mm = re.fullmatch(r"papers/([^/]+)/README\.md", full)
         if mm:
             return "](%s%s/papers/%s/status/%s)" % (root, proj, mm.group(1), frag)
-        return "](https://github.com/%s/blob/%s/%s%s)" % (repo, commit, full, frag)
+        return "](https://github.com/%s/blob/%s/%s%s)" % (repo, commit_of(full), full, frag)
 
     return LINK.sub(sub, text)
 
@@ -108,6 +129,35 @@ def plain(text):
         t = re.sub(r"\\([A-Za-z]+)", lambda c: TEX_CHARS.get(c.group(1), c.group(0)), m.group(1))
         return t.replace("{", "").replace("}", "") if "\\" not in t else t
     return re.sub(r"\$`?([^$`]+)`?\$", chars, text).replace("`", "")
+
+
+def plain_texts(paras):
+    """Markdown paragraphs with formulas -> plain text, by one call of pandoc."""
+    def simple(m):      # pandoc leaves a formula with a fraction or a root in it as TeX
+        t, old = m.group(1), None
+        while t != old:
+            old = t
+            t = re.sub(r"\\[dt]?frac\s*(\d)\s*(\d)", r"\1/\2", t)
+            t = re.sub(r"\\[dt]?frac\s*(\{[^{}]*\}|\w)\s*(\{[^{}]*\}|\w)",
+                       lambda f: "/".join(x if len(x) == 1 else "(%s)" % x[1:-1] if re.search(r"[^\w.]", x[1:-1]) else x[1:-1]
+                                          for x in f.groups()), t)
+            t = re.sub(r"\\sqrt\s*(?:\{([^{}]*)\}|(\w))", lambda f: r"\text{√}" + (f.group(2) or "(%s)" % f.group(1)), t)
+            t = re.sub(r"\\[dt]?binom\s*(?:\{([^{}]*)\}|(\w))\s*(?:\{([^{}]*)\}|(\w))",
+                       lambda f: "C(%s,%s)" % (f.group(1) or f.group(2), f.group(3) or f.group(4)), t)
+        return "$%s$" % t
+    md = "\n\n".join(re.sub(r"\$`?([^$`]+)`?\$", simple, p) for p in paras)
+    out = subprocess.run(["pandoc", "-f", "gfm+tex_math_dollars", "-t", "plain", "--wrap=none"], input=md.encode("utf-8"),
+                         check=True, stdout=subprocess.PIPE).stdout.decode("utf-8").strip().split("\n\n")
+    assert len(out) == len(paras), "a paragraph of claims.md is not one paragraph"
+    return [re.sub(r"([_^])\((\w)\)", r"\1\2", unicodedata.normalize("NFC", " ".join(x.split()))) for x in out]
+
+
+def shorten(text, size):
+    """The start of a text, up to the end of a word, and only up to the first formula that is still TeX."""
+    text = re.split(r"[\\$]", text)[0]
+    if len(text) <= size:
+        return text
+    return text[:size].rsplit(" ", 1)[0].rstrip(" ,;:(") + " …"
 
 
 def lean_status(paper):
@@ -155,7 +205,7 @@ KIND_NAME = {k: v for k, v, _ in KINDS}
 LEAN_NAME = {"main": "main theorems", "partial": "partly", "none": "none"}
 LEAN_LONG = {"main": "main theorems in Lean", "partial": "partly in Lean", "none": "not in Lean"}
 
-PDFS = []           # (html file, pdf file, report number)
+PDFS = []           # (html file, pdf file, report number, commit)
 CFG_TITLES = {"a369713": "Factorization posets", "scoring": "Scoring", "kneser": "Kneser graphs", "sumo": "Sumo",
               "soccer": "Soccer", "baseball": "Baseball", "discrete": "Discrete notes"}
 PAGES = []          # (path on the site, title, description) of every page written
@@ -189,20 +239,77 @@ def pandoc(md, out_file, title, depth, before="", toc=False, enabled=True, desc=
         cmd += ["-V", "nav-" + nav + "=true"]
     if toc:
         cmd += ["--toc", "--toc-depth=2"]
-    subprocess.run(cmd, input=md.encode("utf-8"), check=True)
-    os.remove(tmp)
+    def run():
+        subprocess.run(cmd, input=md.encode("utf-8"), check=True)
+        os.remove(tmp)
+    PANDOC.append(POOL.submit(run))
 
 
-def make_pdf(src_html, pdf, number, pcommit):
-    """Print one page to a PDF file and check its text.  Returns the problems, and whether the mathematics is rendered."""
+POOL = ThreadPoolExecutor(os.cpu_count())
+PANDOC = []         # the running calls of pandoc
+
+# Change this number to print every PDF file again, for example after a change of fonts or of MathJax.
+PDF_FORMAT = "1"
+# The parts of a report page that style.css hides in print, and the parts of its head that do not show.
+NOT_PRINTED = [(r"<script>\s*/\* Google Tag Manager.*?</script>\n", 1), (r'<meta (?:name="(?:description|google|twitter)|property=)[^>]*>\n', 13),
+               (r'<link rel="(?:canonical|alternate)"[^>]*>\n', 2), (r'<a class="skip".*?</a>\n', 1), (r'<nav aria-label="Sections">.*?</nav>\n', 1),
+               (r'<nav class="side".*?</nav>\n', 1), (r'<p class="crumb">.*?</p>\n', 1), (r'<aside class="meta">.*?</aside>\n', 1),
+               (r'<section class="summary">.*?</section>\n', None), (r'<nav class="near".*?</nav>\n', None), (r"<footer>.*?</footer>\n", 1)]
+
+
+def print_page(src_html):
+    """The page that Chrome prints: a report page without the parts that are not printed.  What is left depends only on
+    the report, so its PDF file can be used again when, for example, the next report of the topic gets a title."""
+    page = open(src_html, encoding="utf-8").read()
+    home = re.search(r'<link rel="canonical" href="([^"]+)">', page).group(1)
+    for pattern, count in NOT_PRINTED:
+        page, n = re.subn(pattern, "", page, flags=re.S)
+        if n != count and (count is not None or n > 1):
+            sys.exit("%s: %d parts match %s" % (src_html, n, pattern))
+    # a relative link would become a link to a file on the machine that prints the page
+    return re.sub(r'(<a\b[^>]*?\shref=")(?![a-z]+:|#)([^"]*)"',
+                  lambda m: m.group(1) + esc(urljoin(home, html.unescape(m.group(2)))) + '"', page)
+
+
+def make_pdf(src_html, pdf, number, pcommit, cache):
+    """Print one page to a PDF file, or take the file from the cache, and check its text.
+    Returns the problems, and whether the mathematics is rendered."""
+    page = print_page(src_html)
+    key = hashlib.sha256("\0".join([PDF_FORMAT, page, open(os.path.join(HERE, "style.css"), encoding="utf-8").read(),
+                                    open(os.path.join(HERE, "site.js"), encoding="utf-8").read()]).encode("utf-8")).hexdigest()
+    kept = os.path.join(cache, key + ".pdf") if cache else ""
+    if kept:
+        USED.add(key + ".pdf")
+    if os.path.exists(kept):
+        shutil.copyfile(kept, pdf)
+        if not check_pdf(pdf, number, pcommit, "kept")[0]:
+            return [], True
+        os.remove(kept)
+    src = os.path.join(os.path.dirname(src_html), "print.html")
+    open(src, "w", encoding="utf-8").write(page)
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:      # two Chromes cannot share one
+        subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--user-data-dir=" + profile,
+                        "--virtual-time-budget=180000", "--no-pdf-header-footer",
+                        "--print-to-pdf=" + pdf, "file://" + src], check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    os.remove(src)
+    problems, rendered = check_pdf(pdf, number, pcommit, "new")
+    if kept and not problems:
+        shutil.copyfile(pdf, kept + ".part")
+        os.replace(kept + ".part", kept)
+    return problems, rendered
+
+
+def check_pdf(pdf, number, pcommit, origin):
     problems = []
-    subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",
-                    "--virtual-time-budget=180000", "--no-pdf-header-footer",
-                    "--print-to-pdf=" + pdf, "file://" + src_html], check=True,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    txt = subprocess.run(["pdftotext", pdf, "-"], check=True, stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
+    with open(pdf, "rb") as f:
+        whole = f.read().rstrip().endswith(b"%%EOF")
+    done = subprocess.run(["pdftotext", pdf, "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    if done.returncode or not whole:
+        return ["damaged file " + os.path.basename(pdf)], False
+    txt = done.stdout.decode("utf-8", "replace")
     pages = txt.count("\f")
-    print("pdf:", os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages", flush=True)
+    print("pdf (%s):" % origin, os.path.basename(pdf), os.path.getsize(pdf), "bytes,", pages, "pages", flush=True)
     flat = " ".join(unicodedata.normalize("NFKC", txt).split())   # pdftotext keeps the fi ligature
     need = [number, "Not peer reviewed", "No human has verified any proof", "commit " + pcommit[:12]]
     miss = [x for x in need if x not in flat]      # cells of the cover; a wrapped header cell is interleaved by pdftotext
@@ -216,8 +323,11 @@ def make_pdf(src_html, pdf, number, pcommit):
     return problems, rendered
 
 
-def make_pdfs(jobs, pauses=(30, 60)):
-    """Make all PDF files.  Now and then the mathematics is not rendered in one of them; the cause is not known.
+USED = set()        # the files of the PDF cache that belong to this version of the site
+
+
+def make_pdfs(jobs, cache=None, pauses=(30, 60)):
+    """Make all PDF files, several at a time.  Now and then the mathematics is not rendered in one of them; the cause is not known.
     The files without rendered mathematics are made again, all together after each pause (in seconds); the others are kept."""
     found, todo = {}, list(jobs)
     for n, pause in enumerate((0,) + tuple(pauses)):
@@ -228,11 +338,15 @@ def make_pdfs(jobs, pauses=(30, 60)):
                 n + 1, pause, len(todo), ", ".join(os.path.basename(x[1]) for x in todo)), flush=True)
             time.sleep(pause)
         again = []
-        for job in todo:
-            found[job[1]], rendered = make_pdf(*job)
+        for job, (bad, rendered) in zip(todo, POOL.map(lambda job: make_pdf(*job, cache), todo)):
+            found[job[1]] = bad
             if not rendered:
                 again.append(job)
         todo = again
+    if cache:
+        for f in os.listdir(cache):
+            if f not in USED:
+                os.remove(os.path.join(cache, f))
     return [x for job in jobs for x in found[job[1]]]
 
 
@@ -242,6 +356,9 @@ def main():
     out = OUT = os.path.abspath(args[0])
     src = os.path.abspath(args[args.index("--src") + 1]) if "--src" in args else None
     use_pandoc = "--no-pandoc" not in args
+    pdf_cache = os.path.abspath(args[args.index("--pdf-cache") + 1]) if "--pdf-cache" in args else None
+    if pdf_cache:
+        os.makedirs(pdf_cache, exist_ok=True)
     if os.path.exists(out):
         sys.exit("output directory exists: " + out)
     os.makedirs(out)
@@ -256,6 +373,7 @@ def main():
         else:
             p["_dir"] = os.path.join(work, proj)
             fetch(repo, commit, p["_dir"])
+        p["_changes"] = last_changes(p["_dir"], commit)
         for paper in p["papers"]:
             num = paper["number"]
             text = open(os.path.join(p["_dir"], "papers", paper["dir"], "paper.md"), encoding="utf-8").read()
@@ -293,6 +411,7 @@ def main():
     for n in claims:
         if n not in meta:
             problems.append("claims.md has a paragraph for an unknown report " + n)
+    claim_text = dict(zip(claims, plain_texts([c.split("** ", 1)[1] for c in claims.values()]))) if use_pandoc else {}
 
     def href(n, root):
         m = meta[n]
@@ -318,7 +437,7 @@ def main():
             out.append('<tr data-topic="%s" data-kind="%s" data-lean="%s"><td class="num">%s</td>'
                        '<td class="title"><a href="%s">%s</a>%s</td><td class="res"><span class="tag kind-%s">%s</span></td>'
                        '<td class="lean lean-%s"><span class="lbl">Lean: </span>%s</td><td class="date">%s%s</td></tr>'
-                       % (m["topic"], m["kind"], m["lean"], m["num"][-3:], href(m["num"], root), inline(m["title"]), fol,
+                       % (m["topic"], m["kind"], m["lean"], m["num"].split("-")[2], href(m["num"], root), inline(m["title"]), fol,
                           m["kind"], KIND_NAME[m["kind"]], m["lean"], LEAN_NAME[m["lean"]], m["date"] or "",
                           ' <span class="ver">v%d</span>' % m["version"] if m["version"] and m["version"] > 1 else ""))
         out += ["</tbody>", "</table>"]
@@ -331,7 +450,7 @@ def main():
             return '<div class="fgroup" role="group" aria-label="%s"><span class="flabel">%s</span>%s</div>' % (label, label, "".join(b))
         used = set(m["kind"] for m in meta.values() if m["proj"] == "discrete")
         out = ['<details class="filters" hidden><summary>Search and filter</summary>',
-               '<p class="search"><label for="q">Search number or title</label> <input id="q" type="search" autocomplete="off"></p>',
+               '<p class="search"><label for="q">Search number, title or summary</label> <input id="q" type="search" autocomplete="off"></p>',
                buttons("topic", "Topic", [(k, v) for k, v, _ in TOPICS]),
                buttons("kind", "Result", [(k, v) for k, v, _ in KINDS if k in used]),
                buttons("lean", "Lean", [("main", "main theorems"), ("partial", "partly"), ("none", "none")]),
@@ -378,16 +497,25 @@ def main():
             % (root, k, v, len(groups.get(k, [])), d) for k, v, d in TOPICS) + "</ul>"
 
     for proj, p in CFG["projects"].items():
-        repo, commit = p["repo"], p["commit"]
+        repo = p["repo"]
         repo_dir = p["_dir"]
         rows = []
         for paper in p["papers"]:
             d = "papers/" + paper["dir"]
             m = meta[paper["number"]]
+            commit = p["_changes"][d]
+            commit_of = lambda path: commit if path.startswith(d + "/") else p["_changes"].get(path, p["commit"])
             text, title, ver, date = texts[m["num"]], m["title"], m["version"], m["date"]
             missing = []
             depth = 3
-            body = rewrite_links(math_fences(text), repo, commit, repo_dir, d, proj, depth, missing)
+            body = rewrite_links(math_fences(text), repo, commit_of, repo_dir, d, proj, depth, missing)
+            if m["num"] in claims:      # below the title
+                para = claims[m["num"]].split("** ", 1)[1].replace("](papers/", "](../../papers/")
+                para = re.sub(r" (?=Evidence: )", "\n\n", para, count=1)
+                body = re.sub(r"^(# .+)$", lambda h: "\n".join([
+                    h.group(1), "", '<section class="summary">', '<p class="label">Summary</p>', "", para, "",
+                    '<p class="note">A summary written by AI systems, not a statement of theorems. The exact statements, hypotheses and evidence are in the report below.</p>',
+                    "</section>", ""]), body, count=1, flags=re.M)
             has_status = os.path.exists(os.path.join(repo_dir, d, "README.md"))
             gh = "https://github.com/%s/blob/%s/%s" % (repo, commit, d)
             tag = "v%d" % ver if ver else (date or "undated")
@@ -439,15 +567,19 @@ def main():
                      "</table>", "</section>"]
             box = cover + box
             PDFS.append((os.path.join(out, proj, d, "index.html"), os.path.join(out, proj, d, pdf_name), paper["number"], commit))
+            desc = ("%s%s. %s%s AI research report; not peer reviewed; no human verification."
+                    % (paper["number"], ", version %d" % ver if ver else "", title,
+                       "" if plain(title).endswith(("?", "!")) else "."))
+            start = shorten(claim_text.get(m["num"], ""), 200)
+            if len(start) >= 60:
+                desc = "AI report, not peer reviewed. " + start
             pandoc(body, os.path.join(out, proj, d, "index.html"), title, depth,
                    before="\n".join(box), toc=True, enabled=use_pandoc, page="report",
                    nav="discrete" if proj == "discrete" else proj,
-                   desc="%s%s. %s%s AI research report; not peer reviewed; no human verification."
-                        % (paper["number"], ", version %d" % ver if ver else "", title,
-                           "" if plain(title).endswith(("?", "!")) else "."))
+                   desc=desc)
             if has_status:
                 st = open(os.path.join(repo_dir, d, "README.md"), encoding="utf-8").read()
-                st = rewrite_links(math_fences(st), repo, commit, repo_dir, d, proj, 4, missing)
+                st = rewrite_links(math_fences(st), repo, commit_of, repo_dir, d, proj, 4, missing)
                 st = st.replace("](../../%s/papers/%s/)" % (proj, paper["dir"]), "](../)")
                 pandoc(st, os.path.join(out, proj, d, "status", "index.html"),
                        paper["number"] + " status", 4,
@@ -520,11 +652,16 @@ def main():
                page="topic", nav="discrete",
                desc="Discrete notes, %s: %d AI-produced reports and what each claims. Not peer reviewed." % (v.lower(), len(rows)))
 
+    for job in PANDOC:
+        job.result()
+    # the summaries as plain text; site.js loads them when the search box is used
+    json.dump({m["num"].split("-")[2]: claim_text[m["num"]] for m in meta.values() if m["num"] in claim_text},
+              open(os.path.join(out, "discrete", "summaries.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for f in ("style.css", "site.js", "og.png"):
         shutil.copy(os.path.join(HERE, f), os.path.join(out, f))
     open(os.path.join(out, ".nojekyll"), "w").close()
     if "--pdf" in args:
-        problems += make_pdfs(PDFS)
+        problems += make_pdfs(PDFS, pdf_cache)
     site = CFG["site"]
     if use_pandoc:      # a formula block that was left as TeX source
         for path, _, _ in PAGES:
