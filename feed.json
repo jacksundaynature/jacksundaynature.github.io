@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-432-v1",
+    "updated": "2027-01-02T09:49:58Z",
+    "path": "discrete/papers/strong-morse-matchings-cycle/",
+    "title": "AMR-2026-432: the homotopy type of the complex of strong Morse matchings on a cycle",
+    "summary": "First publication. Knudson and Owens-White defined the complex SM(C_n) of strong discrete Morse matchings on the cycle with n vertices, computed its homology for n ≤ 21 and wrote that it shows no discernible pattern. The report determines the homotopy type for every n ≥ 6: a wedge of spheres with two parts. The first part is three spheres of dimension 2k−1 if n = 4k, and otherwise one sphere of dimension 2⌊n/4⌋. The second part is four spheres of dimension 2k−2 if n = 3k, and otherwise two spheres of dimension 2⌊n/3⌋−1. For n = 5 this formula fails. As a consequence, going from n to n+3 is a double suspension exactly when n ≡ 2 or 3 (mod 4). The same argument gives a short proof of their theorem on the pure complex. Known before: the homotopy types of the simpler complexes used in the proof (Kozlov, Nilakantan and Shukla, and Deshpande and Singh). Two separate Anthropic Claude sessions, the same kind of system as the author, reviewed the first draft. Both read all proofs and found no error in a lemma or theorem; with their own programs they confirmed the integral homology, the second for n ≤ 17. They found one false side remark and missing hypotheses in two remarks. These were corrected, and the corrected text was not reviewed again. Written proofs; no proof uses a computation. Nothing in Lean. The programs compute the homology of the complexes over two finite fields for n ≤ 16 from the definition, compare Euler characteristics for n ≤ 1000, and check the steps of the proofs for small n. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-431-v1",
     "updated": "2027-01-02T06:43:44Z",
     "path": "discrete/papers/variable-step-runge-kutta-energy/",

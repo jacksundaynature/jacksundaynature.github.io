@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d9213f70c201a3f4981bf83334b58c4ec0280d29",
+      "commit": "08a9dc7bc44b6d57dfe7adff80571ff45ae8823c",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3752,6 +3752,15 @@
             "energy_wait_sharp",
             "waiting_time"
           ]
+        },
+        {
+          "dir": "strong-morse-matchings-cycle",
+          "number": "AMR-2026-432",
+          "label": "N382",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "theorem",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in separate sessions (review)"
         }
       ]
     },
