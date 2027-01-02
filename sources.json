@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "335696f75afa4555074f10887f6f66a96b5e0c62",
+      "commit": "d4abc1fc2c6581ffad6005ca9eb5b19acb67e3b3",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3796,6 +3796,15 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",
           "kind": "answers",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "asm-weak-order-moebius",
+          "number": "AMR-2026-437",
+          "label": "N387",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "extremal",
+          "kind": "counterexample",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
         }
       ]

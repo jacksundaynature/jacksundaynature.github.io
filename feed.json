@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-437-v1",
+    "updated": "2027-01-02T11:41:52Z",
+    "path": "discrete/papers/asm-weak-order-moebius/",
+    "title": "AMR-2026-437: The Möbius function of the weak order on alternating sign matrices is unbounded",
+    "summary": "First publication. Hamaker and Reiner defined a weak order on alternating sign matrices that extends the weak order on permutations. Höngesberg, Konvalinka and Rubey extended it to chain quilts, and conjectured that its Möbius function takes only the values −1, 0 and 1. The report gives a matrix of size 6 for which the value of the interval up to the identity matrix is −2. Block sums then give values of absolute value at least 2^⌊n/6⌋ for size n, and a matrix of size 8 gives 3^⌊n/8⌋, so the Möbius function is unbounded. For quilts of type (P, C_k) the conjecture is true if the smaller of k and the rank of P is at most 5, and false for every P and k if it is at least 6. The open interval of the first example is a wedge of two 3-spheres up to homotopy. Hamaker and Reiner had a stronger conjecture on the topology of the intervals, which Defant disproved for size 6 with an interval of Möbius value 1; the report shows that it is true for sizes up to 5. How fast the largest value grows remains open. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read all proofs and found no error in a theorem or lemma; with its own programs it repeated all finite checks and the computation for size 8, and it confirmed the homology of the first example modulo a prime. It reported one false side remark, some missing reasons and points of wording. These were corrected, and the corrected text was not reviewed again. Written proofs, which use finite checks by computer. Nothing in Lean. The finite checks are the interval of the first example (290 elements), the example of size 8 (5101 elements), all 9904 classes of families of sets for the bound 5 by two different methods, and all matrices of size at most 5. As a supplement, all 670,924 intervals for size 6 and the values up to the identity matrix for all matrices of sizes 7 and 8. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-436-v1",
     "updated": "2027-01-02T11:21:29Z",
     "path": "discrete/papers/longest-edge-bisection-path-tetrahedron/",
