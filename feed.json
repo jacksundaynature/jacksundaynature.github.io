@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2027-018-v2",
+    "updated": "2027-01-02T15:29:10Z",
+    "path": "discrete/papers/orthogonal-average-diagonal/",
+    "title": "AMR-2027-018 version 2: The diagonal of a real matrix as an average of orthogonal conjugates",
+    "summary": "Lean 4 checks the equivalence of (a)–(d) in Theorem 1. For each positive N the proof relates orthogonal sign vectors, fixed and matrix-dependent averages of orthogonal conjugates, and the single test matrix. It excludes the assertion about open sets, the least-number conclusion and all later results. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-412-v2",
+    "updated": "2027-01-02T15:29:10Z",
+    "path": "discrete/papers/marked-stirling-gaps/",
+    "title": "AMR-2026-412 version 2: Marked gaps in Stirling permutations and consecutive elements of partition blocks",
+    "summary": "Lean 4 checks the main identity for n ≥ b ≥ 1 and the arrow-preserving bijection of Section 3. The proof counts Stirling words by adjacent descents and partitions without singleton blocks. It covers the boundary cases and the split by the beginning mark. It excludes the product formula for prescribed paths. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-425-v2",
+    "updated": "2027-01-02T15:29:10Z",
+    "path": "discrete/papers/sidon-multinomial-coefficients/",
+    "title": "AMR-2026-425 version 2: Maximum Sidon subsets of multinomial coefficients of orders 17 and 18",
+    "summary": "Lean 4 checks the lower bounds s(17) ≥ 96 and s(18) ≥ 119 and the corollary s(n) ≥ n + 101 for n ≥ 18. The proof checks both explicit witnesses, including doubles. It excludes the upper bounds, the exhaustive searches and the optimality assertions. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-146-v2",
     "updated": "2027-01-02T14:52:10Z",
     "path": "discrete/papers/z8-hadamard-codes-length-16/",

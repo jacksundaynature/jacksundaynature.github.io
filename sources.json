@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "31ec8c928af6e3a5a4f13ebbbd22ce75cf26b459",
+      "commit": "6f78e259c2db6c61de8158b237661d99f8e9fee4",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3611,10 +3611,35 @@
           "dir": "marked-stirling-gaps",
           "number": "AMR-2026-412",
           "label": "N362",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/marked-stirling-gaps/lean",
+          "lean_names": [
+            "identity",
+            "refined",
+            "recover",
+            "word_props",
+            "gap_sum",
+            "grouped",
+            "weighted_step",
+            "shape",
+            "part_step",
+            "transform",
+            "actual",
+            "complete_words",
+            "count_free",
+            "split_beginning",
+            "internal_count",
+            "normalize",
+            "canonical",
+            "next_put",
+            "strip_put",
+            "Build.info",
+            "build_exists",
+            "backward"
+          ],
+          "formal": "Lean 4 checks the main identity for n ≥ b ≥ 1 and the arrow-preserving bijection of Section 3. The proof counts Stirling words by adjacent descents and partitions without singleton blocks. It covers the boundary cases and the split by the beginning mark. It excludes the product formula for prescribed paths.",
           "topic": "words",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (version 2 Lean proof)"
         },
         {
           "dir": "valuated-exchange",
@@ -3731,10 +3756,27 @@
           "dir": "sidon-multinomial-coefficients",
           "number": "AMR-2026-425",
           "label": "N375",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/sidon-multinomial-coefficients/lean",
+          "lean_names": [
+            "order17",
+            "order18",
+            "corollary",
+            "data17",
+            "data18",
+            "pairs17",
+            "pairs18",
+            "tri_card",
+            "certificate",
+            "assemble",
+            "set17",
+            "set18",
+            "lower",
+            "step"
+          ],
+          "formal": "Lean 4 checks the lower bounds s(17) ≥ 96 and s(18) ≥ 119 and the corollary s(n) ≥ n + 101 for n ≥ 18. The proof checks both explicit witnesses, including doubles. It excludes the upper bounds, the exhaustive searches and the optimality assertions.",
           "topic": "extremal",
           "kind": "answers",
-          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission)"
+          "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission), OpenAI Codex (version 2 Lean proof)"
         },
         {
           "dir": "ternary-maximal-sum-free-counts",
@@ -3939,10 +3981,21 @@
           "dir": "orthogonal-average-diagonal",
           "number": "AMR-2027-018",
           "label": "N396",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/orthogonal-average-diagonal/lean",
+          "lean_names": [
+            "theorem1",
+            "scaled",
+            "entry",
+            "signs_uniform",
+            "squares",
+            "rigid",
+            "fixed",
+            "test_signs"
+          ],
+          "formal": "Lean 4 checks the equivalence of (a)–(d) in Theorem 1. For each positive N the proof relates orthogonal sign vectors, fixed and matrix-dependent averages of orthogonal conjugates, and the single test matrix. It excludes the assertion about open sets, the least-number conclusion and all later results.",
           "topic": "analysis",
           "kind": "answers",
-          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review, and the proof of Proposition 7)"
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review, and the proof of Proposition 7), OpenAI Codex (version 2 Lean proof)"
         },
         {
           "dir": "greedy-uniform-trees",
