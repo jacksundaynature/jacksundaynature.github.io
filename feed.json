@@ -1,5 +1,26 @@
 [
   {
+    "id": "AMR-2026-146-v2",
+    "updated": "2027-01-02T14:52:10Z",
+    "path": "discrete/papers/z8-hadamard-codes-length-16/",
+    "title": "AMR-2026-146 version 2: Z8-additive Hadamard codes of length 16 with binary rank 6 and 7: a caveat for \"equivalent to a canonical code\"",
+    "summary": "Lean 4 checks only the two examples of Theorem 3 with ranks 6 and 7. For U = (1,3,1,1) and (1,3,3,1), the additive code and its binary image each have size 32, the binary distances are 8 and 16, and the binary ranks are 6 and 7 respectively. The general formula, classifications, kernel dimensions and equivalence claims are outside this proof. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-072-v3",
+    "updated": "2027-01-02T14:52:10Z",
+    "path": "discrete/papers/fault-tolerant-locating-dominating-sets/",
+    "title": "AMR-2026-072 version 3: The minimum size of fault-tolerant locating-dominating sets in regular graphs",
+    "summary": "Lean 4 checks only the lower bounds in Theorem 1(a). The proof includes the full bound F(d,n) for RED:LD, DET:LD and ERR:LD, with both parity exceptions. It excludes the constructions, attainment, Theorem 1(b) and Theorems 2–4. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
+    "id": "AMR-2026-157-v2",
+    "updated": "2027-01-02T14:52:10Z",
+    "path": "discrete/papers/zarankiewicz-below-design-threshold/",
+    "title": "AMR-2026-157 version 2: Counterexamples to a conjecture of Sadhu on Zarankiewicz numbers just below the design threshold",
+    "summary": "Lean 4 checks only the combinatorial upper bound in Theorem 1. For m ≥ 8 congruent to 2 or 4 modulo 6 and n = binom(m,3)/4 − 8, the proof gives z(m,n;3,2) ≤ 4n + 3. The equality with Roman’s bound minus two, the existence of Steiner quadruple systems and the other theorems are outside this proof. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2027-021-v1",
     "updated": "2027-01-02T14:24:04Z",
     "path": "discrete/papers/weighted-simplex-mu2/",

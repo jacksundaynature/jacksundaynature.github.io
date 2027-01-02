@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "4aff769dc39925978c8f99f164395acab01c137e",
+      "commit": "31ec8c928af6e3a5a4f13ebbbd22ce75cf26b459",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -800,7 +800,24 @@
           "dir": "fault-tolerant-locating-dominating-sets",
           "number": "AMR-2026-072",
           "label": "N53",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/fault-tolerant-locating-dominating-sets/lean",
+          "lean_names": [
+            "theorem1a",
+            "closed",
+            "incidence",
+            "red_bound",
+            "err_bound",
+            "det_bound",
+            "packing",
+            "det_slack",
+            "red_even",
+            "odd_nonleaves",
+            "det_odd",
+            "red_F",
+            "det_F",
+            "err_F"
+          ],
+          "formal": "Lean 4 checks only the lower bounds in Theorem 1(a). The proof includes the full bound F(d,n) for RED:LD, DET:LD and ERR:LD, with both parity exceptions. It excludes the constructions, attainment, Theorem 1(b) and Theorems 2–4.",
           "topic": "codes",
           "kind": "theorem",
           "follows": [
@@ -1374,7 +1391,26 @@
           "dir": "zarankiewicz-below-design-threshold",
           "number": "AMR-2026-157",
           "label": "N118",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/zarankiewicz-below-design-threshold/lean",
+          "lean_names": [
+            "theorem1",
+            "matrix_bound",
+            "z_spec",
+            "z_attained",
+            "trim",
+            "partition",
+            "arithmetic",
+            "g_nonneg",
+            "budget",
+            "restrict_size",
+            "constraints",
+            "local_count",
+            "collisions",
+            "odd_upper",
+            "parity",
+            "row_obstruction"
+          ],
+          "formal": "Lean 4 checks only the combinatorial upper bound in Theorem 1. For m ≥ 8 congruent to 2 or 4 modulo 6 and n = binom(m,3)/4 − 8, the proof gives z(m,n;3,2) ≤ 4n + 3. The equality with Roman’s bound minus two, the existence of Steiner quadruple systems and the other theorems are outside this proof.",
           "topic": "extremal",
           "kind": "counterexample"
         },
@@ -1406,7 +1442,19 @@
           "dir": "z8-hadamard-codes-length-16",
           "number": "AMR-2026-146",
           "label": "N122",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/z8-hadamard-codes-length-16/lean",
+          "lean_names": [
+            "example6",
+            "example7",
+            "certificate",
+            "rank6",
+            "rank7",
+            "symbol",
+            "blocks",
+            "distances",
+            "establish"
+          ],
+          "formal": "Lean 4 checks only the two examples of Theorem 3 with ranks 6 and 7. For U = (1,3,1,1) and (1,3,3,1), the additive code and its binary image each have size 32, the binary distances are 8 and 16, and the binary ranks are 6 and 7 respectively. The general formula, classifications, kernel dimensions and equivalence claims are outside this proof.",
           "topic": "words",
           "kind": "counterexample"
         },
