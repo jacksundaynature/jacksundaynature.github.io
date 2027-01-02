@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-439-v1",
+    "updated": "2027-01-02T12:06:26Z",
+    "path": "discrete/papers/forced-short-journeys-temporal-graphs/",
+    "title": "AMR-2026-439: Exact lengths of forced journeys in temporal graphs",
+    "summary": "First publication. A temporal graph is a sequence of S graphs on the same n vertices, and a strict journey uses at most one edge in each step. If every step contains a path from u to v and S ≥ n−1, there is a strict journey from u to v. Ilcinkas, Morawietz and Toullalan gave two upper bounds for the length of a shortest one: in terms of the average length of the paths, and in terms of a bound k for the length of every path. Their lower bounds do not always meet them. The report shows that both upper bounds are exact whenever they are not weaker than the trivial bound n−1. In particular, for 2 ≤ k ≤ b ≤ n−2, the least number of steps with a path of at most k edges that forces a journey with at most b edges is exactly n−1+⌊(n−k−1)(k−2)/(b−k+1)⌋. The worst cases are already attained when every graph is a tree whose diameter is the distance of u and v, so the exact worst case of the temporal diameter of always connected temporal graphs with diameter at most k in each step follows. The proof translates the problem into scheduling the cells of a rectangular grid. The upper bounds are due to the cited authors. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read all proofs and found no error in a theorem, lemma or corollary, and its own programs agreed with the results. It reported missing hypotheses in the abstract and the first section, missing explanations in two lemmas and an inexact description of two tests. These were corrected, and the corrected text was not reviewed again. The cited article was read only through an automatic reading tool. Written proofs; no proof uses a computation. Nothing in Lean. The programs compare the formulas with exhaustive searches: over all graphs for up to 6 vertices and 14 steps, and over all sequences of paths for up to 10 vertices and 20 steps. They also carry out the construction in 2527 cases and check it from the definitions. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-438-v1",
     "updated": "2027-01-02T11:47:43Z",
     "path": "discrete/papers/convex-strongly-convex-proximal-minimax/",
