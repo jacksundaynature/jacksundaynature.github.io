@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "758b660a52bb8ed1752ae228e1b2826d9a3faad9",
+      "commit": "d9213f70c201a3f4981bf83334b58c4ec0280d29",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3732,6 +3732,25 @@
             "unique_extremal",
             "isMult_glue",
             "isCond_glue"
+          ]
+        },
+        {
+          "dir": "variable-step-runge-kutta-energy",
+          "number": "AMR-2026-431",
+          "label": "N381",
+          "formal": "Partly. Theorem 1 (sufficiency), Theorem 2 (a) (failure beyond the limit) and Theorem 3 (a), (b) (the waiting time, except its borderline value) are proved in Lean 4 with Mathlib (standard axioms only). Theorem 2 (b) (the case of equality), Theorem 3 (c) (the limit of the waiting time for large p), the table and the reduction of p-stage methods to the Taylor method are not formalized.",
+          "topic": "analysis",
+          "kind": "theorem",
+          "producers": "Anthropic Claude (result, proof, programs, Lean proof and text), Anthropic Claude in separate sessions (review)",
+          "lean_dir": "papers/variable-step-runge-kutta-energy/lean",
+          "lean_names": [
+            "energy_variable_steps",
+            "energy_wait_two",
+            "energy_wait",
+            "J_diss",
+            "energy_sharp",
+            "energy_wait_sharp",
+            "waiting_time"
           ]
         }
       ]

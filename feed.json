@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-431-v1",
+    "updated": "2027-01-02T06:43:44Z",
+    "path": "discrete/papers/variable-step-runge-kutta-energy/",
+    "title": "AMR-2026-431: energy stability of Runge–Kutta methods of order 4k with variable steps",
+    "summary": "First publication. Explicit Runge–Kutta methods with p stages and linear order p divisible by 4 can increase the energy of a linear dissipative equation in one step, however small. For equal steps, Xu, Meng, Shu and Zhang proved in 2020 that two steps suffice for every such p, and Sun states this for every semi-negative operator. The report treats steps of different sizes h₁, …, h_N with sum T. If binom(p, p/2)·Σ hᵢ^(p+1) < T^(p+1) with a fixed relative margin, and the steps are small compared with 1/‖L‖, the energy after the N steps is at most the energy at the start; the bound on the step size depends only on p and the margin. If the inequality fails, equality included, the energy can grow for arbitrarily small steps of the same proportions. So for small steps the energy has not grown once the elapsed time is at least twice the largest step; the best constant is a number κ_p < 2, with κ₄ ≈ 1.435, κ₈ ≈ 1.605 and κ_p → 2. Known before: ranges of the ratio of two consecutive steps for p = 4, 8, 12 (Xu, Zhang, Shu and Wang, 2019), which are roundings of the exact ranges given here. Methods with more than p stages are not treated, and no value of the bound on the step size is computed. Three separate Anthropic Claude sessions, the same kind of system as the author, reviewed drafts. The first checked every proof and found no error; it also found that the energy can grow in the case of equality, which the first draft had left open. The second compiled the Lean file and compared its statements with the text. The third checked the revised text and found no mathematical error. The last changes of wording were not reviewed again. Written proofs. The sufficiency, the failure beyond the limit and the waiting time are also in Lean (standard axioms only); the case of equality, the limit κ_p → 2 and the table are not. The programs compare the energy expansion with the formulas for 552 random lists of steps in exact arithmetic, compute the table, and test concrete matrices on both sides of the limit and at equality. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-430-v1",
     "updated": "2027-01-02T04:49:25Z",
     "path": "discrete/papers/complete-intersection-least-frobenius/",
