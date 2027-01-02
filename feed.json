@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-434-v1",
+    "updated": "2027-01-02T11:08:46Z",
+    "path": "discrete/papers/a-stable-multistep-equal-roots/",
+    "title": "AMR-2026-434: A-stable second-order multistep methods with the smallest error constant",
+    "summary": "First publication. Jensen, Ketcheson and Lóczi asked for the linear multistep methods of order 2 with the smallest error constant among those that are A-stable and whose second polynomial σ has all its zeros in the disk of radius κ around 0, where 0 ≤ κ < 1 prescribes the damping of fast components. They conjectured that the optimal method with k steps has σ = c(ζ+κ)^k, and proved this for k = 2. The report proves it for every k. The smallest modulus of the error constant is 1/12 + (1/4)·((1−κ)/(1+κ))²·tan²(π/(2k)), it is attained by exactly one method, and the coefficients of that method are given explicitly. More generally, for any given σ with all zeros in the open unit disk, the smallest error constant is determined by the smallest positive zero of an explicit polynomial, and again exactly one method attains it. For k ≥ 4 the optimal methods leave some oscillations undamped, so a small error constant is not the only criterion for the choice of a method. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read all proofs and found no error in a theorem or lemma; it also confirmed the minimum by linear programming with its own program. It reported three minor points and points of wording. These were corrected, and the corrected text was not reviewed again. Written proofs; no proof uses a computation. Nothing in Lean. The programs compute the optimal methods for 2 ≤ k ≤ 12 with 40 digits, compare them with the values of the source for k = 2, 3, 4, check the root condition at 408 sample points, and test the theorems on 150 random methods built in exact rational arithmetic. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-433-v1",
     "updated": "2027-01-02T10:31:02Z",
     "path": "discrete/papers/cantor-real-bases-expansions-of-one/",
