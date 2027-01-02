@@ -293,11 +293,6 @@ def make_pdf(src_html, pdf, number, pcommit, cache):
     css = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
     key = hashlib.sha256("\0".join([PDF_FORMAT, page, css, report_js()]).encode("utf-8")).hexdigest()
     kept = os.path.join(cache, key + ".pdf") if cache else ""
-    # Temporary, for one run: the files were kept under a key with the whole of the old site.js.
-    if kept and not os.path.exists(kept) and os.path.exists("old-site.js"):
-        before = hashlib.sha256("\0".join([PDF_FORMAT, page, css, open("old-site.js", encoding="utf-8").read()]).encode("utf-8")).hexdigest()
-        if os.path.exists(os.path.join(cache, before + ".pdf")):
-            shutil.copyfile(os.path.join(cache, before + ".pdf"), kept)
     if kept:
         USED.add(key + ".pdf")
     if os.path.exists(kept):
