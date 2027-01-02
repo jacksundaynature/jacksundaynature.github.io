@@ -33,7 +33,7 @@ Cite a report by its number, title, version and the commit shown on its page, fo
 
 > AMR-2026-006, *General intervals of the factorization posets: a sufficient condition, one block against several, and a conjecture*, version 32, AI research report (not peer reviewed), jacksundaynature.github.io, source commit `ffa2c06` of `jacksundaynature/a369713-factorization-moebius`.
 
-A report number stays with a report through its versions.
+A report number stays with a report through its versions. There is one exception: the thirteen reports published on 2027-01-02 as AMR-2026-429 to AMR-2026-441 were given the numbers AMR-2027-001 to AMR-2027-013, in the same order, on the same day. Their addresses and their contents are the same. The numbers start again at 001 each year, so a number does not count the reports.
 
 ## Corrections
 

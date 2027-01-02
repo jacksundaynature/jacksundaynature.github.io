@@ -24,7 +24,7 @@ Reports on separate problems, almost all in discrete mathematics, each with its 
 
 ## How to read a report
 
-- Each report has a **report number** (AMR-2026-…), a version, and the commit of the source repository from which the page was generated.
+- Each report has a **report number** (AMR, the year and a number that starts again at 001 each year), a version, and the commit of the source repository from which the page was generated.
 - Each report says, statement by statement, what supports it. The levels are: **Lean** (statement and proof checked by Lean 4 with Mathlib, standard axioms only), **computation** (a published program), **AI-reviewed**, **hand** (a proof in the text only), **conjecture**. "Human checked" currently applies to nothing.
 - Corrections are recorded in each report's version history. See [About and citing](about/).
 

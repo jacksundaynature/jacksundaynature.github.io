@@ -12,6 +12,7 @@
       });
     });
   });
+  // The list of reports
   var box = document.querySelector(".filters");
   if (!box) return;
   if (matchMedia("(min-width: 44rem)").matches) box.open = true;
@@ -19,7 +20,7 @@
   var rows = Array.prototype.slice.call(document.querySelectorAll("table.reports tbody tr"));
   var groups = document.querySelectorAll("section.group"), on = { topic: "", kind: "", lean: "" };
   function fold(t) { return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }      // Erdős is found by erdos
-  var text = rows.map(function (r) { return fold("amr-2026-" + r.cells[0].textContent + " " + r.cells[1].textContent); });
+  var text = rows.map(function (r) { return fold("amr-" + r.cells[0].textContent + " " + r.cells[1].textContent); });
   // The summaries are loaded when the search box is first used.  Until then, or without them, number and title are searched.
   var summaries = [], folded = [], loading = false;
   function load() {

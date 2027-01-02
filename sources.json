@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "28b7555a143ce8b9d65a9077774c106b7a1fcea0",
+      "commit": "0d29309e8b0ba96afb60e63e47cdfb64cd89d3ba",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3709,7 +3709,7 @@
         },
         {
           "dir": "refined-bmv-upper-bound",
-          "number": "AMR-2026-429",
+          "number": "AMR-2027-001",
           "label": "N379",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
@@ -3718,7 +3718,7 @@
         },
         {
           "dir": "complete-intersection-least-frobenius",
-          "number": "AMR-2026-430",
+          "number": "AMR-2027-002",
           "label": "N380",
           "formal": "Partly. Theorems 1 and 2 (the bound, the case of equality and the uniqueness of the extremal semigroup) are proved in Lean 4 with Mathlib (standard axioms only) for the semigroups obtained from ℕ by gluing; that these are the complete intersections (Delorme's theorem) is quoted, not formalized. The list of generators of the extremal semigroup, Theorem 3 and Proposition 4 are not formalized.",
           "topic": "extremal",
@@ -3736,7 +3736,7 @@
         },
         {
           "dir": "variable-step-runge-kutta-energy",
-          "number": "AMR-2026-431",
+          "number": "AMR-2027-003",
           "label": "N381",
           "formal": "Partly. Theorem 1 (sufficiency), Theorem 2 (a) (failure beyond the limit) and Theorem 3 (a), (b) (the waiting time, except its borderline value) are proved in Lean 4 with Mathlib (standard axioms only). Theorem 2 (b) (the case of equality), Theorem 3 (c) (the limit of the waiting time for large p), the table and the reduction of p-stage methods to the Taylor method are not formalized.",
           "topic": "analysis",
@@ -3755,7 +3755,7 @@
         },
         {
           "dir": "strong-morse-matchings-cycle",
-          "number": "AMR-2026-432",
+          "number": "AMR-2027-004",
           "label": "N382",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
@@ -3764,7 +3764,7 @@
         },
         {
           "dir": "cantor-real-bases-expansions-of-one",
-          "number": "AMR-2026-433",
+          "number": "AMR-2027-005",
           "label": "N383",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
@@ -3773,7 +3773,7 @@
         },
         {
           "dir": "a-stable-multistep-equal-roots",
-          "number": "AMR-2026-434",
+          "number": "AMR-2027-006",
           "label": "N384",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
@@ -3782,7 +3782,7 @@
         },
         {
           "dir": "cubic-halin-graphs-two-tone",
-          "number": "AMR-2026-435",
+          "number": "AMR-2027-007",
           "label": "N385",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
@@ -3791,7 +3791,7 @@
         },
         {
           "dir": "longest-edge-bisection-path-tetrahedron",
-          "number": "AMR-2026-436",
+          "number": "AMR-2027-008",
           "label": "N386",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",
@@ -3800,7 +3800,7 @@
         },
         {
           "dir": "asm-weak-order-moebius",
-          "number": "AMR-2026-437",
+          "number": "AMR-2027-009",
           "label": "N387",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "extremal",
@@ -3809,7 +3809,7 @@
         },
         {
           "dir": "convex-strongly-convex-proximal-minimax",
-          "number": "AMR-2026-438",
+          "number": "AMR-2027-010",
           "label": "N388",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
@@ -3818,7 +3818,7 @@
         },
         {
           "dir": "forced-short-journeys-temporal-graphs",
-          "number": "AMR-2026-439",
+          "number": "AMR-2027-011",
           "label": "N389",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "graphs",
@@ -3827,7 +3827,7 @@
         },
         {
           "dir": "skirting-words-q-plus-log-q",
-          "number": "AMR-2026-440",
+          "number": "AMR-2027-012",
           "label": "N390",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "codes",
@@ -3836,7 +3836,7 @@
         },
         {
           "dir": "unilluminable-rooms-with-posts",
-          "number": "AMR-2026-441",
+          "number": "AMR-2027-013",
           "label": "N391",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",

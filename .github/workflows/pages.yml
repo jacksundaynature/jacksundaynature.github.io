@@ -23,6 +23,8 @@ jobs:
           path: .pdf-cache
           key: pdf-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: pdf-
+      # Temporary, see make_pdf() in build.py
+      - run: git fetch -q --depth 1 origin 1dabbdbbfd8c7a0cfdc5fcf1d124d9b5b939e72b && git show FETCH_HEAD:site.js > old-site.js
       - run: python3 build.py _site --pdf --pdf-cache .pdf-cache
       - uses: actions/cache/save@v4
         if: always()

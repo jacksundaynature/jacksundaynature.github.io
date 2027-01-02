@@ -160,6 +160,11 @@ def shorten(text, size):
     return text[:size].rsplit(" ", 1)[0].rstrip(" ,;:(") + " …"
 
 
+def short(num):
+    """AMR-2027-001 -> 2027-001, for the list of reports.  The numbers start again at 001 each year, so the year is needed."""
+    return num.split("-", 1)[1]
+
+
 def lean_status(paper):
     if "lean" in paper:
         return paper["lean"]
@@ -272,14 +277,27 @@ def print_page(src_html):
                   lambda m: m.group(1) + esc(urljoin(home, html.unescape(m.group(2)))) + '"', page)
 
 
+def report_js():
+    """The first part of site.js, which runs on the page of a report.  The rest belongs to the list of reports."""
+    start, mark, _ = open(os.path.join(HERE, "site.js"), encoding="utf-8").read().partition("  // The list of reports\n")
+    if not mark:
+        sys.exit("site.js: the line that begins the part for the list is missing")
+    return start
+
+
 def make_pdf(src_html, pdf, number, pcommit, cache):
     """Print one page to a PDF file, or take the file from the cache, and check its text.
     Returns the problems, and whether the mathematics is rendered."""
     page = print_page(src_html)
     math = 'class="math ' in page
-    key = hashlib.sha256("\0".join([PDF_FORMAT, page, open(os.path.join(HERE, "style.css"), encoding="utf-8").read(),
-                                    open(os.path.join(HERE, "site.js"), encoding="utf-8").read()]).encode("utf-8")).hexdigest()
+    css = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
+    key = hashlib.sha256("\0".join([PDF_FORMAT, page, css, report_js()]).encode("utf-8")).hexdigest()
     kept = os.path.join(cache, key + ".pdf") if cache else ""
+    # Temporary, for one run: the files were kept under a key with the whole of the old site.js.
+    if kept and not os.path.exists(kept) and os.path.exists("old-site.js"):
+        before = hashlib.sha256("\0".join([PDF_FORMAT, page, css, open("old-site.js", encoding="utf-8").read()]).encode("utf-8")).hexdigest()
+        if os.path.exists(os.path.join(cache, before + ".pdf")):
+            shutil.copyfile(os.path.join(cache, before + ".pdf"), kept)
     if kept:
         USED.add(key + ".pdf")
     if os.path.exists(kept):
@@ -435,13 +453,13 @@ def main():
         return "".join(out)
 
     def table(rows, root):
-        out = ['<table class="reports">', "<thead><tr><th><abbr title=\"Report number AMR-2026-nnn\">AMR</abbr></th><th>Title</th><th>Result</th><th>Lean</th><th>Dated</th></tr></thead>", "<tbody>"]
+        out = ['<table class="reports">', "<thead><tr><th style=\"width:4.8rem\"><abbr title=\"Report number AMR-year-nnn\">AMR</abbr></th><th>Title</th><th>Result</th><th>Lean</th><th>Dated</th></tr></thead>", "<tbody>"]
         for m in rows:
             fol = '<span class="follows">follows %s</span>' % numlinks(m["follows"], root) if m["follows"] else ""
             out.append('<tr data-topic="%s" data-kind="%s" data-lean="%s"><td class="num">%s</td>'
                        '<td class="title"><a href="%s">%s</a>%s</td><td class="res"><span class="tag kind-%s">%s</span></td>'
                        '<td class="lean lean-%s"><span class="lbl">Lean: </span>%s</td><td class="date">%s%s</td></tr>'
-                       % (m["topic"], m["kind"], m["lean"], m["num"].split("-")[2], href(m["num"], root), inline(m["title"]), fol,
+                       % (m["topic"], m["kind"], m["lean"], short(m["num"]), href(m["num"], root), inline(m["title"]), fol,
                           m["kind"], KIND_NAME[m["kind"]], m["lean"], LEAN_NAME[m["lean"]], m["date"] or "",
                           ' <span class="ver">v%d</span>' % m["version"] if m["version"] and m["version"] > 1 else ""))
         out += ["</tbody>", "</table>"]
@@ -659,7 +677,7 @@ def main():
     for job in PANDOC:
         job.result()
     # the summaries as plain text; site.js loads them when the search box is used
-    json.dump({m["num"].split("-")[2]: claim_text[m["num"]] for m in meta.values() if m["num"] in claim_text},
+    json.dump({short(m["num"]): claim_text[m["num"]] for m in meta.values() if m["num"] in claim_text},
               open(os.path.join(out, "discrete", "summaries.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for f in ("style.css", "site.js", "og.png"):
         shutil.copy(os.path.join(HERE, f), os.path.join(out, f))
