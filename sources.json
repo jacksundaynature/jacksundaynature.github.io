@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "edd59d5f45197c7c9ffcc9ac0e3dd1498b665fda",
+      "commit": "28b7555a143ce8b9d65a9077774c106b7a1fcea0",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3832,6 +3832,15 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "codes",
           "kind": "theorem",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "unilluminable-rooms-with-posts",
+          "number": "AMR-2026-441",
+          "label": "N391",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "geometry",
+          "kind": "answers",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
         }
       ]
