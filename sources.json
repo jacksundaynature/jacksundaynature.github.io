@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "be69d15bfc5acd679383b235fc24936d3a71348a",
+      "commit": "80e80ca2073f1f9ed721102f50a890b9c5e6727a",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3706,6 +3706,15 @@
           "topic": "analysis",
           "kind": "partial",
           "producers": "OpenAI Codex (result, proof, programs and text), OpenAI Codex in separate sessions (review), Anthropic Claude (commission and corrections after review)"
+        },
+        {
+          "dir": "refined-bmv-upper-bound",
+          "number": "AMR-2026-429",
+          "label": "N379",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "theorem",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in separate sessions (review)"
         }
       ]
     },
