@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "08a9dc7bc44b6d57dfe7adff80571ff45ae8823c",
+      "commit": "9340dcfb19c15b0ac73ac685b1b93f11d79d0acc",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3761,6 +3761,15 @@
           "topic": "graphs",
           "kind": "theorem",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in separate sessions (review)"
+        },
+        {
+          "dir": "cantor-real-bases-expansions-of-one",
+          "number": "AMR-2026-433",
+          "label": "N383",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
         }
       ]
     },

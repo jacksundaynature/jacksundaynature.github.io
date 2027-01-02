@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-433-v1",
+    "updated": "2027-01-02T10:31:02Z",
+    "path": "discrete/papers/cantor-real-bases-expansions-of-one/",
+    "title": "AMR-2026-433: the expansions of 1 do not determine a Cantor real base",
+    "summary": "First publication. Charlier, Kreczman, Masáková and Pelantová asked whether a Cantor real base, a sequence of real numbers greater than 1 used in turn as bases of a numeration system, exists and is unique for given expansions of 1 in the base and its shifts. They proved existence for periodic sequences; Šťovíček and Pelantová proved uniqueness there. Both papers leave the non-periodic case open. The report shows that uniqueness fails in general: there is a one-parameter family of different bases, with all elements between 1 and 2, whose shifts all have the same greedy and quasi-greedy expansions of 1. For a family of lists of expansions it gives an exact criterion for uniqueness. Two uniformly expanding bases with the same expansions are equal; so the base is unique if for some K the first K digits of every expansion have a sum of at least 2. This contains the periodic case, with a proof that uses no determinants. For sequences infinite to one side, a base exists for every list that satisfies the Parry condition. For sequences infinite to both sides it can fail to exist, because the product of the bases to the left may converge. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read all proofs and found no error in a theorem or lemma; it also tested the results with its own programs. It reported a missing sentence in one proof, a gap in one citation and points of wording. These were corrected, and the corrected text was not reviewed again. Written proofs; no proof uses a computation. Nothing in Lean. The programs check the prescribed greedy expansions of 1 at 341 positions for four bases of the family in exact arithmetic, test the criterion numerically, and test the other theorems on 340 random lists of finite words. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-432-v1",
     "updated": "2027-01-02T09:49:58Z",
     "path": "discrete/papers/strong-morse-matchings-cycle/",
