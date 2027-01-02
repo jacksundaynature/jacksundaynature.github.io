@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "941eab1702cca816baa34de09db80ba77577d0fc",
+      "commit": "8a12ae72f4249a35740ad37f5b53955487262901",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -937,7 +937,15 @@
           "dir": "nash-welfare-efx-bounded-values",
           "number": "AMR-2026-090",
           "label": "N66",
-          "formal": "None. Nothing in this report is formalized.",
+          "lean_dir": "papers/nash-welfare-efx-bounded-values/lean",
+          "lean_names": [
+            "positive",
+            "transfer",
+            "fraction_sum",
+            "denominator",
+            "theorem2"
+          ],
+          "formal": "Lean 4 checks only the guarantee in Theorem 2 (AMR090.theorem2). For every nonnegative r with r² = K, every MNW allocation is (1/r)-EFX. Theorem 1 and sharpness are outside the formalization.",
           "topic": "choice",
           "kind": "theorem"
         },

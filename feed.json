@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-090-v2",
+    "updated": "2027-01-02T14:17:04Z",
+    "path": "discrete/papers/nash-welfare-efx-bounded-values/",
+    "title": "AMR-2026-090 version 2: how far from EFX can a maximum Nash welfare allocation be if the values are bounded?",
+    "summary": "Version 2 adds a Lean proof and instructions for checking it. Lean 4 checks only the guarantee in Theorem 2 (AMR090.theorem2). For every nonnegative r with r² = K, every MNW allocation is (1/r)-EFX. Theorem 1 and sharpness are outside the formalization. The mathematical statements and written proofs are unchanged. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2027-020-v1",
     "updated": "2027-01-02T13:43:25Z",
     "path": "discrete/papers/lpt-one-server/",
