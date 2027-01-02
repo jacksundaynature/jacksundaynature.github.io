@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "d4abc1fc2c6581ffad6005ca9eb5b19acb67e3b3",
+      "commit": "9c9ffd5254393522261c1d890751380e0807c112",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3805,6 +3805,15 @@
           "formal": "None. Nothing in this report is formalized.",
           "topic": "extremal",
           "kind": "counterexample",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "convex-strongly-convex-proximal-minimax",
+          "number": "AMR-2026-438",
+          "label": "N388",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
         }
       ]
