@@ -254,7 +254,8 @@ PDF_FORMAT = "1"
 NOT_PRINTED = [(r"<script>\s*/\* Google Tag Manager.*?</script>\n", 1), (r'<meta (?:name="(?:description|google|twitter)|property=)[^>]*>\n', 13),
                (r'<link rel="(?:canonical|alternate)"[^>]*>\n', 2), (r'<a class="skip".*?</a>\n', 1), (r'<nav aria-label="Sections">.*?</nav>\n', 1),
                (r'<nav class="side".*?</nav>\n', 1), (r'<p class="crumb">.*?</p>\n', 1), (r'<aside class="meta">.*?</aside>\n', 1),
-               (r'<section class="summary">.*?</section>\n', None), (r'<nav class="near".*?</nav>\n', None), (r"<footer>.*?</footer>\n", 1)]
+               (r'<section class="summary">.*?</section>\n', None), (r'<nav class="near".*?</nav>\n', None),
+               (r'<p><span hidden="hidden">.*?</span></span></p>\n', None), (r"<footer>.*?</footer>\n", 1)]
 
 
 def print_page(src_html):
@@ -275,6 +276,7 @@ def make_pdf(src_html, pdf, number, pcommit, cache):
     """Print one page to a PDF file, or take the file from the cache, and check its text.
     Returns the problems, and whether the mathematics is rendered."""
     page = print_page(src_html)
+    math = 'class="math ' in page
     key = hashlib.sha256("\0".join([PDF_FORMAT, page, open(os.path.join(HERE, "style.css"), encoding="utf-8").read(),
                                     open(os.path.join(HERE, "site.js"), encoding="utf-8").read()]).encode("utf-8")).hexdigest()
     kept = os.path.join(cache, key + ".pdf") if cache else ""
@@ -282,7 +284,7 @@ def make_pdf(src_html, pdf, number, pcommit, cache):
         USED.add(key + ".pdf")
     if os.path.exists(kept):
         shutil.copyfile(kept, pdf)
-        if not check_pdf(pdf, number, pcommit, "kept")[0]:
+        if not check_pdf(pdf, number, pcommit, math, "kept")[0]:
             return [], True
         os.remove(kept)
     src = os.path.join(os.path.dirname(src_html), "print.html")
@@ -293,14 +295,14 @@ def make_pdf(src_html, pdf, number, pcommit, cache):
                         "--print-to-pdf=" + pdf, "file://" + src], check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     os.remove(src)
-    problems, rendered = check_pdf(pdf, number, pcommit, "new")
+    problems, rendered = check_pdf(pdf, number, pcommit, math, "new")
     if kept and not problems:
         shutil.copyfile(pdf, kept + ".part")
         os.replace(kept + ".part", kept)
     return problems, rendered
 
 
-def check_pdf(pdf, number, pcommit, origin):
+def check_pdf(pdf, number, pcommit, math, origin):
     problems = []
     with open(pdf, "rb") as f:
         whole = f.read().rstrip().endswith(b"%%EOF")
@@ -318,6 +320,8 @@ def check_pdf(pdf, number, pcommit, origin):
         print("first text of the pdf:", repr(flat[:1200]))
         problems.append("cover missing in " + os.path.basename(pdf))
     rendered = not ("\\lbrace" in txt or "\\(" in txt or pages < 3)
+    if rendered and math:      # the fonts of MathJax were loaded
+        rendered = b"MathJax_" in subprocess.run(["pdffonts", pdf], check=True, stdout=subprocess.PIPE).stdout
     if not rendered:
         problems.append("mathematics not rendered in " + os.path.basename(pdf))
     return problems, rendered

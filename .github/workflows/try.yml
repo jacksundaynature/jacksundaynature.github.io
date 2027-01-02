@@ -18,9 +18,6 @@ jobs:
           path: .pdf-cache
           key: try-pdf-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: try-pdf-
-      # the version before AMR-2026-421 to 428 first, then this one, as if these reports were added
-      - run: git worktree add -q ../prev HEAD && cd ../prev && git checkout -q 9ea87fc -- sources.json feed.json content/discrete/claims.md
-      - run: time python3 ../prev/build.py _site0 --pdf --pdf-cache .pdf-cache
       - run: time python3 build.py _site --pdf --pdf-cache .pdf-cache
       - uses: actions/cache/save@v4
         if: always()
