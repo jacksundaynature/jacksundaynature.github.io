@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-435-v1",
+    "updated": "2027-01-02T11:15:41Z",
+    "path": "discrete/papers/cubic-halin-graphs-two-tone/",
+    "title": "AMR-2026-435: Cubic Halin graphs are 2-tone 6-colourable",
+    "summary": "First publication. A cubic Halin graph is a plane tree whose inner vertices have degree 3, with the leaves joined in a cycle. In a 2-tone colouring every vertex gets two colours, adjacent vertices share no colour, and vertices at distance two do not have the same pair. Al Bazzal and Togni proved that seven colours suffice for every cubic Halin graph with at least 6 vertices, and conjectured that six suffice. The report proves the conjecture; since these graphs contain a triangle, the number is exactly 6. It also treats subdivisions, where new vertices of degree 2 are placed on the edges: a subdivision of a cubic Halin graph has a 2-tone colouring with six colours if and only if it does not contain K₄ minus an edge. The only exceptions are K₄, which needs 8 colours, and K₄ with exactly one subdivided edge, which needs 7. A colouring with six colours can be found in linear time. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read all proofs and found no error in a theorem or lemma; it also repeated both finite checks with its own programs. It reported one wrong number, two incomplete explanations and points of wording. These were corrected, and the corrected text was not reviewed again. Written reduction to a finite check, and the finite check by computer. Nothing in Lean. The finite check for the conjecture is a table for 14 small pieces of graphs (225 inclusions and 196 pairs), and for subdivisions a list of 67 pieces; two programs in different languages and with different methods verify both. A third program colours graphs directly from the definition: 4077 subdivisions of K₄, which the second theorem needs, and as a test all cubic Halin graphs with 6 to 20 vertices. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-434-v1",
     "updated": "2027-01-02T11:08:46Z",
     "path": "discrete/papers/a-stable-multistep-equal-roots/",
