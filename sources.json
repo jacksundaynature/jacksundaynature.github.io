@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "c78d61de14769422a038d9eaebd74b3b8b4fc341",
+      "commit": "941eab1702cca816baa34de09db80ba77577d0fc",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3876,6 +3876,33 @@
           "label": "N395",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "analysis",
+          "kind": "answers",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "orthogonal-average-diagonal",
+          "number": "AMR-2027-018",
+          "label": "N396",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
+          "kind": "answers",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review, and the proof of Proposition 7)"
+        },
+        {
+          "dir": "greedy-uniform-trees",
+          "number": "AMR-2027-019",
+          "label": "N397",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "processes",
+          "kind": "partial",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "lpt-one-server",
+          "number": "AMR-2027-020",
+          "label": "N398",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
           "kind": "answers",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
         }
