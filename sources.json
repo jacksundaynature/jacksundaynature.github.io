@@ -190,7 +190,7 @@
     },
     "discrete": {
       "repo": "jacksundaynature/discrete-notes",
-      "commit": "0d29309e8b0ba96afb60e63e47cdfb64cd89d3ba",
+      "commit": "c78d61de14769422a038d9eaebd74b3b8b4fc341",
       "papers": [
         {
           "dir": "most-frequent-subsequences",
@@ -3840,6 +3840,42 @@
           "label": "N391",
           "formal": "None. Nothing in this report is formalized.",
           "topic": "geometry",
+          "kind": "answers",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "fall3-two-connected",
+          "number": "AMR-2027-014",
+          "label": "N392",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "graphs",
+          "kind": "partial",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "exchangeable-xi-beta",
+          "number": "AMR-2027-015",
+          "label": "N393",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "models",
+          "kind": "partial",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "chip-firing-boundary",
+          "number": "AMR-2027-016",
+          "label": "N394",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "games",
+          "kind": "theorem",
+          "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
+        },
+        {
+          "dir": "several-delays-constant",
+          "number": "AMR-2027-017",
+          "label": "N395",
+          "formal": "None. Nothing in this report is formalized.",
+          "topic": "analysis",
           "kind": "answers",
           "producers": "Anthropic Claude (result, proof, programs and text), Anthropic Claude in a separate session (review)"
         }
