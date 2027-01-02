@@ -1,5 +1,12 @@
 [
   {
+    "id": "AMR-2026-436-v1",
+    "updated": "2027-01-02T11:21:29Z",
+    "path": "discrete/papers/longest-edge-bisection-path-tetrahedron/",
+    "title": "AMR-2026-436: Longest-edge bisection near the path tetrahedron: exact region and number of shapes",
+    "summary": "First publication. Longest-edge bisection cuts a tetrahedron through the midpoint of its longest edge and the opposite edge, and repeats this on the pieces. Michaud and Korotov conjectured that five one-parameter families of tetrahedra near the path tetrahedron produce only finitely many shapes (similarity classes), and could not prove it. The report proves this in the whole conjectured ranges. The numbers of shapes are 20, 20, 20, 20 and 7; the larger numbers printed with the conjecture count some shapes twice, as Padrón, Trujillo-Pino and Suárez had already shown, together with the computed values 20 and 7. The proof describes exactly, by linear inequalities, the region around the path tetrahedron in which the process cuts the same edges as for the path tetrahedron itself. In this region the number of shapes is determined by a symmetry group and is 36, 20, 12, 8, 7 or 3; the generic value is 36. A consequence is a condition on the six edge lengths under which a tetrahedron produces at most 37 shapes; apart from boundary cases it contains the nearly equilateral tetrahedra, for which this bound was known. For small parameters the finiteness in the five families also follows from that known theorem. A separate Anthropic Claude session, the same kind of system as the author, reviewed the first draft. It read all proofs and found no counterexample to a theorem with its own programs. It reported a false step in one case of a proof, an interval missing in the statement of one theorem, a missing step and points of wording. These were corrected, and the corrected text was not reviewed again. Written proofs; no proof uses a computation. Nothing in Lean. The programs run the bisection in exact rational arithmetic for the five families at all multiples of 1/100 in the conjectured ranges, compare the region with the cut edges on 4000 random forms, compare the number of shapes with the symmetry group for all six possible numbers, and test the edge condition on 1500 random sets of edges. AI-produced, with no peer review or human verification. Novelty is not claimed."
+  },
+  {
     "id": "AMR-2026-435-v1",
     "updated": "2027-01-02T11:15:41Z",
     "path": "discrete/papers/cubic-halin-graphs-two-tone/",
